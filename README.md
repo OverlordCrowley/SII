@@ -23,7 +23,7 @@
 | 14 | ИИ-помощник: запрос, анализ, решение, ответ | `assistant.py`, команды `ask` и `analyze`, веб-интерфейс `serve` |
 | 15 | Объединение модулей, GitHub, README, презентация, защита | [презентация](<crypto-project-assistant/presentation/Презентация криптоскопа.pptx>), [DEFENSE.md](crypto-project-assistant/docs/DEFENSE.md); защита ещё не проведена |
 
-## Преподавателю: результаты недель 4–9
+## Результаты недель 4–9
 
 [Скачать отчёт Word](<crypto-project-assistant/docs/results/weeks_04_09_2026_10_14/Отчёт по лабкам.docx>)
 и открыть его в Microsoft Word. В отчёте отдельно разобрана каждая неделя.
@@ -40,7 +40,7 @@
 
 ## Запуск на macOS / Linux
 
-[Короткая памятка: запуск и показ преподавателю](crypto-project-assistant/docs/RUN_AND_DEMO.md).
+[Короткая памятка: запуск и показ работы](crypto-project-assistant/docs/RUN_AND_DEMO.md).
 
 На macOS откройте **`run.command`** двойным щелчком в Finder.
 Он запускает веб-интерфейс и Qwen, затем автоматически открывает браузер.
