@@ -4,6 +4,25 @@
 фреймы, семантическая сеть, расчёты токеномики и обученные классификаторы. В репозитории находится
 только Криптоскоп.
 
+## Соответствие требованиям курса
+
+Итоговые требования: GitHub-репозиторий, работающая программа ИИ-помощника,
+база знаний, логический вывод, продукционные правила, фреймы и семантическая
+сеть, вероятностный или нейросетевой модуль, документация и презентация.
+Подробные доказательства по каждой неделе: [WEEKS_04_15.md](crypto-project-assistant/docs/WEEKS_04_15.md).
+
+| Неделя | Требование | Где в проекте |
+|---|---|---|
+| 4–7 | База знаний, логический вывод, продукционные правила | `crypto-project-assistant/data/knowledge.json`, `logic.py`, `production.py`, команда `week56` |
+| 8 | Фреймы: объекты, свойства, связи, наследование | `crypto-project-assistant/project_assistant/frames.py`, команда `week48` |
+| 9 | Работа с фреймами: поиск и изменение свойств | `frames.py`, команды `frame show/find/create/set` |
+| 10 | Семантическая сеть: узлы, связи, поиск связанных объектов | `network.py`, команды `network add-node/add-edge/related/path` |
+| 11 | Датасет, обучение классификатора, оценка | `dataset.py`, `ml.py` (Bernoulli Naive Bayes), `data/dataset.csv`, [MODEL_RESULTS.md](crypto-project-assistant/docs/MODEL_RESULTS.md) |
+| 12 | Простая нейросеть, распознавание, точность | `ml.py` (MLP 58→16→4), `models/neural.json`, `models/metrics.json` |
+| 13 | Экспертная система: база знаний, правила, механизм вывода | `expert.py`, команда `week415` |
+| 14 | ИИ-помощник: запрос, анализ, решение, ответ | `assistant.py`, команды `ask` и `analyze`, веб-интерфейс `serve` |
+| 15 | Объединение модулей, GitHub, README, презентация, защита | [презентация](<crypto-project-assistant/presentation/Презентация криптоскопа.pptx>), [DEFENSE.md](crypto-project-assistant/docs/DEFENSE.md); защита ещё не проведена |
+
 ## Преподавателю: результаты недель 4–9
 
 [Скачать отчёт Word](<crypto-project-assistant/docs/results/weeks_04_09_2026_10_14/Отчёт по лабкам.docx>)
@@ -16,7 +35,8 @@
 
 Снимок сделан с локальной версии на 14 октября 2026 года. Эта публикация
 содержит отчётные материалы; новые исправления кода, интерфейса и Qwen
-в неё не включены. Презентация потребуется к концу семестра.
+в неё не включены. Итоговая презентация недель 4–15 готова:
+[презентация криптоскопа](<crypto-project-assistant/presentation/Презентация криптоскопа.pptx>).
 
 ## Запуск на macOS / Linux
 
@@ -112,7 +132,7 @@ GitHub, DefiLlama и Coinbase; vesting — из открытого Tokenomist, �
 
 ## Полный план недель 4–15
 
-[Требования и доказательства](crypto-project-assistant/docs/WEEKS_04_15.md), [результаты обучения](crypto-project-assistant/docs/MODEL_RESULTS.md), [сценарий итоговой защиты](crypto-project-assistant/docs/DEFENSE.md), [черновики итоговой презентации](crypto-project-assistant/presentation/README.md).
+[Требования и доказательства](crypto-project-assistant/docs/WEEKS_04_15.md), [результаты обучения](crypto-project-assistant/docs/MODEL_RESULTS.md), [сценарий итоговой защиты](crypto-project-assistant/docs/DEFENSE.md), [описание итоговой презентации](crypto-project-assistant/presentation/README.md).
 
 Из папки приложения:
 
@@ -123,4 +143,5 @@ python3 -m project_assistant frame show defi
 python3 -m project_assistant network path project unlocks
 ```
 
-Модели уже обучены и загружаются при запуске. Их результаты видны во вкладке «Для защиты» и в Markdown. Датасет синтетический, метки получены из экспертных правил; это учебная классификация статуса исследования. Сценарий и черновики презентации относятся к будущей итоговой защите и потребуют обновления к концу семестра.
+Модели уже обучены и загружаются при запуске. Их результаты видны во вкладке «Для защиты» и в Markdown. Датасет синтетический, метки получены из экспертных правил; это учебная классификация статуса исследования. Сценарий защиты (`crypto-project-assistant/docs/DEFENSE.md`) и итоговая презентация готовы;
+проведение защиты и оценку подтверждает преподаватель.
