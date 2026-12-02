@@ -1,0 +1,207 @@
+{
+  "name": "Zcash",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/zcash\nРыночное обновление: 2026-11-03T20:19:52+00:00\nОфициальный сайт по данным агрегатора: https://z.cash/\n\nОписание источника (требует проверки):\nZcash is a privacy-focused cryptocurrency that uses trustless zero-knowledge proofs to enable fully encrypted transactions while maintaining blockchain transparency and security. It was the first cryptocurrency to implement zero-knowledge encryption for private peer-to-peer payments, addressing the fundamental privacy gap in traditional cryptocurrencies that expose transaction details publicly. \n\nWith a fixed supply of 21 million ZEC and a halving schedule similar to Bitcoin, Zcash allows users to prove transactions are valid without revealing sensitive information like wallet balances, transaction amounts, or participant identities, making it suitable for everyday payments, long-term savings, and cross-border money transfers where financial confidentiality matters.\n\nThe protocol operates on its own blockchain currently using Proof-of-Work consensus, though it's evolving toward Proof-of-Stake through the planned \"Crosslink\" upgrade to enhance security, scalability, and energy efficiency. Zcash employs trustless zero-knowledge proofs (Halo) within its Orchard shielded pool to verify transactions without revealing sender, receiver, or amount information. \n\nUsers can choose between transparent public transactions and shielded private transactions through Unified Addresses, which work with both types. The network is faster and cheaper than Bitcoin, with new blocks mined every 75 seconds and transaction fees typically just a fraction of a cent. Privacy adoption has surged in 2025, with over 30% of total ZEC supply now held in fully shielded pools.\n\nZcash was created by a group of scientists in 2013 who initially proposed Zerocoin as a privacy extension to Bitcoin before building a standalone protocol. The ecosystem operates with a self-funded development model where block rewards support independent teams through the Zcash Community Grants Committee and a new Coinholder-Controlled Fund.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 13; локальных выписок с проверенными цитатами: 1.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.github.com/repos/zcash/zcash · получено 2026-11-03T20:20:55.990937+00:00\nhttps://github.com/zcash/zcash/blob/master/README.md · получено 2026-11-03T20:20:56.589436+00:00\nhttps://github.com/zcash/zcash/releases/tag/v6.20.0 · получено 2026-11-03T20:20:57.116929+00:00\nhttps://api.github.com/repos/zcash/zcash/git/trees/master?recursive=1 · получено 2026-11-03T20:20:58.179323+00:00\nhttps://api.exchange.coinbase.com/products/ZEC-USD/book?level=2 · получено 2026-11-03T20:20:57.043654+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:20:55.557788+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=privacy&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:20:55.891301+00:00\nhttps://www.coincarp.com/currencies/zcash/richlist/ · получено 2026-11-03T20:20:56.842388+00:00\nhttps://tokenomist.ai/zcash · получено 2026-11-03T20:20:57.936162+00:00\nhttps://zips.z.cash/protocol/protocol.pdf · получено 2026-11-03T20:20:56.815142+00:00\nhttps://raw.githubusercontent.com/zcash/zcash/master/SECURITY.md · получено 2026-11-03T20:21:16.330928+00:00\nhttps://raw.githubusercontent.com/zcash/zcash/master/src/secp256k1/SECURITY.md · получено 2026-11-03T20:21:16.862343+00:00\nhttps://raw.githubusercontent.com/zcash/zcash/master/doc/book/src/user/security-warnings.md · получено 2026-11-03T20:21:17.390711+00:00\nНе удалось прочитать: https://z.cash/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://zecblock.com/ · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://z.cash/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://zips.z.cash/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\nНе удалось прочитать: https://z.cash/support/security/ · Не удалось прочитать публичный источник по HTTP(S).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nCoinGecko Treasuries: CoinGecko Treasuries: недостаточно атрибутированных держателей.\nDatawallet Treasuries: Источник недоступен: HTTP 404.\nЦелевой поиск по 13 пробелам: найдено документов 3, ссылок в индексах 0.\nЛокальная Qwen: принято 1 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Zcash; TVL=2,989,487.73 USD. Идентификатор gecko_id=zcash. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": false,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «The specific problem was that the incomplete double-and-add loop in `ecc::chip::mul` kept the per-iteration base `(x_p, y_p)` constant across loop rows via `q_mul_2`, but never tied it to the real base: the coordinates». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://github.com/zcash/zcash/releases/tag/v6.20.0",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (13). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «3.2.3 Nullifiers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .18\n3.3 The Block Chain . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .19\n3.4 Transactions and Treestates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .19\n3.3 The Block Chain . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .19\n3.4 Trans».",
+      "source": "https://zips.z.cash/protocol/protocol.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Zcash; TVL=2,989,487.73 USD. Идентификатор gecko_id=zcash. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (13). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/zcash",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Privacy; дата 2026-11-03; все денежные значения в USD. Zcash: капитализация=20526649412, FDV=25324320000.0, база=max supply. Monero: капитализация=11828167830, FDV источника=11828167830, обновление=2026-11-03T20:19:52.000Z. Chainlink: капитализация=8470549497, FDV источника=11045901837, обновление=2026-11-03T20:19:52.000Z. NEAR Protocol: капитализация=5010061732, FDV источника=5010061984, обновление=2026-11-03T20:19:52.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=privacy&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (13). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «## Vulnerability Categorization\nThe Zcash maintainers have defined the following categories for\n## Vulnerability Categorization\nThe Zcash maintainers have defined the following categories for\nvulnerabilities.\nThe Zcash maintainers have defined the following categories for\nThe Zcash maintainers have defined the following categories for\nvulnerabilities.».",
+      "source": "https://raw.githubusercontent.com/zcash/zcash/master/SECURITY.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "В репозитории опубликован релиз v6.20.0 от 2026-06-03T21:24:57Z. Это подтверждение поставки ПО, а не всего roadmap; архивированность репозитория: True.",
+      "source": "https://github.com/zcash/zcash/releases/tag/v6.20.0",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив ZEC.",
+      "source": "https://www.coingecko.com/en/coins/zcash",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (13). Для критерия «Роль токена описана» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/zcash",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (13). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «4.15 Spend Authorization Signature (SaplingandOrchard) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .61\n4.16 Computingρvalues and Nullifiers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .62\n4.17 Chain Value Pool Balances . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .63\n4.16 Computingρvalues and Nullifiers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .62\n4.17 Chain Value Pool Ba».",
+      "source": "https://zips.z.cash/protocol/protocol.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (13). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Key-private means that ciphertexts do not reveal information about which key they were encrypted to, except to a\nholder of the correspondingprivate key, which in this context is called thereceiving key.\nholder of the correspondingprivate key, which in this context is called thereceiving key.».",
+      "source": "https://zips.z.cash/protocol/protocol.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=17021518.9155448; total_supply=17021975.1655448; max_supply=21000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/zcash",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (13). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «That is, the sum of those values for non-coinbasetransactionsin eachblock\nis treated as an implicit input to thetransparent transaction value poolbalance of theblock’scoinbase transaction\n(in addition to the implicit input created by issuance).\nis treated as an implicit input to thetransparent transaction value poolbalance of theblock’scoinbase transaction\n(in addition to the implicit input created by issuance).\n(in addition to the implicit input created by issuance).».",
+      "source": "https://zips.z.cash/protocol/protocol.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:12:00+00:00. Распределение: «The Zcash allocation includes Zcash Co. Strategic Reserve at 0.60%, Miners Reward at 85.04%, Zcash Community Grants (ZCG) at 3.97%, Lockbox at 2.93%, Founders, Employee, Advisors at 2.88%, Zcash Foundation (ZF) at 1.99%, Electric Coin Company (ECC) at 1.76% and Investors at 0.83%.». Описание vesting: «Zcash follows a vesting schedule with allocations to the Miners Reward, Zcash Community Grants (ZCG), Lockbox, Founders, Employee, Advisors, Zcash Foundation (ZF), Electric Coin Company (ECC), Investors and Zcash Co. Strategic Reserve. Most allocations are released through a  mechanism. The full unlock schedule extends into 2044.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/zcash",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:12:00+00:00. Статус планового vesting, цитата: «Zcash is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/zcash",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (13). Для критерия «Концентрация владения разобрана» недостаточно подтверждений.",
+      "source": "https://www.coincarp.com/currencies/zcash/richlist/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase ZEC-USD, время 2026-11-03T20:20:56.456400098Z: bid=1206.32 USD, ask=1206.9 USD; спред=0.0481%; глубина ±2% от средней цены: bids=4,166,549.26 USD, asks=3,419,630.90 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/ZEC-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Privacy; дата 2026-11-03; все денежные значения в USD. Zcash: капитализация=20526649412, FDV=25324320000.0, база=max supply. Monero: капитализация=11828167830, FDV источника=11828167830, обновление=2026-11-03T20:19:52.000Z. Chainlink: капитализация=8470549497, FDV источника=11045901837, обновление=2026-11-03T20:19:52.000Z. NEAR Protocol: капитализация=5010061732, FDV источника=5010061984, обновление=2026-11-03T20:19:52.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=privacy&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Проверен публичный репозиторий zcash/zcash; лицензия: NOASSERTION; архивирован: True. Соответствие кода развёрнутой версии не установлено.",
+      "source": "https://api.github.com/repos/zcash/zcash",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (13). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Security Warnings\n=================\nSecurity Audit\n=================\nSecurity Audit\n=================\nSecurity Audit\n--------------\nSecurity Audit\n--------------\nZcash has been subjected to a formal third-party security review.».",
+      "source": "https://raw.githubusercontent.com/zcash/zcash/master/doc/book/src/user/security-warnings.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (13). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «This specification defines theZcashconsensus protocol at launch, and after each of the upgrades\nThis specification defines theZcashconsensus protocol at launch, and after each of the upgrades\ncodenamedOverwinter,  Sapling,Blossom,Heartwood,Canopy,  NU5,  NU6,  NU6.1,  NU6.2, and  NU6.3.\n5.8Groth16zk-SNARK Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .125\n5.9 Randomness Beacon . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .».",
+      "source": "https://zips.z.cash/protocol/protocol.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (13). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «```\nFor all other vulnerabilities, please use the GitHub \"Report a Vulnerability\"\nfeature, available at https://github.com/zcash/zcash/security/advisories.\nFor all other vulnerabilities, please use the GitHub \"Report a Vulnerability\"\nfeature, available at https://github.com/zcash/zcash/security/advisories.\n## Vulnerability Categorization\n## Vulnerability Categorization\nThe Zcash maintainers have defined the following categories for».",
+      "source": "https://raw.githubusercontent.com/zcash/zcash/master/SECURITY.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (13). Для критерия «Сеть и актив однозначно определены» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «It attempted to address the problem of mining\nIt attempted to address the problem of mining\ncentralization by use of theEquihashmemory-hardproof-of-workalgorithm.\n3.10 Block Subsidy, Funding Streams, and Founders’ Reward . . . . . . . . . . . . . . . . . . . . . . . . . . .24\n3.11 Coinbase Transactions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .24\n3.12 Mainnet and Testnet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .».",
+      "source": "https://zips.z.cash/protocol/protocol.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:20:55.388891+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/zcash",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:19:52+00:00.",
+      "source": "https://www.coingecko.com/en/coins/zcash",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "ZEC",
+  "network": "Zcash",
+  "contract": "Нативный актив; адрес контракта не применяется",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 1205.92,
+    "circulating_supply": 17021518.9155448,
+    "total_supply": 17021975.1655448,
+    "max_supply": 21000000,
+    "market_cap_usd": 20526649412,
+    "fdv_usd": null,
+    "volume_24h_usd": 839945428,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/zcash; last_updated=2026-11-03T20:19:52+00:00; vesting: https://tokenomist.ai/zcash"
+  }
+}

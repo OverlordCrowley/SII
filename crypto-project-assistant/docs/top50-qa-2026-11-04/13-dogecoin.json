@@ -1,0 +1,207 @@
+{
+  "name": "Dogecoin",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/dogecoin\nРыночное обновление: 2026-11-03T20:32:53+00:00\nОфициальный сайт по данным агрегатора: http://dogecoin.com/\n\nОписание источника (требует проверки):\nDogecoin is an open-source digital currency based on the \"Doge\" meme that functions as a peer-to-peer medium for fast payments and digital tipping. Unlike projects backed by corporate entities, its value is driven by a global community, and the project is managed by a decentralized group of volunteers and the non-profit Dogecoin Foundation rather than a formal company.\n\nOriginally created in 2013 by software engineers Billy Markus and Jackson Palmer as a market parody, the project held no public sale or venture capital rounds. The network operates as a fork of LuckyCoin, which itself was a fork of Litecoin, using a proof of work consensus mechanism. It employs the Scrypt algorithm to ensure the mining process remains fast and efficient, with new blocks processed every 60 seconds. A unique technical feature is its use of merged mining, allowing miners to secure Dogecoin simultaneously with other Scrypt-based networks like Litecoin.\n\nTo keep transaction fees low and the network running indefinitely, Dogecoin features an uncapped supply where new coins are added forever. In a major regulatory milestone in March 2026, a joint SEC and CFTC framework officially classified Dogecoin as a digital commodity, placing it in the same asset category as gold or oil.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 26; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.github.com/repos/dogecoin/dogecoin · получено 2026-11-03T20:34:10.894901+00:00\nhttps://github.com/dogecoin/dogecoin/blob/master/README.md · получено 2026-11-03T20:34:11.446385+00:00\nhttps://github.com/dogecoin/dogecoin/releases/tag/v1.14.9 · получено 2026-11-03T20:34:12.090251+00:00\nhttps://api.github.com/repos/dogecoin/dogecoin/git/trees/master?recursive=1 · получено 2026-11-03T20:34:12.969909+00:00\nhttps://api.exchange.coinbase.com/products/DOGE-USD/book?level=2 · получено 2026-11-03T20:34:10.735042+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:34:11.201520+00:00\nhttps://www.coincarp.com/currencies/dogecoin/richlist/ · получено 2026-11-03T20:34:12.047462+00:00\nhttps://api.coingecko.com/api/v3/companies/public_treasury/dogecoin · получено 2026-11-03T20:34:12.441827+00:00\nhttps://tokenomist.ai/dogecoin · получено 2026-11-03T20:34:11.990670+00:00\nhttps://dogecoin.com/ · получено 2026-11-03T20:34:11.320983+00:00\nhttps://dogecoin.com/dogepedia/ · получено 2026-11-03T20:34:11.162237+00:00\nhttps://dogecoin.com/dogepedia/articles/who-owns-dogecoin/ · получено 2026-11-03T20:34:11.898467+00:00\nhttps://dogecoin.com/dogepedia/faq/dogecoin-and-coin-burning/ · получено 2026-11-03T20:34:11.879678+00:00\nhttps://dogecoin.com/dogepedia/faq/dogecoin-has-no-utility/ · получено 2026-11-03T20:34:11.870960+00:00\nhttps://dogecoin.com/dogepedia/articles/what-is-the-dogecoin-foundation/ · получено 2026-11-03T20:34:11.891148+00:00\nhttps://dogecoin.com/dogepedia/faq/dogecoin-inflation/ · получено 2026-11-03T20:34:12.522801+00:00\nhttps://dogecoin.com/dogepedia/articles/dogecoin-roadmap/ · получено 2026-11-03T20:34:12.454117+00:00\nhttps://dogecoin.com/ja/dogepedia/faq/dogecoin-has-no-utility/ · получено 2026-11-03T20:34:12.554433+00:00\nhttps://dogecoin.com/fr/dogepedia/faq/dogecoin-has-no-utility/ · получено 2026-11-03T20:34:12.679080+00:00\nhttps://foundation.dogecoin.com/about/ · получено 2026-11-03T20:34:13.841474+00:00\nhttps://github.com/dogecoin/dogecoin/releases/ · получено 2026-11-03T20:34:14.636898+00:00\nhttps://raw.githubusercontent.com/dogecoin/dogecoin/master/SECURITY.md · получено 2026-11-03T20:34:13.547410+00:00\nhttps://github.com/dogecoin/dogecoin/security · получено 2026-11-03T20:34:15.695662+00:00\nhttps://dogecoin.com/contributors/ · получено 2026-11-03T20:34:16.317653+00:00\nhttps://raw.githubusercontent.com/dogecoin/dogecoin/master/src/secp256k1/SECURITY.md · получено 2026-11-03T20:34:16.779425+00:00\nhttps://foundation.dogecoin.com/blog/ · получено 2026-11-03T20:34:17.194964+00:00\nНе удалось прочитать: https://blockchair.com/dogecoin · Источник недоступен: HTTP 401.\nНе удалось прочитать: /en/sitemap.xml · Карта сайта: Разрешены только публичные HTTP(S)-источники на стандартном порту.\nНе удалось прочитать: /ja/sitemap.xml · Карта сайта: Разрешены только публичные HTTP(S)-источники на стандартном порту.\nНе удалось прочитать: /fr/sitemap.xml · Карта сайта: Разрешены только публичные HTTP(S)-источники на стандартном порту.\nНе удалось прочитать: /de/sitemap.xml · Карта сайта: Разрешены только публичные HTTP(S)-источники на стандартном порту.\nНе удалось прочитать: /en/sitemap.xml · Карта сайта: Разрешены только публичные HTTP(S)-источники на стандартном порту.\nНе удалось прочитать: /ja/sitemap.xml · Карта сайта: Разрешены только публичные HTTP(S)-источники на стандартном порту.\nНе удалось прочитать: /fr/sitemap.xml · Карта сайта: Разрешены только публичные HTTP(S)-источники на стандартном порту.\nНе удалось прочитать: /de/sitemap.xml · Карта сайта: Разрешены только публичные HTTP(S)-источники на стандартном порту.\nНе удалось прочитать: https://github.com/dogecoin/dogecoin/blob/1.14.6-dev/doc/fee-recommendation.md · Источник недоступен: HTTP 404.\nНе удалось прочитать: https://foundation.dogecoin.com/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\nЦелевой поиск по 13 пробелам: найдено документов 7, ссылок в индексах 0.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Please check out a tagged version\nbefore compiling production binaries.**\nFor internationalized documentation, see the index at [doc/intl](doc/intl/README.md).\nbefore compiling production binaries.**\nFor internationalized documentation, see the index at [doc/intl](doc/intl/README.md).\nFor internationalized documentation, see the index at [doc/intl](doc/intl/README.md).\nThe Dogecoin Core software allows anyone to operate a node in the Dogecoin blockchain networks and uses the Scrypt hashing metho».",
+      "source": "https://github.com/dogecoin/dogecoin/blob/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Using your Doge\nDogecoin is a cryptocurrency, and you can use it to send and receive payments.». Сведения источника требуют проверки.",
+      "source": "https://dogecoin.com/dogepedia/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «As a tipping currency, thanks to its low fees and speed of transactions in comparison to competing chains for a long part of its existence, Dogecoin has never stopped working for its intended use.\nThe past 2 years have seen an explosion in adoption, with Dogecoin payment integrations provided by third parties like BitPay and Coinbase and several providers providing prepaid cards supporting Dogecoin as a funding source.\nThe Dogecoin Foundation, alongside the ecosystem of developers, is planning t».",
+      "source": "https://dogecoin.com/dogepedia/faq/dogecoin-has-no-utility/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Dogecoin Core by default uses port `22556` for peer-to-peer communication that\nis needed to synchronize the \"mainnet\" blockchain and stay informed of new\ntransactions and blocks.\nis needed to synchronize the \"mainnet\" blockchain and stay informed of new\ntransactions and blocks.».",
+      "source": "https://github.com/dogecoin/dogecoin/blob/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «For information about the default fees used on the Dogecoin network, please\nFor information about the default fees used on the Dogecoin network, please\nrefer to the [fee recommendation](doc/fee-recommendation.md).».",
+      "source": "https://github.com/dogecoin/dogecoin/blob/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Meme; дата 2026-11-03; все денежные значения в USD. Dogecoin: капитализация=11749670479, FDV=11752615076.432829, база=total supply. Shiba Inu: капитализация=2720650832, FDV источника=2721839725, обновление=2026-11-03T20:33:50.000Z. Pepe: капитализация=2035233988, FDV источника=2035233988, обновление=2026-11-03T20:33:50.000Z. MemeCore: капитализация=1982998668, FDV источника=4696751146, обновление=2026-11-03T20:33:50.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «History\nThe Foundation was established by members of the Dogecoin team in 2014 to provide\nHistory\nThe Foundation was established by members of the Dogecoin team in 2014 to provide\nadvocacy and support for the Dogecoin project.\nThe Foundation was established by members of the Dogecoin team in 2014 to provide\nThe Foundation was established by members of the Dogecoin team in 2014 to provide\nadvocacy and support for the Dogecoin project.».",
+      "source": "https://foundation.dogecoin.com/about/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "В репозитории опубликован релиз v1.14.9 от 2024-12-01T16:06:12Z. Это подтверждение поставки ПО, а не всего roadmap; архивированность репозитория: False.",
+      "source": "https://github.com/dogecoin/dogecoin/releases/tag/v1.14.9",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив DOGE.",
+      "source": "https://www.coingecko.com/en/coins/dogecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «In reality, many of the top Dogecoin wallets are cold wallets or hot wallets controlled by …Read more…\nDogecoin has no utility!\nThe simple fact is that money has utility - and Dogecoin is money!\nDogecoin’s …Read more…\nDogecoin and coin burning\nDogecoin does not need coin burning marketing mechanisms that new tokens and other chains have attempted to implement to artificially inflate their prices.\nDogecoin and coin burning\nDogecoin does not need coin burning marketing mechanisms that new tokens a».",
+      "source": "https://dogecoin.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The graph in the UI's traffic monitor has been significantly improved by keeping track of the traffic we see in the background and then rendering it on demand, at any desired scale.\nTamil\nRPC API Changes\nThe verifychain RPC command no longer accepts negative values\nRPC API Changes\nThe verifychain RPC command no longer accepts negative values\nRPC API Changes\nThe verifychain RPC command no longer accepts negative values\naddnode will now return error -32 when the address provided is too long».",
+      "source": "https://github.com/dogecoin/dogecoin/releases/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Права держателя описаны» недостаточно подтверждений.",
+      "source": "https://dogecoin.com/dogepedia/articles/what-is-the-dogecoin-foundation/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=156543692860.16907; total_supply=156599222860.16907; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/dogecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Dogecoin Inflation< Much Go Back — Dogecoin Inflation\nAlso available in\nDogecoin has a diminished inflation rate because it has a fixed yearly issuance of 5 billion coins.\nAlso available in\nDogecoin has a diminished inflation rate because it has a fixed yearly issuance of 5 billion coins.\nDogecoin has a diminished inflation rate because it has a fixed yearly issuance of 5 billion coins.\nDogecoin Inflation - Dogecoin\nDogecoin Inflation< Much Go Back — Dogecoin Inflation».",
+      "source": "https://dogecoin.com/dogepedia/faq/dogecoin-inflation/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:25:00+00:00. Распределение: «The Dogecoin allocation includes Block Reward at 100.00%.». Описание vesting: «Dogecoin follows a vesting schedule with allocations to the Block Reward. Most allocations are released through a  mechanism. The full unlock schedule extends infinitely as the token has infinite supply.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/dogecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:25:00+00:00. Статус планового vesting, цитата: «Dogecoin is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/dogecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "CoinGecko Public Treasuries, получено 2026-11-03T20:34:12.441827+00:00: 3 именованных корпоративных держателей Dogecoin. CleanCore Solutions: 710000000.0 DOGE (0.454% в поле percentage_of_total_supply источника); Bit Origin: 70543745.0 DOGE (0.045% в поле percentage_of_total_supply источника); Datacentrex (formerly Thumzup Media): 21691484.0 DOGE (0.014% в поле percentage_of_total_supply источника). Разобран только раскрытый корпоративный сегмент, не все крупные владельцы. Данные основаны на отчётности и заявлениях; адреса компаний API не раскрыл, поэтому им не приписываются адреса из rich list. Даты индивидуальной отчётности и единая высота цепи не указаны; получение сегодня не доказывает свежесть каждого остатка. Доли использованы в определении агрегатора; это не полная доля китов, анонимных адресов, стейкинга или бирж. Дополнительно прочитана таблица крупных адресов; её анонимные адреса не сопоставлены с компаниями.",
+      "source": "https://api.coingecko.com/api/v3/companies/public_treasury/dogecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase DOGE-USD, время 2026-11-03T20:34:08.455394158Z: bid=0.07502 USD, ask=0.07504 USD; спред=0.0267%; глубина ±2% от средней цены: bids=795,959.38 USD, asks=641,752.48 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/DOGE-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Meme; дата 2026-11-03; все денежные значения в USD. Dogecoin: капитализация=11749670479, FDV=11752615076.432829, база=total supply. Shiba Inu: капитализация=2720650832, FDV источника=2721839725, обновление=2026-11-03T20:33:50.000Z. Pepe: капитализация=2035233988, FDV источника=2035233988, обновление=2026-11-03T20:33:50.000Z. MemeCore: капитализация=1982998668, FDV источника=4696751146, обновление=2026-11-03T20:33:50.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Проверен публичный репозиторий dogecoin/dogecoin; лицензия: MIT; архивирован: False. Соответствие кода развёрнутой версии не установлено.",
+      "source": "https://api.github.com/repos/dogecoin/dogecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Аудит доступен для изучения» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/dogecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «All users, on all platforms, are strongly recommended to upgrade.\nDogecoin-Qt users on any platform are strongly recommended to upgrade.\nAll Dogecoin Core users - miners, services, relay operators and wallet users - are strongly recommended to upgrade.».",
+      "source": "https://github.com/dogecoin/dogecoin/releases/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «## Reporting a Vulnerability\nTo report security issues, please send pgp encrypted email to the following\n## Reporting a Vulnerability\nTo report security issues, please send pgp encrypted email to the following\ndevelopers:\nTo report security issues, please send pgp encrypted email to the following\nTo report security issues, please send pgp encrypted email to the following\ndevelopers:».",
+      "source": "https://raw.githubusercontent.com/dogecoin/dogecoin/master/SECURITY.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Сеть и актив однозначно определены» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The Dogecoin Core software allows anyone to operate a node in the Dogecoin blockchain networks and uses the Scrypt hashing method for Proof of Work.\nFor information about the default fees used on the Dogecoin network, please\nFor information about the default fees used on the Dogecoin network, please\nrefer to the [fee recommendation](doc/fee-recommendation.md).\n### Such ports\nDogecoin Core by default uses port `22556` for peer-to-peer communication that\nis needed to synchronize the \"mainnet\" bloc».",
+      "source": "https://github.com/dogecoin/dogecoin/blob/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:34:10.290004+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/dogecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:32:53+00:00.",
+      "source": "https://www.coingecko.com/en/coins/dogecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "DOGE",
+  "network": "",
+  "contract": "",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 0.075049,
+    "circulating_supply": 156543692860.16907,
+    "total_supply": 156599222860.16907,
+    "max_supply": null,
+    "market_cap_usd": 11749670479,
+    "fdv_usd": null,
+    "volume_24h_usd": 289200517,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/dogecoin; last_updated=2026-11-03T20:32:53+00:00; vesting: https://tokenomist.ai/dogecoin"
+  }
+}

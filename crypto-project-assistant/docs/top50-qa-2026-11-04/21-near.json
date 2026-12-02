@@ -1,0 +1,207 @@
+{
+  "name": "NEAR Protocol",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/near\nРыночное обновление: 2026-11-03T20:44:47+00:00\nОфициальный сайт по данным агрегатора: https://near.org/\n\nОписание источника (требует проверки):\nNEAR Protocol is the blockchain for AI. A high-performance, AI-native platform built to power the next generation of decentralized applications and intelligent agents. It provides the infrastructure AI needs to transact, operate, and interact across Web2 and Web3. NEAR combines three core elements: User-Owned AI, which ensures agents act in users’ best interests; Intents and Chain Abstraction, which eliminate blockchain complexity for seamless, goal-driven transactions across chains; and a sharded blockchain architecture that delivers the scalability, speed, and low-cost execution needed for real-world AI and Web3 use. This integrated stack makes NEAR the foundation for building secure, user-owned, AI-native applications at internet scale.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 34; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://github.com/near/nearcore · получено 2026-11-03T20:45:25.817901+00:00\nhttps://api.exchange.coinbase.com/products/NEAR-USD/book?level=2 · получено 2026-11-03T20:45:24.504368+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:45:22.982133+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=privacy&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:45:23.406294+00:00\nhttps://tokenomist.ai/near · получено 2026-11-03T20:45:24.645756+00:00\nhttps://near.org/ · получено 2026-11-03T20:45:24.372109+00:00\nhttps://docs.near.org/ · получено 2026-11-03T20:45:25.086056+00:00\nhttps://near.org/blog/evolving-near-tokenomics · получено 2026-11-03T20:45:25.354008+00:00\nhttps://near.org/blog/what-is-near-protocol · получено 2026-11-03T20:45:25.242193+00:00\nhttps://near.org/intents · получено 2026-11-03T20:45:25.075178+00:00\nhttps://docs.near.org/primitives/what-is · получено 2026-11-03T20:45:25.967926+00:00\nhttps://docs.near.org/smart-contracts/what-is · получено 2026-11-03T20:45:25.981668+00:00\nhttps://docs.near.org/web3-apps/what-is · получено 2026-11-03T20:45:25.994870+00:00\nhttps://docs.near.org/api/rpc/introduction · получено 2026-11-03T20:45:26.022179+00:00\nhttps://docs.near.org/smart-contracts/tutorials/advanced/near-drop · получено 2026-11-03T20:45:26.966899+00:00\nhttps://docs.near.org/protocol/transactions/meta-tx.md · получено 2026-11-03T20:45:30.150763+00:00\nhttps://near.org/roadmap-history · получено 2026-11-03T20:45:30.018431+00:00\nhttps://www.near.org/blog/near-token-supply-and-distribution · получено 2026-11-03T20:45:30.066899+00:00\nhttps://www.near.org/blog/near-foundation-launches-smart-contract-audit-program · получено 2026-11-03T20:45:30.032580+00:00\nhttps://www.near.org/blog/category/Governance · получено 2026-11-03T20:45:30.027192+00:00\nhttps://www.near.org/blog/near-sharding-rollout-and-aurora-ido-postmortems · получено 2026-11-03T20:45:30.038096+00:00\nhttps://www.near.org/blog/near-protocol-economics · получено 2026-11-03T20:45:31.616884+00:00\nhttps://www.near.org/roadmap-history · получено 2026-11-03T20:45:31.028263+00:00\nhttps://www.near.org/blog/supporting-community-proposals-to-upgrade-near-tokenomics-halving-inflation-and-introducing-rewards-to-support-small-validators-and-venear-holders · получено 2026-11-03T20:45:31.158482+00:00\nhttps://www.near.org/blog/ndc-v1-governance-elections-faq · получено 2026-11-03T20:45:31.193997+00:00\nhttps://www.near.org/blog/post-mortem-near-discord-security-incident · получено 2026-11-03T20:45:31.045606+00:00\nhttps://docs.near.org/protocol/transactions/gas.md · получено 2026-11-03T20:45:32.374030+00:00\nhttps://docs.near.org/integrations/nodes.md · получено 2026-11-03T20:45:32.512394+00:00\nhttps://www.near.org/blog/ecosystem-update-on-decentralizing-governance · получено 2026-11-03T20:45:32.501632+00:00\nhttps://github.com/near/nearcore/security · получено 2026-11-03T20:45:32.849948+00:00\nhttps://revenue.near.org/ · получено 2026-11-03T20:45:36.495906+00:00\nhttps://docs.near.org/smart-contracts/release/upgrade · получено 2026-11-03T20:45:33.788351+00:00\nhttps://www.near.org/blog/nearcon-23-day-three-governance-and-multi-chain-in-the-spotlight · получено 2026-11-03T20:45:34.098079+00:00\nhttps://docs.near.org/web3-apps/what-is.md · получено 2026-11-03T20:45:33.818969+00:00\nНе удалось прочитать: https://near.org/papers/the-official-near-white-paper/ · Источник недоступен: HTTP 404.\nНе удалось прочитать: https://nearblocks.io/ · Источник недоступен: HTTP 403.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nGitHub API недоступен: доступность кода проверена через публичную страницу репозитория.\nCoinCarp: Источник недоступен: HTTP 404.\nCoinGecko Treasuries: Источник недоступен: HTTP 429.\nDatawallet Treasuries: Источник недоступен: HTTP 404.\nЦелевой поиск по 6 пробелам: найдено документов 19, ссылок в индексах 1339.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Near; TVL=179,325,233.35 USD. Идентификатор gecko_id=near. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «One of the components of NEAR is the NEAR Protocol, an infrastructure for server-less applications and smart contracts powered by a blockchain.». Сведения источника требуют проверки.",
+      "source": "https://github.com/near/nearcore",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Learn more\nZodl\nZodl wallet integrated NEAR Intents for seamless cross-chain swaps from BTC, USDC, and Solana into shielded ZEC.». Сведения источника требуют проверки.",
+      "source": "https://near.org/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Near; TVL=179,325,233.35 USD. Идентификатор gecko_id=near. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Therefore, we\nburn the `SEND` fee again.». Сведения источника требуют проверки.",
+      "source": "https://docs.near.org/protocol/transactions/meta-tx.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Privacy; дата 2026-11-03; все денежные значения в USD. NEAR Protocol: капитализация=5037261186, FDV=5033200312.32, база=total supply. Zcash: капитализация=20689032711, FDV источника=20689773384, обновление=2026-11-03T20:44:47.000Z. Monero: капитализация=11881674438, FDV источника=11881674438, обновление=2026-11-03T20:44:47.000Z. Chainlink: капитализация=8482085197, FDV источника=11060944805, обновление=2026-11-03T20:44:47.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=privacy&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Co-founded by Illia Polosukhin, an AI pioneer who introduced the Transformer architecture powering every major AI breakthrough today, NEAR has been architected from day one to be the foundation for a secure agent economy.». Сведения источника требуют проверки.",
+      "source": "https://near.org/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (34). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «# Nodes & RPC\n> Node configuration, archival history, health checks, and network upgrades for exchange integrations.\n> Node configuration, archival history, health checks, and network upgrades for exchange integrations.\nNormal upgrades preserve the chain’s genesis and history.\nA [regular RPC node](https://near-nodes.io/rpc) keeps approximately 36 hours of history - 5 epochs of the NEAR blockchain, meanwhile, archival RPC nodes preserve older blocks, and account states for queries at earlier bloc».",
+      "source": "https://docs.near.org/integrations/nodes.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив NEAR.",
+      "source": "https://www.coingecko.com/en/coins/near",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Explore NEAR tokenomics\nNEAR House of Stake: decentralized, AI-augmented governance\nHouse of Stake, NEAR’s stake-based governance system, is live on mainnet, coordinating protocol upgrades, economic parameters, and treasury decisions through onchain ratification.». Сведения источника требуют проверки.",
+      "source": "https://near.org/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Explore NEAR tokenomics\nNEAR House of Stake: decentralized, AI-augmented governance\nHouse of Stake, NEAR’s stake-based governance system, is live on mainnet, coordinating protocol upgrades, economic parameters, and treasury decisions through onchain ratification.». Сведения источника требуют проверки.",
+      "source": "https://near.org/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «These tools include ad hoc buybacks of $NEAR, staking or locking of acquired tokens as part of a buyback and earn strategy, and other supply-management approaches.». Сведения источника требуют проверки.",
+      "source": "https://near.org/blog/evolving-near-tokenomics",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=1310729232.0; total_supply=1310729248.0; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/near",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «February 24, 2026\nTL;DR\nNEAR is now primed to capture value from growth and adoption: fully unlocked supply, halved inflation, live onchain governance, 5+ years on mainnet with 100% uptime, real product revenue.». Сведения источника требуют проверки.",
+      "source": "https://near.org/blog/evolving-near-tokenomics",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:27:00+00:00. Распределение: «The NEAR Protocol allocation includes Small and Large Backers at 14.38%, Community Grants at 10.45%, Core Contributors at 8.51%, Community Sale at 7.29%, Early Ecosystem at 7.11%, Operation Grants at 6.93%, Foundation Endowment at 6.08% and Epoch Rewards at 39.26%.». Описание vesting: «NEAR Protocol follows a vesting schedule with allocations to the Epoch Rewards, Small and Large Backers, Community Grants, Core Contributors, Community Sale, Early Ecosystem, Operation Grants and Foundation Endowment. Most allocations are released through a cliff mechanism. The full unlock schedule extends infinitely as the token has infinite supply.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/near",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:27:00+00:00. Статус планового vesting, цитата: «NEAR Protocol is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/near",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (34). Для критерия «Концентрация владения разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «NEAR Token Supply and Distribution\nNEAR Token Supply and Distribution\nSkip to main content\nNEAR Token Supply and Distribution\nSkip to main content\nNEAR Token Supply and Distribution\nSkip to main content\nNEAR Token Supply and Distribution».",
+      "source": "https://www.near.org/blog/near-token-supply-and-distribution",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase NEAR-USD, время 2026-11-03T20:45:23.820165451Z: bid=3.8431 USD, ask=3.844 USD; спред=0.0234%; глубина ±2% от средней цены: bids=1,686,014.32 USD, asks=1,624,973.80 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/NEAR-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Privacy; дата 2026-11-03; все денежные значения в USD. NEAR Protocol: капитализация=5037261186, FDV=5033200312.32, база=total supply. Zcash: капитализация=20689032711, FDV источника=20689773384, обновление=2026-11-03T20:44:47.000Z. Monero: капитализация=11881674438, FDV источника=11881674438, обновление=2026-11-03T20:44:47.000Z. Chainlink: капитализация=8482085197, FDV источника=11060944805, обновление=2026-11-03T20:44:47.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=privacy&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Без авторизации прочитана публичная страница репозитория near/nearcore со ссылками на исходники, например https://github.com/near/nearcore/tree/master/core. GitHub API недоступен; лицензия, даты релизов и соответствие кода развёрнутой версии этой проверкой не установлены.",
+      "source": "https://github.com/near/nearcore",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (34). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Many new projects request smart contract audits, necessitating an expansion of the number of auditors the Foundation has on retainer.\nSmart Contract Audits Program features\nNEAR Foundation’s Smart Contract Audit Program comes with two main features—a new auditor ingest form and an audit request form.\nNEAR Foundation’s Smart Contract Audit Program comes with two main features—a new auditor ingest form and an audit request form.\n“The features are an important step in growing an ecosystem of truste».",
+      "source": "https://www.near.org/blog/near-foundation-launches-smart-contract-audit-program",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (34). Для критерия «Права администраторов разобраны» недостаточно подтверждений.",
+      "source": "https://www.near.org/blog/ecosystem-update-on-decentralizing-governance",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (34). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The following postmortems on the NEAR sharding rollout and Aurora IDO summarize the incidents.\nIncident 2 - November 16th (19:00 UTC - 19:30 UTC) Near Inc Services down due to global cloud provider outage\nIncident 2 - November 16th (19:00 UTC - 19:30 UTC) Near Inc Services down due to global cloud provider outage\nAll Near Inc services stopped working to some extent for a short period of time including RPC, Indexers, Explorer, and Wallet.\nNEAR Sharding Rollout and Aurora IDO Postmortems».",
+      "source": "https://www.near.org/blog/near-sharding-rollout-and-aurora-ido-postmortems",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Besides the native NEAR token, users can issue their own fungible tokens or use those that are already present in the ecosystem.». Сведения источника требуют проверки.",
+      "source": "https://docs.near.org/primitives/what-is",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:45:22.891464+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/near",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:44:47+00:00.",
+      "source": "https://www.coingecko.com/en/coins/near",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "NEAR",
+  "network": "NEAR Protocol",
+  "contract": "Нативный актив; адрес контракта не применяется",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 3.84,
+    "circulating_supply": 1310729232,
+    "total_supply": 1310729248,
+    "max_supply": null,
+    "market_cap_usd": 5037261186,
+    "fdv_usd": null,
+    "volume_24h_usd": 509652043,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/near; last_updated=2026-11-03T20:44:47+00:00; vesting: https://tokenomist.ai/near"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "name": "BNB",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/binancecoin\nРыночное обновление: 2026-11-03T20:14:48+00:00\nОфициальный сайт по данным агрегатора: https://www.binance.com\n\nОписание источника (требует проверки):\nBNB is the native utility token of the BNB Chain ecosystem, acting as a multi-chain asset that powers decentralized applications and facilitates value exchange across its network. It serves as the primary asset for paying transaction gas and smart contract deployment fees while providing users with tiered fee discounts on the Binance exchange. The project’s main value proposition lies in its unified multi-chain architecture, which integrates a smart contract platform, a Layer 2 scaling solution, and a decentralized data storage network into a cohesive settlement and data availability layer.\n\nThe network operates on a Proof of Staked Authority consensus mechanism, utilizing a group of 21 active validators known as the Cabinet to verify transactions and produce blocks every 3 seconds. Validators are elected daily based on the amount of BNB staked or delegated to them, and the system employs fast finality and slashing penalties to maintain security and integrity. To manage its long-term economy, the project uses a programmatic dual-burn strategy that permanently removes tokens through real-time fee destruction and quarterly buybacks.\n\nLaunched in 2017 by the Binance platform, the project initially distributed 50% of its 200 million token supply to the public, while the founding team received 40% and angel investors were allocated 10%. Though it began as a token on the Ethereum network, it eventually migrated to its own autonomous architecture that remains fully compatible with the Ethereum Virtual Machine. Today, the token's utility includes paying for network gas, participating in staking rewards, and enabling decentralized governance through which holders can vote on technical upgrades and economic changes.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 6; локальных выписок с проверенными цитатами: 1.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:15:47.381942+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:15:47.921126+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0xb8c77482e45f1f44de1745f52c74426c631bdd52/holders · получено 2026-11-03T20:15:48.394067+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0xb8c77482e45f1f44de1745f52c74426c631bdd52 · получено 2026-11-03T20:15:48.394067+00:00\nhttps://tokenomist.ai/binancecoin · получено 2026-11-03T20:15:49.872404+00:00\nhttps://raw.githubusercontent.com/bnb-chain/whitepaper/master/WHITEPAPER.md · получено 2026-11-03T20:15:47.862339+00:00\nНе удалось прочитать: https://www.binance.com/ · Источник недоступен: HTTP 202.\nНе удалось прочитать: https://bscscan.com/ · Источник недоступен: HTTP 403.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nЦелевой поиск по 13 пробелам: найдено документов 0, ссылок в индексах 1377.\nЛокальная Qwen: принято 1 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: BSC; TVL=5,185,455,732.87 USD. Идентификатор gecko_id=binancecoin. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «The primary focus of Beacon Chain is to support a native, low-latency, and high-performance decentralized exchange.». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://raw.githubusercontent.com/bnb-chain/whitepaper/master/WHITEPAPER.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Есть реальные пользователи» недостаточно подтверждений.",
+      "source": "https://raw.githubusercontent.com/bnb-chain/whitepaper/master/WHITEPAPER.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: BSC; TVL=5,185,455,732.87 USD. Идентификатор gecko_id=binancecoin. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений.",
+      "source": "https://raw.githubusercontent.com/bnb-chain/whitepaper/master/WHITEPAPER.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. BNB: капитализация=91588877139, FDV=139286000000.0, база=max supply. Bitcoin: капитализация=1559704228436, FDV источника=1559704228436, обновление=2026-11-03T20:14:48.000Z. Ethereum: капитализация=278878737913, FDV источника=278878737913, обновление=2026-11-03T20:14:48.000Z. XRP: капитализация=80644010746, FDV источника=127278398013, обновление=2026-11-03T20:14:48.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «BNB followed a vesting schedule with allocations to the ICO, Founding Team and Angel Investors.\nThe BNB allocation includes ICO at 50.00%, Founding Team at 40.00% and Angel Investors at 10.00%.».",
+      "source": "https://tokenomist.ai/binancecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений.",
+      "source": "https://raw.githubusercontent.com/bnb-chain/whitepaper/master/WHITEPAPER.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив BNB.",
+      "source": "https://www.coingecko.com/en/coins/binancecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «The validator set is determined by the amount of staking each validator has, which reflects the amount of BNB staked by the validator and its delegators.». Сведения источника требуют проверки.",
+      "source": "https://raw.githubusercontent.com/bnb-chain/whitepaper/master/WHITEPAPER.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений.",
+      "source": "https://raw.githubusercontent.com/bnb-chain/whitepaper/master/WHITEPAPER.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Права держателя описаны» недостаточно подтверждений.",
+      "source": "https://raw.githubusercontent.com/bnb-chain/whitepaper/master/WHITEPAPER.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=131511223.25; total_supply=131511223.25; max_supply=200000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/binancecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений.",
+      "source": "https://raw.githubusercontent.com/bnb-chain/whitepaper/master/WHITEPAPER.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:10:00+00:00. Распределение: «The BNB allocation includes ICO at 50.00%, Founding Team at 40.00% and Angel Investors at 10.00%.». Описание vesting: «BNB followed a vesting schedule with allocations to the ICO, Founding Team and Angel Investors. Most allocations were released through a cliff mechanism. The unlock schedule ended in 2021.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/binancecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:10:00+00:00. Статус планового vesting, цитата: «BNB is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/binancecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T20:15:48.394067+00:00: рассмотрено 50 крупных адресов BNB. 0xF977814e90dA44bFA03b6295A0616a897441aceC — Binance: Hot Wallet 20 (адрес): 23.5169%; 0x480234599362dC7a76cd99D09738A626F6d77e5F — Binance Charity: 2018-19 L-Istrina Campaign 2 (адрес): 7.7994%; 0xA73d9021f67931563fDfe3E8f66261086319a1FC — Без публичной метки (адрес): 7.4927%; 0xB8c77482e45F1F44dE1745F52C74426C631bDD52 — Binance: BNB Token (контракт): 5.9924%; 0xf60c2Ea62EDBfE808163751DD0d8693DCb30019c — Binance: Hot Wallet (адрес): 4.8826%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0xb8c77482e45f1f44de1745f52c74426c631bdd52/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Ликвидность исследована» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/binancecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. BNB: капитализация=91588877139, FDV=139286000000.0, база=max supply. Bitcoin: капитализация=1559704228436, FDV источника=1559704228436, обновление=2026-11-03T20:14:48.000Z. Ethereum: капитализация=278878737913, FDV источника=278878737913, обновление=2026-11-03T20:14:48.000Z. XRP: капитализация=80644010746, FDV источника=127278398013, обновление=2026-11-03T20:14:48.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Код доступен для изучения» недостаточно подтверждений.",
+      "source": "https://raw.githubusercontent.com/bnb-chain/whitepaper/master/WHITEPAPER.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Аудит доступен для изучения» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/binancecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Права администраторов разобраны» недостаточно подтверждений.",
+      "source": "https://raw.githubusercontent.com/bnb-chain/whitepaper/master/WHITEPAPER.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «История инцидентов проверена» недостаточно подтверждений.",
+      "source": "https://raw.githubusercontent.com/bnb-chain/whitepaper/master/WHITEPAPER.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0xb8c77482e45f1f44de1745f52c74426c631bdd52 в сети ethereum, тип ERC-20 и тикер bnb совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0xb8c77482e45f1f44de1745f52c74426c631bdd52",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:15:47.284296+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/binancecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:14:48+00:00.",
+      "source": "https://www.coingecko.com/en/coins/binancecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "BNB",
+  "network": "ethereum",
+  "contract": "ethereum: 0xb8c77482e45f1f44de1745f52c74426c631bdd52",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 696.43,
+    "circulating_supply": 131511223.25,
+    "total_supply": 131511223.25,
+    "max_supply": 200000000,
+    "market_cap_usd": 91588877139,
+    "fdv_usd": null,
+    "volume_24h_usd": 718045836,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/binancecoin; last_updated=2026-11-03T20:14:48+00:00; vesting: https://tokenomist.ai/binancecoin"
+  }
+}

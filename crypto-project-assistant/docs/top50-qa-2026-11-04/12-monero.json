@@ -1,0 +1,207 @@
+{
+  "name": "Monero",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/monero\nРыночное обновление: 2026-11-03T21:20:56+00:00\nОфициальный сайт по данным агрегатора: https://www.getmonero.org/\n\nОписание источника (требует проверки):\n\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 38; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.github.com/repos/monero-project/monero · получено 2026-11-03T21:22:45.541998+00:00\nhttps://github.com/monero-project/monero/blob/master/README.md · получено 2026-11-03T21:22:46.345094+00:00\nhttps://github.com/monero-project/monero/releases/tag/v0.18.5.4 · получено 2026-11-03T21:22:46.838076+00:00\nhttps://api.github.com/repos/monero-project/monero/git/trees/master?recursive=1 · получено 2026-11-03T21:22:47.799456+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=privacy&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:22:45.633054+00:00\nhttps://tokenomist.ai/monero · получено 2026-11-03T21:22:49.084148+00:00\nhttps://www.getmonero.org/ · получено 2026-11-03T21:22:45.598204+00:00\nhttps://www.getmonero.org/library/Zero-to-Monero-2-0-0.pdf · получено 2026-11-03T21:22:46.379607+00:00\nhttps://explorer.monero.com/ · получено 2026-11-03T21:22:46.024597+00:00\nhttps://www.getmonero.org/resources/roadmap/ · получено 2026-11-03T21:22:47.226616+00:00\nhttps://www.getmonero.org/get-started/what-is-monero/ · получено 2026-11-03T21:22:47.542551+00:00\nhttps://www.getmonero.org/2022/04/20/network-upgrade-july-2022.html · получено 2026-11-03T21:22:48.198979+00:00\nhttps://www.getmonero.org/resources/moneropedia/transaction.html · получено 2026-11-03T21:22:48.074645+00:00\nhttps://www.getmonero.org/2017/02/23/monero-0.10.2-released.html · получено 2026-11-03T21:22:48.062180+00:00\nhttps://www.getmonero.org/es/resources/roadmap/index.html · получено 2026-11-03T21:22:48.079631+00:00\nhttps://www.getmonero.org/blog/tags/releases.html · получено 2026-11-03T21:22:48.799153+00:00\nhttps://www.getmonero.org/es/2022/04/20/network-upgrade-july-2022.html · получено 2026-11-03T21:22:48.823789+00:00\nhttps://raw.githubusercontent.com/monero-project/monero/master/docs/ANONYMITY_NETWORKS.md · получено 2026-11-03T21:22:49.920910+00:00\nhttps://www.getmonero.org/2017/12/11/A-note-on-fees.html · получено 2026-11-03T21:22:49.770966+00:00\nhttps://www.getmonero.org/2019/12/03/core-team-general-fund.html · получено 2026-11-03T21:22:49.761198+00:00\nhttps://www.getmonero.org/resources/moneropedia/tail-emission.html · получено 2026-11-03T21:22:49.743383+00:00\nhttps://www.getmonero.org/2020/07/31/clsag-audit.html · получено 2026-11-03T21:22:49.719248+00:00\nhttps://www.getmonero.org/2023/11/04/ccs-wallet-incident.html · получено 2026-11-03T21:22:49.915185+00:00\nhttps://www.getmonero.org/resources/moneropedia/address.html · получено 2026-11-03T21:22:50.020721+00:00\nhttps://raw.githubusercontent.com/monero-project/monero/master/docs/CONTRIBUTING.md · получено 2026-11-03T21:22:50.714334+00:00\nhttps://www.getmonero.org/2018/03/01/core-team-announcement.html · получено 2026-11-03T21:22:50.539052+00:00\nhttps://www.getmonero.org/resources/research-lab/audits/clsag.pdf · получено 2026-11-03T21:22:50.764344+00:00\nhttps://www.getmonero.org/blog/tags/protocol%20upgrade.html · получено 2026-11-03T21:22:50.557898+00:00\nhttps://www.getmonero.org/2021/12/06/vulnerability-multisig.html · получено 2026-11-03T21:22:50.573920+00:00\nhttps://www.getmonero.org/2020/08/18/network-upgrade-october-2020.html · получено 2026-11-03T21:22:50.775115+00:00\nhttps://www.getmonero.org/blog/tags/docs.html · получено 2026-11-03T21:22:51.464665+00:00\nhttps://www.getmonero.org/resources/about/ · получено 2026-11-03T21:22:51.510203+00:00\nhttps://ccs.getmonero.org/proposals/clsag-audit-take2.html · получено 2026-11-03T21:22:51.892260+00:00\nhttps://www.getmonero.org/2017/09/13/september-15-2017-protocol-upgrade-hard-fork.html · получено 2026-11-03T21:22:51.546735+00:00\nhttps://www.getmonero.org/2024/03/08/clsag-security-proof-revisions.html · получено 2026-11-03T21:22:51.483679+00:00\nhttps://raw.githubusercontent.com/monero-project/monero/master/README.md · получено 2026-11-03T21:22:51.741698+00:00\nhttps://docs.getmonero.org/running-node/monerod-tori2p/ · получено 2026-11-03T21:22:52.867278+00:00\nhttps://www.getmonero.org/resources/moneropedia/consensus.html · получено 2026-11-03T21:22:52.486461+00:00\nНе удалось прочитать: https://www.getmonero.org/blog/tags/protocol upgrade.html · Не удалось прочитать публичный источник по HTTP(S).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\nCoinCarp: CoinCarp: официальный сайт не совпал с CoinGecko.\nCoinGecko Treasuries: Источник недоступен: HTTP 404.\nDatawallet Treasuries: Источник недоступен: HTTP 404.\nЦелевой поиск по 15 пробелам: найдено документов 21, ссылок в индексах 616.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «That means a subject line that\ndescribes the patch, with an optional longer body that gives details,\ndocumentation, etc.\ndescribes the patch, with an optional longer body that gives details,\ndocumentation, etc.\n- \"Platform\" could be a vanilla git repo and Trac hosted on the same machine/network.\n- All Public Contracts (APIs or protocols) MUST be documented.».",
+      "source": "https://raw.githubusercontent.com/monero-project/monero/master/docs/CONTRIBUTING.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Monero is a currency and can be exchanged for goods, services and other currencies, privately and with very low fees.». Сведения источника требуют проверки.",
+      "source": "https://www.getmonero.org/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «# Anonymity Networks with Monero\nCurrently only Tor and I2P have been integrated into Monero.». Сведения источника требуют проверки.",
+      "source": "https://raw.githubusercontent.com/monero-project/monero/master/docs/ANONYMITY_NETWORKS.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «**Privacy:** Monero uses a cryptographically sound system to allow you to send and receive funds without your transactions being easily revealed on the blockchain (the ledger of transactions that everyone has).\n**Untraceability:** By taking advantage of ring signatures, a special property of a certain type of cryptography, Monero is able to ensure that transactions are not only untraceable but have an optional measure of ambiguity that ensures that transactions cannot easily be tied back to an i».",
+      "source": "https://github.com/monero-project/monero/blob/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «In sum, the current default fee (~0.013) was set to incentivize miners to include one additional transaction in their blocks without losing revenue.». Сведения источника требуют проверки.",
+      "source": "https://www.getmonero.org/2017/12/11/A-note-on-fees.html",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Privacy; дата 2026-11-03; все денежные значения в USD. Monero: капитализация=11914463933, FDV=11915524679.800154, база=total supply. Zcash: капитализация=21112694475, FDV источника=21113450315, обновление=2026-11-03T21:21:53.000Z. Chainlink: капитализация=8546156284, FDV источника=11144495812, обновление=2026-11-03T21:21:53.000Z. NEAR Protocol: капитализация=5067839725, FDV источника=5067839795, обновление=2026-11-03T21:21:53.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=privacy&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «He has been involved with Monero since May 2014, and has been an active advocate of privacy and fungibility-protecting technologies ever since, both online and in real life\nAll members of the Core Team, past and present want to thank all volunteers and contributors for their consistent and tireless work.\nAll members of the Core Team, past and present want to thank all volunteers and contributors for their consistent and tireless work.\nCore Team Announcement | Monero - secure, private, untraceabl».",
+      "source": "https://www.getmonero.org/2018/03/01/core-team-announcement.html",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "В репозитории опубликован релиз v0.18.5.4 от 2026-10-17T01:37:02Z. Это подтверждение поставки ПО, а не всего roadmap; архивированность репозитория: False.",
+      "source": "https://github.com/monero-project/monero/releases/tag/v0.18.5.4",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив XMR.",
+      "source": "https://www.coingecko.com/en/coins/monero",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «6.1 Transaction types . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49\n6.2 Ring Conﬁdential Transactions of type RCTTypeBulletproof2 . . . . . . . . . . . . 49\n6.2.1 Amount commitments and transaction fees . . . . . . . . . . . . . . . . . . 49\n6.2 Ring Conﬁdential Transactions of type RCTTypeBulletproof2 . . . . . . . . . . . . 49\n6.2.1 Amount commitments and transaction fees . . . . . . . . . . . . . . . . . . 49\n6.2 Ring Conﬁdential Transactions of type RCTTypeBull».",
+      "source": "https://www.getmonero.org/library/Zero-to-Monero-2-0-0.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «6.1 Transaction types . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49\n6.2 Ring Conﬁdential Transactions of type RCTTypeBulletproof2 . . . . . . . . . . . . 49\n6.2.1 Amount commitments and transaction fees . . . . . . . . . . . . . . . . . . 49\n6.2 Ring Conﬁdential Transactions of type RCTTypeBulletproof2 . . . . . . . . . . . . 49\n6.2.1 Amount commitments and transaction fees . . . . . . . . . . . . . . . . . . 49\n6.2 Ring Conﬁdential Transactions of type RCTTypeBull».",
+      "source": "https://www.getmonero.org/library/Zero-to-Monero-2-0-0.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Права держателя описаны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/monero",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=18826272.956772033; total_supply=18826272.956772033; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/monero",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Tail Emission | Moneropedia | Monero - secure, private, untraceable\nTail Emission | Moneropedia | Monero - secure, private, untraceable\nGet Started\nελληνική\nMoneropedia\nTail Emission\nMoneropedia\nTail Emission\nThe Basics».",
+      "source": "https://www.getmonero.org/resources/moneropedia/tail-emission.html",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T21:22:00+00:00. Распределение: «The Monero allocation includes Mining Rewards at 100.00%.». Описание vesting: «Monero follows a vesting schedule with allocations to the Mining Rewards. Most allocations are released through a  mechanism. The full unlock schedule extends infinitely as the token has infinite supply.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/monero",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T21:22:00+00:00. Статус планового vesting, цитата: «Monero is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/monero",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Концентрация владения разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The vendored sources are also used for statically-linked builds because distribution packages often include only shared library binaries (`.so`) but not static library archives (`.a`).\nIf the binary is compiled on a current distribution, it might not run on an older distribution with an older installation of libc.\nbrew install monero\n```\nPackaging for your favorite distribution would be a welcome contribution!\n```\nPackaging for your favorite distribution would be a welcome contribution!».",
+      "source": "https://github.com/monero-project/monero/blob/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Ликвидность исследована» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «We intend to palliate this situation by introducing the fundamental concepts necessary to under-\nstand elliptic curve cryptography, reviewing algorithms and cryptographic schemes, and collecting\nin-depth information about Monero’s inner workings.\nstand elliptic curve cryptography, reviewing algorithms and cryptographic schemes, and collecting\nin-depth information about Monero’s inner workings.\nin-depth information about Monero’s inner workings.».",
+      "source": "https://www.getmonero.org/library/Zero-to-Monero-2-0-0.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Privacy; дата 2026-11-03; все денежные значения в USD. Monero: капитализация=11914463933, FDV=11915524679.800154, база=total supply. Zcash: капитализация=21112694475, FDV источника=21113450315, обновление=2026-11-03T21:21:53.000Z. Chainlink: капитализация=8546156284, FDV источника=11144495812, обновление=2026-11-03T21:21:53.000Z. NEAR Protocol: капитализация=5067839725, FDV источника=5067839795, обновление=2026-11-03T21:21:53.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=privacy&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Проверен публичный репозиторий monero-project/monero; лицензия: NOASSERTION; архивирован: False. Соответствие кода развёрнутой версии не установлено.",
+      "source": "https://api.github.com/repos/monero-project/monero",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «CLSAG audit results | Monero - secure, private, untraceable\nCLSAG audit results | Monero - secure, private, untraceable\nGet Started\nNorsk\nελληνική\nCLSAG audit results\nελληνική\nCLSAG audit results\nPosted by: Sarang Noether, Ph.D.».",
+      "source": "https://www.getmonero.org/2020/07/31/clsag-audit.html",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Community\nMeeting Logs\nProtocol Upgrade\nMeeting Logs\nProtocol Upgrade\nMonero will undergo a network upgrade on 13th August, 2022\nProtocol Upgrade\nMonero will undergo a network upgrade on 13th August, 2022\nProtocol Upgrade\nMonero will undergo a network upgrade on 13th August, 2022\nAnnouncement of the upcoming network upgrade (13th August, 2022)».",
+      "source": "https://www.getmonero.org/blog/tags/protocol%20upgrade.html",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Community Crowdfunding System wallet incident | Monero - secure, private, untraceable\nCommunity Crowdfunding System wallet incident | Monero - secure, private, untraceable\nGet Started\nPress Kit\nCommunity Crowdfunding\nVulnerability Response\nCommunity Crowdfunding\nVulnerability Response».",
+      "source": "https://www.getmonero.org/2023/11/04/ccs-wallet-incident.html",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Сеть и актив однозначно определены» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «In-depth Information\nThe address is actually the concatenation, in Base58 format, of the public spend key and the public view key, prefixed with the network byte (the number 18 for Monero) and suffixed with the first four bytes of the Keccac-256 hash of the whole string (used as a checksum).\nThe address is actually the concatenation, in Base58 format, of the public spend key and the public view key, prefixed with the network byte (the number 18 for Monero) and suffixed with the first four bytes ».",
+      "source": "https://www.getmonero.org/resources/moneropedia/address.html",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:22:44.950002+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/monero",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:20:56+00:00.",
+      "source": "https://www.coingecko.com/en/coins/monero",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "XMR",
+  "network": "Monero",
+  "contract": "Нативный актив; адрес контракта не применяется",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 632.92,
+    "circulating_supply": 18826272.956772033,
+    "total_supply": 18826272.956772033,
+    "max_supply": null,
+    "market_cap_usd": 11914463933,
+    "fdv_usd": null,
+    "volume_24h_usd": 166069563,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/monero; last_updated=2026-11-03T21:20:56+00:00; vesting: https://tokenomist.ai/monero"
+  }
+}

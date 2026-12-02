@@ -1,0 +1,207 @@
+{
+  "name": "BlackRock USD Institutional Digital Liquidity Fund",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/blackrock-usd-institutional-digital-liquidity-fund\nРыночное обновление: 2026-11-03T21:15:53+00:00\nОфициальный сайт по данным агрегатора: https://www.blackrock.com/corporate\n\nОписание источника (требует проверки):\n\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 37; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-products&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:16:50.037880+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x7712c34205737192402172409a8f7ccef8aa2aec/holders · получено 2026-11-03T21:16:50.276692+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x7712c34205737192402172409a8f7ccef8aa2aec · получено 2026-11-03T21:16:50.276692+00:00\nhttps://www.blackrock.com/corporate · получено 2026-11-03T21:16:50.655676+00:00\nhttps://securitize.io/blackrock/buidl · получено 2026-11-03T21:16:50.297789+00:00\nhttps://etherscan.io/token/0x7712c34205737192402172409a8f7ccef8aa2aec · получено 2026-11-03T21:16:49.875542+00:00\nhttps://www.blackrock.com/corporate/newsroom/media/press-releases · получено 2026-11-03T21:16:51.884304+00:00\nhttps://alumni.blackrock.com/ · получено 2026-11-03T21:16:51.576303+00:00\nhttps://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-launches-philanthropic-skilled-trades-initiative · получено 2026-11-03T21:16:51.852469+00:00\nhttps://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-foundation-chattanooga-youth-grant · получено 2026-11-03T21:16:53.182392+00:00\nhttps://www.blackrock.com/corporate/compliance/investor-rights · получено 2026-11-03T21:16:53.067868+00:00\nhttps://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-future-builders-skilled-trades-germany · получено 2026-11-03T21:16:53.038733+00:00\nhttps://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-future-builders-saverlife-financial-wellness · получено 2026-11-03T21:16:54.330984+00:00\nhttps://www.blackrock.com/aladdin/eloqua-form/aladdin-data-case-study-pop-up · получено 2026-11-03T21:17:01.806234+00:00\nhttps://www.blackrock.com/aladdin/discover/news/technology-for-insurers-investment-teams · получено 2026-11-03T21:17:01.904003+00:00\nhttps://www.blackrock.com/aladdin/discover/press-release · получено 2026-11-03T21:17:02.384642+00:00\nhttps://www.blackrock.com/aladdin/platforms/solutions/aladdin-wealth/insights/value-of-revaluation · получено 2026-11-03T21:17:01.645431+00:00\nhttps://www.blackrock.com/aladdin/platforms/solutions/aladdin-wealth/insights/asset-allocation · получено 2026-11-03T21:17:02.425357+00:00\nhttps://www.blackrock.com/aladdin/eloqua-form/unlock-new-opportunities · получено 2026-11-03T21:17:02.538118+00:00\nhttps://www.blackrock.com/aladdin/discover/insights/sovereign-bond-liquidity-dynamics-on-aladdin · получено 2026-11-03T21:17:02.650070+00:00\nhttps://www.blackrock.com/aladdin/discover/news/news-insourcing-versus-outsourcing-the-data-dilemma-defying-consensus · получено 2026-11-03T21:17:02.853505+00:00\nhttps://www.blackrock.com/aladdin/discover/press-release/danske-bank-invests-in-advisory-solution-for-affluent-private-clients · получено 2026-11-03T21:17:02.834755+00:00\nhttps://www.blackrock.com/aladdin/discover/whitepaper/south-korea-private-markets · получено 2026-11-03T21:17:05.344402+00:00\nhttps://www.blackrock.com/aladdin/discover/podcast/australian-super-case-study · получено 2026-11-03T21:17:05.392101+00:00\nhttps://www.blackrock.com/aladdin/discover/report/factsheet-insurance-portfolios-with-modern-asset-allocation · получено 2026-11-03T21:17:05.257125+00:00\nhttps://www.blackrock.com/aladdin/discover/press-release/blackrock-aladdin-drives-private-markets-transparency · получено 2026-11-03T21:17:05.539241+00:00\nhttps://www.blackrock.com/aladdin/platforms/products/apis · получено 2026-11-03T21:17:07.985090+00:00\nhttps://www.blackrock.com/aladdin/discover/whitepaper/the-intelligence-of-investing · получено 2026-11-03T21:17:08.185259+00:00\nhttps://www.blackrock.com/aladdin/discover/client-story/microsoft-treasury-case-study · получено 2026-11-03T21:17:07.951689+00:00\nhttps://www.blackrock.com/corporate/about-us/who-we-are/about-blackrock · получено 2026-11-03T21:17:08.618392+00:00\nhttps://www.blackrock.com/corporate/about-us/who-we-are/history · получено 2026-11-03T21:17:07.799170+00:00\nhttps://www.blackrock.com/aladdin/discover/blog/three-key-trends-driving-need-for-transparency-in-private-markets · получено 2026-11-03T21:17:08.156939+00:00\nhttps://www.blackrock.com/aladdin/discover/press-release/blackrock-aladdin-expands-preqin-benchmarks-and-indices-advancing-transparency-in-private-markets-with-common-performance-measurement-standard · получено 2026-11-03T21:17:08.863906+00:00\nhttps://www.blackrock.com/aladdin/platforms/products/aladdin-studio · получено 2026-11-03T21:17:11.722138+00:00\nhttps://www.blackrock.com/aladdin/discover/whitepaper/market-evolution-the-middle-east · получено 2026-11-03T21:17:11.196597+00:00\nhttps://www.blackrock.com/aladdin/eloqua-form/insurers-anonymous-case-study-pop-up-form · получено 2026-11-03T21:17:11.235635+00:00\nhttps://www.blackrock.com/aladdin/about-us/newsroom · получено 2026-11-03T21:17:11.402716+00:00\nНе удалось прочитать: https://ir.blackrock.com/governance/governance-overview · Источник недоступен: HTTP 403.\nНе удалось прочитать: https://ir.blackrock.com/ · Источник недоступен: HTTP 403.\nНе удалось прочитать: https://alumni.blackrock.com/sitemap.xml · Карта сайта: Неподдерживаемый XML карты сайта.\nНе удалось прочитать: https://ir.blackrock.com/ · Источник недоступен: HTTP 403.\nНе удалось прочитать: https://www.blackrock.com/aladdin/discover/whitepaper · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://ir.blackrock.com/governance/governance-overview · Источник недоступен: HTTP 403.\nНе удалось прочитать: https://www.blackrock.com/aladdin/eloqua-form/products · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://www.blackrock.com/aladdin/about-us · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://ir.blackrock.com/stock-information/dividend-history · Источник недоступен: HTTP 403.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nhedgey_unlocks: Vestream: токен или сеть страницы не совпали.\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 19 пробелам: найдено документов 24, ссылок в индексах 6580.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Learn about our API framework\nAladdin Studio documentation teaches you how Aladdin API requests are built, authorized, and processed in our system.\nAladdin Studio documentation teaches you how Aladdin API requests are built, authorized, and processed in our system.».",
+      "source": "https://www.blackrock.com/aladdin/platforms/products/apis",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Описана решаемая проблема» недостаточно подтверждений.",
+      "source": "https://www.blackrock.com/aladdin/discover/whitepaper/south-korea-private-markets",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «So, we have a digital app that the members can use and see their balances, do transactions on, and interact with us.\nPerformance and risk calculations, including those incorporated into Aladdin technology, are based on assumptions, historical correlations, and other factors (such as inputs provided by the Aladdin users) and are not assured to predict future results.\nAladdin users undertake sole responsibility and liability for investment or other decisions related to the technology’s calculation».",
+      "source": "https://www.blackrock.com/aladdin/discover/podcast/australian-super-case-study",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Four metrics offer an especially useful framework for assessing the financial and operating impact of a highly efficient, recast set of systems for managing insurance assets, modeling risk, and complying with regulation:\nFour metrics offer an especially useful framework for assessing the financial and operating impact of a highly efficient, recast set of systems for managing insurance assets, modeling risk, and complying with regulation:\nTechnology and operations spending.\nListen to our take in ».",
+      "source": "https://www.blackrock.com/aladdin/discover/news/technology-for-insurers-investment-teams",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «BlackRock’s Third-Quarter Profit Climbed on Steady Inflows, Higher Fee Revenue\n(Source: The Wall Street Journal) BlackRock's third-quarter results show an increase of 18% in revenues despite all parts of the economy and markets being upended by the coronavirus pandemic.\n(Source: The Wall Street Journal) BlackRock's third-quarter results show an increase of 18% in revenues despite all parts of the economy and markets being upended by the coronavirus pandemic.\nAsset managers pour money into tech p».",
+      "source": "https://www.blackrock.com/aladdin/about-us/newsroom",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Tokenized Assets; дата 2026-11-03; все денежные значения в USD. BlackRock USD Institutional Digital Liquidity Fund: капитализация=2017456774, FDV=2017456773.797649, база=total supply. Figure Heloc: капитализация=27124529647, FDV источника=27124529647, обновление=2026-11-03T21:15:53.000Z. Tether Gold: капитализация=3167378577, FDV источника=3239508371, обновление=2026-11-03T21:15:53.000Z. Ondo US Dollar Yield: капитализация=2391376090, FDV источника=2391376090, обновление=2026-11-03T21:15:53.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-products&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «How technology aids insurers’ investment teams | Aladdin by BlackRock\nHow technology aids insurers’ investment teams | Aladdin by BlackRock\nHow technology can offer relief to insurers’ investment teams\nHow technology aids insurers’ investment teams | Aladdin by BlackRock\nHow technology can offer relief to insurers’ investment teams\nPreviously appeared on Institutional Investor\nHow technology can offer relief to insurers’ investment teams».",
+      "source": "https://www.blackrock.com/aladdin/discover/news/technology-for-insurers-investment-teams",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «News & Press Releases | Aladdin by BlackRock\nNews & Press Releases | Aladdin by BlackRock\nPress Releases\nNews & Press Releases | Aladdin by BlackRock\nPress Releases\nPreqin Forecasts Global Private Markets AUM to Exceed $34 Trillion by end of 2031\nPress Releases\nPreqin Forecasts Global Private Markets AUM to Exceed $34 Trillion by end of 2031».",
+      "source": "https://www.blackrock.com/aladdin/discover/press-release",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив BUIDL.",
+      "source": "https://www.coingecko.com/en/coins/blackrock-usd-institutional-digital-liquidity-fund",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «KYC Utility\nBUIDL adheres to high KYC/AML standards and only permits token transfers to whitelisted investors.\nKey Features of\nBUIDL Token\nA tokenized fund on a public blockchain.\nBUIDL Token\nA tokenized fund on a public blockchain.\nBUIDL adheres to high KYC/AML standards and only permits token transfers to whitelisted investors.».",
+      "source": "https://securitize.io/blackrock/buidl",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «How to measure risk for structured products | Aladdin by BlackRock\nThe value of revaluation\nHow to measure risk for structured products | Aladdin by BlackRock\nThe value of revaluation\nAdvisors use structured products in portfolio construction for reasons as varied as the attributes of these assets.\nThe value of revaluation\nAdvisors use structured products in portfolio construction for reasons as varied as the attributes of these assets.».",
+      "source": "https://www.blackrock.com/aladdin/platforms/solutions/aladdin-wealth/insights/value-of-revaluation",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Daily Dividend Payouts\nDividends are accrued each calendar day to the holder of record at 3:00pm ET, and paid out the following business day in the form of new BUIDL tokens.3\nDaily Dividend Payouts\nDividends are accrued each calendar day to the holder of record at 3:00pm ET, and paid out the following business day in the form of new BUIDL tokens.3\n(1) As of April 2026. (2) Peer-to-peer transfers occur between parties that are not agents of the Fund and will not have any obligation to purchase an».",
+      "source": "https://securitize.io/blackrock/buidl",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Предложение токена раскрыто» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «BlackRock USD Institutional Digital Liquidity Fund: капитализация=2017456774, FDV=2017456773.797649, база=total supply.\nБаза FDV источника может отличаться от max supply.».",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-products&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Update Token Info\nUpdate Name Tag or Label\nSubmit Burn Details\nUpdate Name Tag or Label\nSubmit Burn Details\nUpdate Name Tag or Label\nSubmit Burn Details\nReport/Flag Address\nSubmit Burn Details\nReport/Flag Address».",
+      "source": "https://etherscan.io/token/0x7712c34205737192402172409a8f7ccef8aa2aec",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений. Найдены исторические материалы; они не подтверждают текущие оставшиеся обязательства и будущие разблокировки. Связанный фрагмент, который ещё не доказывает ответ: «Three Key Trends Driving Transparency in Private Markets | Aladdin by BlackRock\nThree Key Trends Driving Transparency in Private Markets | Aladdin by BlackRock\nThree key trends driving the need for transparency in private markets\nThree Key Trends Driving Transparency in Private Markets | Aladdin by BlackRock\nThree key trends driving the need for transparency in private markets\nInvestors need a connected platform for data, analytics, and risk oversight.\nThree key trends driving the need for trans».",
+      "source": "https://www.blackrock.com/aladdin/discover/blog/three-key-trends-driving-need-for-transparency-in-private-markets",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «График разблокировок известен» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Integrated Private Markets Technology | Aladdin by BlackRock\nBlackRock Aladdin Drives Private Markets Transparency By Unifying Pre- and Post-Investment Tech On a Single Platform\nIntegrated Private Markets Technology | Aladdin by BlackRock\nBlackRock Aladdin Drives Private Markets Transparency By Unifying Pre- and Post-Investment Tech On a Single Platform\neFront, the private markets platform by Aladdin, integrates Preqin capabilities to build data-rich market context and powerful analytics into in».",
+      "source": "https://www.blackrock.com/aladdin/discover/press-release/blackrock-aladdin-drives-private-markets-transparency",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T21:16:50.276692+00:00: рассмотрено 50 крупных адресов BlackRock USD Institutional Digital Liquidity Fund. 0xEd71aa0dA4fdBA512FfA398fcFf9db8C49A5Cf72 — Без публичной метки (адрес): 31.8852%; 0x713742701e5aec2E31C272705D85Aa8C3a51A258 — Без публичной метки (адрес): 18.3440%; 0xE827ABf9F462Ac4f147753D86bc5f91E186E4E9c — TransparentUpgradeableProxy (контракт): 9.2017%; 0xa318d9aF160110330d7E3B56cb7Da0D9F7d6d67b — Без публичной метки (адрес): 6.2225%; 0xb48CFe40Ab635F6875b570D391dff805cF3ACC32 — Без публичной метки (адрес): 5.0277%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x7712c34205737192402172409a8f7ccef8aa2aec/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Ликвидность исследована» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Aladdin liquidity models utilize bid-ask spreads, volatility, and average daily trading volumes as the main inputs into liquidity assessment of a portfolio’s holdings.\nOne of the tools applies liquidity stressors to see the impact of a recent increase in trading volumes and spread widening.\nSovereign Bond Liquidity Dynamics on Aladdin® | Aladdin by BlackRock\nSovereign Bond Liquidity Dynamics on Aladdin® | Aladdin by BlackRock\nSovereign bond liquidity dynamics on Aladdin®».",
+      "source": "https://www.blackrock.com/aladdin/discover/insights/sovereign-bond-liquidity-dynamics-on-aladdin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Tokenized Assets; дата 2026-11-03; все денежные значения в USD. BlackRock USD Institutional Digital Liquidity Fund: капитализация=2017456774, FDV=2017456773.797649, база=total supply. Figure Heloc: капитализация=27124529647, FDV источника=27124529647, обновление=2026-11-03T21:15:53.000Z. Tether Gold: капитализация=3167378577, FDV источника=3239508371, обновление=2026-11-03T21:15:53.000Z. Ondo US Dollar Yield: капитализация=2391376090, FDV источника=2391376090, обновление=2026-11-03T21:15:53.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-products&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Weekly and monthly VIP rewards. $40,000 weekly slots and live-casino tournament\nERC-20\nSource Code (Proxy)\nERC-20\nSource Code (Proxy)\nImplementation:\nSource Code (Proxy)\nImplementation:\nSource Code (Proxy)\nImplementation:\n0x603Bb690...bE7fB83b2».",
+      "source": "https://etherscan.io/token/0x7712c34205737192402172409a8f7ccef8aa2aec",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «More Options\nSol2Uml\nSubmit Audit\nSubmit Audit\nCompare\nBlockscan IDE\n🤖 Code Reader\nContract Source Code (Solidity)\nContract Security Audit\nContract Source Code (Solidity)\nContract Security Audit».",
+      "source": "https://etherscan.io/token/0x7712c34205737192402172409a8f7ccef8aa2aec",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «That, in turn, is forcing firms to reassess governance and access controls.\nAt the recent 10th Investment Data and Technology Summit, a panel of industry experts discussed the optimal model that improves visibility and control of data without dramatically increasing costs and operational overhead.\nSandra Booth, IFM’s Head of Global Investment Operations, told the conference that the choice for a hybrid model was driven by a greater need for greater transparency, control and agility.\nThe fund now».",
+      "source": "https://www.blackrock.com/aladdin/discover/news/news-insourcing-versus-outsourcing-the-data-dilemma-defying-consensus",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Danske Bank launches advisory solution with Aladdin Wealth | Aladdin by BlackRock\nDanske Bank launches advisory solution with Aladdin Wealth | Aladdin by BlackRock\nDanske Bank makes its largest-ever investment in wealth management with a new advisory solution for affluent private clients\nDanske Bank launches advisory solution with Aladdin Wealth | Aladdin by BlackRock\nDanske Bank makes its largest-ever investment in wealth management with a new advisory solution for affluent private clients\nPowe».",
+      "source": "https://www.blackrock.com/aladdin/discover/press-release/danske-bank-invests-in-advisory-solution-for-affluent-private-clients",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x7712c34205737192402172409a8f7ccef8aa2aec в сети ethereum, тип ERC-20 и тикер buidl совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x7712c34205737192402172409a8f7ccef8aa2aec",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:16:49.290360+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/blackrock-usd-institutional-digital-liquidity-fund",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:15:53+00:00.",
+      "source": "https://www.coingecko.com/en/coins/blackrock-usd-institutional-digital-liquidity-fund",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "BUIDL",
+  "network": "ethereum, tempo, binance-smart-chain, solana, avalanche, arbitrum-one, optimistic-ethereum, aptos, polygon-pos",
+  "contract": "ethereum: 0x7712c34205737192402172409a8f7ccef8aa2aec; tempo: 0xb5ff12bd8010baef823d1bfa2ce6bdc0109cbb24; binance-smart-chain: 0x2d5bdc96d9c8aabbdb38c9a27398513e7e5ef84f; solana: GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr; avalanche: 0x53fc82f14f009",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 1,
+    "circulating_supply": 2017456773.797649,
+    "total_supply": 2017456773.797649,
+    "max_supply": null,
+    "market_cap_usd": 2017456774,
+    "fdv_usd": null,
+    "volume_24h_usd": 0,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/blackrock-usd-institutional-digital-liquidity-fund; last_updated=2026-11-03T21:15:53+00:00"
+  }
+}

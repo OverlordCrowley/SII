@@ -1,0 +1,207 @@
+{
+  "name": "Quant",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/quant-network\nРыночное обновление: 2026-11-03T21:02:52+00:00\nОфициальный сайт по данным агрегатора: https://www.quant.network\n\nОписание источника (требует проверки):\nLondon-based Quant Network is set to revolutionise blockchain technology with the development of their blockchain operating system Overledger. The experienced team are determined to fulfil the original vision of the internet by creating an open trusted network for people, machines, and data to operate securely and safely.\n\nOverledger -the first interoperable blockchain operating system that facilitates internet-scale development of decentralised, multi-chain applications. Overledger has the ability to unlock and distribute value and applications across current and future blockchains. It is an agnostic platform that connects the world's networks to blockchains and ensures you're not limited to any single a vendor or technology. Overledger is the only platform that facilitates the development of internet-scales development of decentralised, multi-chain applications.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 4; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=infrastructure&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:03:23.523292+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x4a220e6096b25eadb88358cb44068a3248254675/holders · получено 2026-11-03T21:03:23.806786+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x4a220e6096b25eadb88358cb44068a3248254675 · получено 2026-11-03T21:03:23.806786+00:00\nhttps://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675 · получено 2026-11-03T21:03:23.683734+00:00\nНе удалось прочитать: https://www.quant.network/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: http://files.quant.network/files.quant.network/Quant_Overledger_Whitepaper_v0.1.pdf · Не удалось определить публичный адрес источника.\nНе удалось прочитать: https://www.quant.network/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: http://files.quant.network/sitemap.xml · Карта сайта: Не удалось определить публичный адрес источника.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nGitHub: дополнительные данные недоступны (Источник недоступен: HTTP 404.).\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 18 пробелам: найдено документов 0, ссылок в индексах 0.\nНедостаточно открытого текста для локальных выписок.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Auto (System)\nSite Settings\nEthereum Mainnet\nSite Settings\nEthereum Mainnet\nSite Settings\nEthereum Mainnet\nSepolia Testnet\nEthereum Mainnet\nSepolia Testnet».",
+      "source": "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Описана решаемая проблема» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/quant-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Source Code Interactor:\nThe Source Code Interactor is an AI-powered feature specifically designed to guide users in utilizing contract functions effectively.\nThe Source Code Interactor is an AI-powered feature specifically designed to guide users in utilizing contract functions effectively.\nView All Transactions Private Notes\nView All Transactions Private Notes\nCancel».",
+      "source": "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «View All Transactions Private Notes\nView All Transactions Private Notes\nCancel\nView All Transactions Private Notes\nCancel\nSave changes».",
+      "source": "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/quant-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Infrastructure; дата 2026-11-03; все денежные значения в USD. Quant: капитализация=2800106090, FDV=2809690154.04, база=max supply. Chainlink: капитализация=8500918195, FDV источника=11085503713, обновление=2026-11-03T21:02:52.000Z. Litecoin: капитализация=4234394553, FDV источника=4234537105, обновление=2026-11-03T21:02:52.000Z. Internet Computer: капитализация=1384751309, FDV источника=1384751741, обновление=2026-11-03T21:02:52.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=infrastructure&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Команда и её история разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/quant-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «StandardToken\nPrompt\nSave History».",
+      "source": "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив QNT.",
+      "source": "https://www.coingecko.com/en/coins/quant-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Роль токена описана» недостаточно подтверждений.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x4a220e6096b25eadb88358cb44068a3248254675/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «It assists you in understanding the parameters required for each function, provides sample values for those parameters, and demonstrates the function's behavior through interactive examples.».",
+      "source": "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Stake\n200% Bonus, Instant Withdrawals, 100K Daily Giveaways, BEST VIP Club Claim Bonus!\nMax Total Supply\n45,467,000 QNT\nHolders\n45,467,000 QNT\nHolders\n187,154  ( 0.049%)\nHolders\n187,154  ( 0.049%)\nTransfers».",
+      "source": "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=14556178.164081175; total_supply=14612493.0; max_supply=14612493.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/quant-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Update Token Info\nUpdate Name Tag or Label\nSubmit Burn Details\nUpdate Name Tag or Label\nSubmit Burn Details\nUpdate Name Tag or Label\nSubmit Burn Details\nReport/Flag Address\nSubmit Burn Details\nReport/Flag Address».",
+      "source": "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «:\n5,000,000 USD\nToken Distribution Date\n5,000,000 USD\nToken Distribution Date\n5,000,000 USD\nToken Distribution Date\n:\nToken Distribution Date\n:\n25/06/2018».",
+      "source": "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «График разблокировок известен» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/quant-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T21:03:23.806786+00:00: рассмотрено 50 крупных адресов Quant. 0x4a220E6096B25EADb88358cb44068A3248254675 — Quant: QNT Token (контракт): 21.0062%; 0x826678aD6b1aaa5e1f20E079333D9b66ab22d78b — Без публичной метки (адрес): 1.3196%; 0x48E9Af81fB93d144Ad4683FCF219974c8304a170 — Без публичной метки (адрес): 1.3196%; 0x7513Ae7E87290094B17b35e26cDb537170634C57 — Без публичной метки (адрес): 0.9737%; 0x5a52E96BAcdaBb82fd05763E25335261B270Efcb — Binance: Hot Wallet (адрес): 0.6758%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x4a220e6096b25eadb88358cb44068a3248254675/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Ликвидность исследована» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/quant-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Infrastructure; дата 2026-11-03; все денежные значения в USD. Quant: капитализация=2800106090, FDV=2809690154.04, база=max supply. Chainlink: капитализация=8500918195, FDV источника=11085503713, обновление=2026-11-03T21:02:52.000Z. Litecoin: капитализация=4234394553, FDV источника=4234537105, обновление=2026-11-03T21:02:52.000Z. Internet Computer: капитализация=1384751309, FDV источника=1384751741, обновление=2026-11-03T21:02:52.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=infrastructure&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Weekly and monthly VIP rewards. $40,000 weekly slots and live-casino tournament\nERC-20\nSource Code\nSource Code\nFinance\nquant.network\nRead Custom\nWrite Custom\nSource Code Verified Exact Match\nWrite Custom\nSource Code Verified Exact Match».",
+      "source": "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «More Options\nSol2Uml\nSubmit Audit\nSubmit Audit\nCompare\nBlockscan IDE\n🤖 Code Reader\nContract Source Code (Solidity)\nContract Security Audit\nContract Source Code (Solidity)\nContract Security Audit».",
+      "source": "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Права администраторов разобраны» недостаточно подтверждений.",
+      "source": "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Response Rules:\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for thorough code review, security audits, or professional advice.\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for t».",
+      "source": "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x4a220e6096b25eadb88358cb44068a3248254675 в сети ethereum, тип ERC-20 и тикер qnt совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:03:22.785991+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/quant-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:02:52+00:00.",
+      "source": "https://www.coingecko.com/en/coins/quant-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "QNT",
+  "network": "ethereum, energi",
+  "contract": "ethereum: 0x4a220e6096b25eadb88358cb44068a3248254675; energi: 0x462b35452e552a66b519ecf70aedb1835d434965",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 192.28,
+    "circulating_supply": 14556178.164081175,
+    "total_supply": 14612493,
+    "max_supply": 14612493,
+    "market_cap_usd": 2800106090,
+    "fdv_usd": null,
+    "volume_24h_usd": 50127744,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/quant-network; last_updated=2026-11-03T21:02:52+00:00"
+  }
+}

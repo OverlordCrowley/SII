@@ -1,0 +1,207 @@
+{
+  "name": "Cronos",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/crypto-com-chain\nРыночное обновление: 2026-11-03T21:07:54+00:00\nОфициальный сайт по данным агрегатора: https://cronos.org/\n\nОписание источника (требует проверки):\nCronos is an institutional-grade, high-performance, EVM-compatible Layer-1 blockchain built on the Cosmos SDK and integrated with the Inter-Blockchain Communication (IBC) protocol, designed as the backbone for open, compliant, and AI-accessible tokenized markets. It supports up to 60,000 transactions per second (TPS), 500ms block times, instant finality, and sub-$0.01 fees via Proof of Authority consensus.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 33; локальных выписок с проверенными цитатами: 1.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.github.com/repos/crypto-org-chain/chain-main · получено 2026-11-03T21:09:28.441262+00:00\nhttps://github.com/crypto-org-chain/chain-main/blob/master/readme.md · получено 2026-11-03T21:09:29.067149+00:00\nhttps://github.com/crypto-org-chain/chain-main/releases/tag/v8.0.1 · получено 2026-11-03T21:09:29.667472+00:00\nhttps://api.github.com/repos/crypto-org-chain/chain-main/git/trees/master?recursive=1 · получено 2026-11-03T21:09:30.587507+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T21:09:27.902957+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:09:28.292167+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b/holders · получено 2026-11-03T21:09:29.120720+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b · получено 2026-11-03T21:09:29.120720+00:00\nhttps://tokenomist.ai/crypto-com-chain · получено 2026-11-03T21:09:29.926387+00:00\nhttps://cronos.com/ · получено 2026-11-03T21:09:28.304140+00:00\nhttps://etherscan.io/token/0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b · получено 2026-11-03T21:09:29.005863+00:00\nhttps://docs.cronos.com/introduction/readme.md · получено 2026-11-03T21:09:33.726953+00:00\nhttps://docs.cronos.com/for-users/bridge/faqs-for-erc20-only-transaction-support.md · получено 2026-11-03T21:09:33.813943+00:00\nhttps://docs.cronos.com/for-dapp-developers/founder-faqs · получено 2026-11-03T21:09:34.193994+00:00\nhttps://cronos.com/learn/what-is-a-token-unlock/ · получено 2026-11-03T21:09:33.235457+00:00\nhttps://raw.githubusercontent.com/crypto-org-chain/chain-main/master/doc/vesting.md · получено 2026-11-03T21:09:33.453448+00:00\nhttps://docs.cronos.com/for-node-hosts/cronos-mainnet/upgrade-guide · получено 2026-11-03T21:09:33.459297+00:00\nhttps://docs.cronos.com/for-users/key-principles-for-wallet-security · получено 2026-11-03T21:09:34.500792+00:00\nhttps://docs.cronos.com/ · получено 2026-11-03T21:09:35.173740+00:00\nhttps://docs.cronos.com/for-dapp-developers/founder-faqs.md · получено 2026-11-03T21:09:35.260767+00:00\nhttps://docs.cronos.com/introduction/architecture.md · получено 2026-11-03T21:09:35.658403+00:00\nhttps://docs.cronos.com/for-node-hosts/cronos-mainnet/upgrade-guide.md · получено 2026-11-03T21:09:35.225159+00:00\nhttps://raw.githubusercontent.com/crypto-org-chain/chain-main/master/SECURITY.md · получено 2026-11-03T21:09:35.165244+00:00\nhttps://cronos.com/learn/what-is-an-etf/ · получено 2026-11-03T21:09:36.153355+00:00\nhttps://cronos.com/about-cro/ · получено 2026-11-03T21:09:36.131201+00:00\nhttps://docs.cronos.com/for-dapp-developers/token-contracts · получено 2026-11-03T21:09:37.322986+00:00\nhttps://docs.cronos.com/for-node-hosts/cronos-mainnet/upgrade-guide/huygen · получено 2026-11-03T21:09:37.276722+00:00\nhttps://docs.cronos.com/for-users/key-principles-for-wallet-security.md · получено 2026-11-03T21:09:36.447040+00:00\nhttps://cronos.com/learn/what-is-open-usd/ · получено 2026-11-03T21:09:37.791945+00:00\nhttps://docs.cronos.com/for-users/bridge · получено 2026-11-03T21:09:38.021280+00:00\nhttps://docs.cronos.com/ambassadors/about-the-ambassador-program · получено 2026-11-03T21:09:38.105489+00:00\nhttps://docs.cronos.com/for-dapp-developers/token-contracts.md · получено 2026-11-03T21:09:38.090805+00:00\nhttps://docs.cronos.com/for-node-hosts/cronos-mainnet/upgrade-guide/huygen-3 · получено 2026-11-03T21:09:38.039389+00:00\nНе удалось прочитать: https://whitepaper.cronos.org/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://whitepaper.cronos.org/sitemap.xml · Карта сайта: Неподдерживаемый XML карты сайта.\nНе удалось прочитать: https://cronos.com/ecosystem · Источник недоступен: HTTP 404.\nНе удалось прочитать: https://cronos.com/ecosystem/ · Источник недоступен: HTTP 404.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nTokenomist, обновление 2026-11-03T21:07:00+00:00. The next unlock for Cronos is scheduled for November 16, 2026. Released to Cronos Strategic Reserve. Объём ближайшего события в открытом тексте не раскрыт; ноль не подставлен. https://tokenomist.ai/crypto-com-chain\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 12 пробелам: найдено документов 22, ссылок в индексах 567.\nЛокальная Qwen: принято 1 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Cronos; TVL=119,209,279.15 USD. Идентификатор gecko_id=crypto-com-chain. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «What Is CRO? | About the Cronos Token | Cronos\nThe Case for CRO\nCronos is a blockchain network where stocks, crypto, and prediction markets trading settle on a shared ledger.». Сведения источника требуют проверки.",
+      "source": "https://cronos.com/about-cro/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://docs.cronos.com/for-users/bridge/faqs-for-erc20-only-transaction-support.md).\n# FAQs for transactions from/to centralized exchanges\nIt is highly recommended that all users check the networks before making the withdrawal and always begin with a small amount to make sure the transfer actually works.\nUsers may refer to this guide for more details:».",
+      "source": "https://docs.cronos.com/for-users/bridge/faqs-for-erc20-only-transaction-support.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Cronos; TVL=119,209,279.15 USD. Идентификатор gecko_id=crypto-com-chain. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «100% of revenue from Ult and Cronos Launch→buys CRO on the open market→burned every month, with each burn published». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://cronos.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Cronos: капитализация=2557105369, FDV=5037500000.0, база=max supply. Bitcoin: капитализация=1564987777968, FDV источника=1564987777968, обновление=2026-11-03T21:08:54.000Z. Ethereum: капитализация=279863138308, FDV источника=279863138308, обновление=2026-11-03T21:08:54.000Z. BNB: капитализация=91945071049, FDV источника=91945071049, обновление=2026-11-03T21:08:54.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Founder FAQs | Cronos EVM Chain Documentation\nFounder FAQs | Cronos EVM Chain Documentation\nIntroduction\nFounder FAQs | Cronos EVM Chain Documentation\nIntroduction\n📖Introduction\nYou can contact the Trust Wallet team to have your Dapp and/or token featured in the Trust Wallet’s mobile Dapp browser.».",
+      "source": "https://docs.cronos.com/for-dapp-developers/founder-faqs",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "В репозитории опубликован релиз v8.0.1 от 2026-10-08T08:56:13Z. Это подтверждение поставки ПО, а не всего roadmap; архивированность репозитория: False.",
+      "source": "https://github.com/crypto-org-chain/chain-main/releases/tag/v8.0.1",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив CRO.",
+      "source": "https://www.coingecko.com/en/coins/crypto-com-chain",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Transaction fees are paid in Cronos ($CRO), a blue chip cryptocurrency.». Сведения источника требуют проверки.",
+      "source": "https://docs.cronos.com/introduction/readme.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Transaction fees are paid in Cronos ($CRO), a blue chip cryptocurrency.». Сведения источника требуют проверки.",
+      "source": "https://docs.cronos.com/introduction/readme.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «As users trade, fee revenue flows back to CRO through staking rewards, buybacks, and burns.». Сведения источника требуют проверки.",
+      "source": "https://cronos.com/about-cro/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=50756612706.87111; total_supply=99017902762.28134; max_supply=100000000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/crypto-com-chain",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Ult\nCrypto, stocks, commodities, sports and predictions in one self-custody app.Download Ult→\n100% of revenue from Ult and Cronos Launch→buys CRO on the open market→burned every month, with each burn published». Сведения источника требуют проверки.",
+      "source": "https://cronos.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T21:07:00+00:00. Распределение: «The Cronos allocation includes Cronos Strategic Reserve at 70.00%, Cronos POS Genesis Supply at 25.00% and Staking Rewards (Block Rewards) at 5.00%.». Описание vesting: «Cronos follows a vesting schedule with allocations to the Cronos Strategic Reserve, Cronos POS Genesis Supply and Staking Rewards (Block Rewards). Most allocations are released through a cliff mechanism. The full unlock schedule extends into 2030.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/crypto-com-chain",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «График разблокировок известен» недостаточно подтверждений. Найдены исторические материалы; они не подтверждают текущие оставшиеся обязательства и будущие разблокировки. Связанный фрагмент, который ещё не доказывает ответ: «The next unlock for Cronos is scheduled for November 16, 2026.\nCronos follows a vesting schedule with allocations to the Cronos Strategic Reserve, Cronos POS Genesis Supply and Staking Rewards (Block Rewards).\nMost allocations are released through a cliff mechanism.\nThe full unlock schedule extends into 2030.».",
+      "source": "https://tokenomist.ai/crypto-com-chain",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T21:09:29.120720+00:00: рассмотрено 50 крупных адресов Cronos. 0x000000000000000000000000000000000000dEaD — Null: 0x00...dEaD (адрес): 86.8516%; 0xA023f08c70A23aBc7EdFc5B6b5E171d78dFc947e — Crypto.com 22 (адрес): 3.0252%; 0x20a0BEe429d6907e556205ef9d48Ab6fE6a55531 — Crypto.com: MultiSig 7 (контракт): 1.8356%; 0xebAA76C77aDd435a57b841f43252Bc770DdF62cB — Без публичной метки (адрес): 1.5000%; 0x3Fd446ea49F90530E81564c70711a332BD085DDD — Без публичной метки (адрес): 0.8560%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Ликвидность исследована» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Hard rug pulls: Sudden and severe, where project creators execute a complete exit, often by draining liquidity or manipulating the smart contract.\nCommon types of rug pulls include:\nLiquidity Pulls: Malicious actors remove liquidity from a token pool, causing the token’s value to plummet due to a lack of buyers and sellers.\nLiquidity Pulls: Malicious actors remove liquidity from a token pool, causing the token’s value to plummet due to a lack of buyers and sellers.».",
+      "source": "https://docs.cronos.com/for-users/key-principles-for-wallet-security",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Cronos: капитализация=2557105369, FDV=5037500000.0, база=max supply. Bitcoin: капитализация=1564987777968, FDV источника=1564987777968, обновление=2026-11-03T21:08:54.000Z. Ethereum: капитализация=279863138308, FDV источника=279863138308, обновление=2026-11-03T21:08:54.000Z. BNB: капитализация=91945071049, FDV источника=91945071049, обновление=2026-11-03T21:08:54.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Проверен публичный репозиторий crypto-org-chain/chain-main; лицензия: NOASSERTION; архивирован: False. Соответствие кода развёрнутой версии не установлено.",
+      "source": "https://api.github.com/repos/crypto-org-chain/chain-main",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «More Options\nSol2Uml\nSubmit Audit\nSubmit Audit\nCompare\nBlockscan IDE\n🤖 Code Reader\nContract Source Code (Solidity)\nContract Security Audit\nContract Source Code (Solidity)\nContract Security Audit».",
+      "source": "https://etherscan.io/token/0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Upgrade Guide | Cronos EVM Chain Documentation\nUpgrade Guide | Cronos EVM Chain Documentation\nIntroduction\nUpgrade Guide | Cronos EVM Chain Documentation\nIntroduction\n📖Introduction\nFOR NODE HOSTS\n📔Running Nodes in Cronos EVM Mainnet\nUpgrade Guide».",
+      "source": "https://docs.cronos.com/for-node-hosts/cronos-mainnet/upgrade-guide",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «## Coordinated Vulnerability Disclosure Policy\nWe ask security researchers to keep vulnerabilities and communications around vulnerability submissions private and confidential until a patch is developed to protect the people using Cronos.org’s protocols.\nWe ask security researchers to keep vulnerabilities and communications around vulnerability submissions private and confidential until a patch is developed to protect the people using Cronos.org’s protocols.\nCronos.org will publicly release the ».",
+      "source": "https://raw.githubusercontent.com/crypto-org-chain/chain-main/master/SECURITY.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b в сети ethereum, тип ERC-20 и тикер cro совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:09:27.803589+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/crypto-com-chain",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:07:54+00:00.",
+      "source": "https://www.coingecko.com/en/coins/crypto-com-chain",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "CRO",
+  "network": "ethereum",
+  "contract": "ethereum: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 0.050375,
+    "circulating_supply": 50756612706.87111,
+    "total_supply": 99017902762.28134,
+    "max_supply": 100000000000,
+    "market_cap_usd": 2557105369,
+    "fdv_usd": null,
+    "volume_24h_usd": 4341979,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "2026-11-16",
+    "source": "https://www.coingecko.com/en/coins/crypto-com-chain; last_updated=2026-11-03T21:07:54+00:00; vesting: https://tokenomist.ai/crypto-com-chain"
+  }
+}

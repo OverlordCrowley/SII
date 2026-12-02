@@ -1,0 +1,207 @@
+{
+  "name": "OKB",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/okb\nРыночное обновление: 2026-11-03T21:11:54+00:00\nОфициальный сайт по данным агрегатора: https://www.okx.com/\n\nОписание источника (требует проверки):\nOKEx, the 2nd most popular cryptocurrency exchange by trading volume, launched its platform token ‘OKB‘ today with 10 trading pairs. On its official support page, OKEx describes OKB is a global utility token issued by the OK Blockchain Foundation. The total available supply of OKB will be one billion tokens (1,000,000,000), with a distribution model that allocates 60% of the supply will be given out to OKEx customers for community building and during marketing campaigns. According to OKEx, the company had officially issued OKB on ERC20 protocol earlier this month. \n\nThe company denied ICO (initial coin offering) and public fundraising. Reportedly the company had stated that it would be soon shifting the token to its official OK chain and subsequently it will be applied not only on OKEx’s platform but also on other related projects. There will be in total 1 billion tokens supplied globally out of which 600 million coins will be distributed to OKEx customers for community building and marketing campaigns. Rest will be locked up for a period of 1 year to 3 years.\n\nAccording to OKEx, the company had officially issued OKB on ERC20 protocol earlier this month. The company denied ICO (initial coin offering) and public fundraising. Reportedly the company had stated that it would be soon shifting the token to its official OK chain and subsequently it will be applied not only on OKEx’s platform but also on other related projects. There will be in total 1 billion tokens supplied globally out of which 600 million coins will be distributed to OKEx customers for community building and marketing campaigns. Rest will be locked up for a period of 1 year to 3 years.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 6; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.llama.fi/protocols · получено 2026-11-03T21:13:04.977921+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-2&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:13:05.258691+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x75231f58b43240c9718dd58b4967c5114342a86c/holders · получено 2026-11-03T21:13:05.553024+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x75231f58b43240c9718dd58b4967c5114342a86c · получено 2026-11-03T21:13:05.553024+00:00\nhttps://tokenomist.ai/okb · получено 2026-11-03T21:13:07.040475+00:00\nhttps://ethplorer.ru/ru/address/0x75231f58b43240c9718dd58b4967c5114342a86c · получено 2026-11-03T21:13:05.839889+00:00\nНе удалось прочитать: https://www.okx.com/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://www.okx.com/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nliquidity: дополнительные данные недоступны (Не удалось прочитать публичный источник по HTTP(S).; Не удалось прочитать публичный источник по HTTP(S).).\nЦелевой поиск по 14 пробелам: найдено документов 0, ссылок в индексах 0.\nНедостаточно открытого текста для локальных выписок.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: OKX; TVL=28,858,937,677.69 USD. Идентификатор gecko_id=okb. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/protocols",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Описана решаемая проблема» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Есть реальные пользователи» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: OKX; TVL=28,858,937,677.69 USD. Идентификатор gecko_id=okb. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/protocols",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Layer 2 (L2); дата 2026-11-03; все денежные значения в USD. OKB: капитализация=2249861086, FDV=2249940000.0, база=max supply. Mantle: капитализация=1549147220, FDV источника=2917815704, обновление=2026-11-03T21:12:58.000Z. Arbitrum: капитализация=1084535953, FDV источника=1573589454, обновление=2026-11-03T21:12:58.000Z. POL (ex-MATIC): капитализация=981768098, FDV источника=981768098, обновление=2026-11-03T21:12:58.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-2&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Команда и её история разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив OKB.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «[OKB] OKB Token цена $107, график истории, ERC-20 эксплорер — адрес контракта Ethereum 0x75231F58b43240C9718Dd58B4967c5114342a86c | Ethplorer\n[OKB] OKB Token цена $107, график истории, ERC-20 эксплорер — адрес контракта Ethereum 0x75231F58b43240C9718Dd58B4967c5114342a86c | Ethplorer\nAdd a wallet address and QR code to invoices — MostlySame\n[OKB] OKB Token цена $107, график истории, ERC-20 эксплорер — адрес контракта Ethereum 0x75231F58b43240C9718Dd58B4967c5114342a86c | Ethplorer\nAdd a wallet add».",
+      "source": "https://ethplorer.ru/ru/address/0x75231f58b43240c9718dd58b4967c5114342a86c",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Права держателя описаны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=21000000.0; total_supply=21000000.0; max_supply=21000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:30:00+00:00. Распределение: «The OKB allocation includes Community building at 100.00%.». Описание vesting: «OKB followed a vesting schedule with allocations to the Community building. Most allocations were released through a cliff mechanism. The unlock schedule ended in 2018.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:30:00+00:00. Статус планового vesting, цитата: «OKB is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T21:13:05.553024+00:00: рассмотрено 50 крупных адресов OKB. 0x91D40E4818F4D4C57b4578d9ECa6AFc92aC8DEbE — OKX 193 (адрес): 22.3178%; 0xe5f39BE6ff0D7dA94274B552891461Cd691Cc293 — Без публичной метки (адрес): 16.3146%; 0x4A4aaA0155237881FBD5C34BfaE16e985A7B068D — OKX 154 (адрес): 7.1838%; 0xC0Bfd9D655300B198936D8fFBe036C4322c49C9e — Без публичной метки (адрес): 6.6393%; 0x2de7aCADF5a973AaddE3371109734522B5224Ec4 — Без публичной метки (адрес): 5.5164%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x75231f58b43240c9718dd58b4967c5114342a86c/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Ликвидность исследована» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Layer 2 (L2); дата 2026-11-03; все денежные значения в USD. OKB: капитализация=2249861086, FDV=2249940000.0, база=max supply. Mantle: капитализация=1549147220, FDV источника=2917815704, обновление=2026-11-03T21:12:58.000Z. Arbitrum: капитализация=1084535953, FDV источника=1573589454, обновление=2026-11-03T21:12:58.000Z. POL (ex-MATIC): капитализация=981768098, FDV источника=981768098, обновление=2026-11-03T21:12:58.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-2&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Код доступен для изучения» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Аудит доступен для изучения» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «Права администраторов разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (6). Для критерия «История инцидентов проверена» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x75231f58b43240c9718dd58b4967c5114342a86c в сети ethereum, тип ERC-20 и тикер okb совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x75231f58b43240c9718dd58b4967c5114342a86c",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:13:04.488219+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:11:54+00:00.",
+      "source": "https://www.coingecko.com/en/coins/okb",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "OKB",
+  "network": "ethereum, okex-chain, sora",
+  "contract": "ethereum: 0x75231f58b43240c9718dd58b4967c5114342a86c; okex-chain: 0xdf54b6c6195ea4d948d03bfd818d365cf175cfc2; sora: 0x0080edc40a944d29562b2dea2de42ed27b9047d16eeea27c5bc1b2e02786abe9",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 107.14,
+    "circulating_supply": 21000000,
+    "total_supply": 21000000,
+    "max_supply": 21000000,
+    "market_cap_usd": 2249861086,
+    "fdv_usd": null,
+    "volume_24h_usd": 16179680,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/okb; last_updated=2026-11-03T21:11:54+00:00; vesting: https://tokenomist.ai/okb"
+  }
+}

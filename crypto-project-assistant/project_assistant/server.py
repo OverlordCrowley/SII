@@ -27,13 +27,19 @@ def make_server(port=8765, local_ai_path=CONFIG_PATH):
             self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")
             self.send_header("Content-Security-Policy", "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:")
-            self.end_headers()
-            self.wfile.write(body)
+            try:
+                self.end_headers()
+                self.wfile.write(body)
+            except (BrokenPipeError, ConnectionResetError):
+                pass  # The browser closed or cancelled this request.
 
         def do_GET(self):
             path = urlsplit(self.path).path
-            if path == "/":
-                self.respond(200, (ROOT / "web/index.html").read_bytes(), "text/html; charset=utf-8")
+            pages = {"/": ("index.html", "text/html"), "/chat": ("chat.html", "text/html"),
+                     "/chat.css": ("chat.css", "text/css"), "/chat.js": ("chat.js", "text/javascript")}
+            if path in pages:
+                filename, kind = pages[path]
+                self.respond(200, (ROOT / "web" / filename).read_bytes(), kind + "; charset=utf-8")
             elif path == "/api/schema":
                 self.respond(200, {**assistant.knowledge, "frames": assistant.frames.frames,
                                    "network": {"nodes": assistant.network.nodes, "edges": assistant.network.edges}})
@@ -49,7 +55,7 @@ def make_server(port=8765, local_ai_path=CONFIG_PATH):
                 self.respond(404, {"error": "Страница не найдена"})
 
         def do_POST(self):
-            if self.path not in {"/api/analyze", "/api/research", "/api/local-ai/config", "/api/local-ai/check", "/api/local-ai/explain"}:
+            if self.path not in {"/api/analyze", "/api/research", "/api/local-ai/config", "/api/local-ai/check", "/api/local-ai/explain", "/api/local-ai/chat"}:
                 self.respond(404, {"error": "Неизвестная команда"})
                 return
             local_origins = {None, f"http://127.0.0.1:{self.server.server_port}", f"http://localhost:{self.server.server_port}"}
@@ -81,14 +87,17 @@ def make_server(port=8765, local_ai_path=CONFIG_PATH):
                 if self.path == "/api/local-ai/check":
                     self.respond(200, LocalAI(data).check())
                     return
-                if self.path == "/api/local-ai/explain":
-                    if not isinstance(data, dict) or set(data) - {"project", "question"}:
+                if self.path in {"/api/local-ai/explain", "/api/local-ai/chat"}:
+                    allowed = {"project", "question", "history"} if self.path.endswith("/chat") else {"project", "question"}
+                    if not isinstance(data, dict) or set(data) - allowed:
                         raise ValueError("Ожидается проект и вопрос локальной ИИ")
                     config = load_config(local_ai_path)
                     if not config["enabled"]:
                         raise ValueError("Включите локальную ИИ в настройках")
                     result = assistant.analyze(data.get("project"))
-                    result["local_ai"] = LocalAI(config).explain(result, data.get("question", ""))
+                    client = LocalAI(config)
+                    result["local_ai"] = (client.chat(result, data.get("question", ""), data.get("history"))
+                                          if self.path.endswith("/chat") else client.explain(result, data.get("question", "")))
                     self.respond(200, {**result, "markdown": markdown_report(result)})
                     return
                 result = assistant.analyze(data)

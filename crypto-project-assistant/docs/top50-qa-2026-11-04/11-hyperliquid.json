@@ -1,0 +1,207 @@
+{
+  "name": "Hyperliquid",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/hyperliquid\nРыночное обновление: 2026-11-03T20:30:51+00:00\nОфициальный сайт по данным агрегатора: https://app.hyperliquid.xyz/trade\n\nОписание источника (требует проверки):\nHyperliquid is a layer one (L1) blockchain best known for perpetual futures and spot trading. Beyond its flagship DEX trading platform, the ecosystem supports borrowing, lending, real world assets (RWAs), and a full-fledged Ethereum Virtual Machine (EVM), making it a leading force in decentralized finance (defi). \n\nJust as electronic trading dramatically improved markets in the 2000s, Hyperliquid offers an opportunity for a massive technical upgrade of the existing financial system through a transparent, efficient, and resilient blockchain. HYPE is the native token of the Hyperliquid blockchain, with a maximum supply of 1 billion.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 28; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.exchange.coinbase.com/products/HYPE-USD/book?level=2 · получено 2026-11-03T20:32:25.636283+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:32:24.784997+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-derivatives&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:32:25.051655+00:00\nhttps://api.coingecko.com/api/v3/companies/public_treasury/hyperliquid · получено 2026-11-03T20:32:26.471748+00:00\nhttps://tokenomist.ai/hyperliquid · получено 2026-11-03T20:32:26.098910+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs · получено 2026-11-03T20:32:25.450761+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/audits · получено 2026-11-03T20:32:26.501468+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/core-contributors · получено 2026-11-03T20:32:26.434188+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/points · получено 2026-11-03T20:32:26.511273+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/support · получено 2026-11-03T20:32:26.166247+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/unstaking-and-link-staking-issues · получено 2026-11-03T20:32:27.860649+00:00\nhttps://2356094849-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FyUdp569E6w18GdfqlGvJ%2Fuploads%2FRhEpax5uWlJelxdFNb9c%2F2312%20Hyperliquid%20-%20Zellic%20Audit%20Report.pdf?alt=media&token=1e76a9b0-3a04-4d44-a8c9-a468e60cf7f1 · получено 2026-11-03T20:32:30.033508+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/audits.md · получено 2026-11-03T20:32:27.331201+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/core-contributors.md · получено 2026-11-03T20:32:27.331469+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid.md · получено 2026-11-03T20:32:31.117756+00:00\nhttps://2356094849-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FyUdp569E6w18GdfqlGvJ%2Fuploads%2FuiAL7ufANHbcsrAvZgLQ%2F2308%20Hyperliquid%20-%20Zellic%20Audit%20Report.pdf?alt=media&token=7450a0f9-c2c8-4c3e-907a-5619b431e86c · получено 2026-11-03T20:32:32.825055+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/unstaking-and-link-staking-issues.md · получено 2026-11-03T20:32:31.117496+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/hyperliquid-101-for-non-crypto-audiences · получено 2026-11-03T20:32:34.248753+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/unstaking-and-link-staking-issues/unstaking-transfer-taking-more-than-7-days · получено 2026-11-03T20:32:34.211993+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/unstaking-and-link-staking-issues/staking-and-trading-account-linking-issues · получено 2026-11-03T20:32:34.136850+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees · получено 2026-11-03T20:32:35.095488+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/hyperliquid-101-for-non-crypto-audiences.md · получено 2026-11-03T20:32:35.128425+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/staking · получено 2026-11-03T20:32:35.470925+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/unstaking-and-link-staking-issues/unstaking-transfer-taking-more-than-7-days.md · получено 2026-11-03T20:32:34.953194+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees.md · получено 2026-11-03T20:32:36.218050+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/staking.md · получено 2026-11-03T20:32:36.183046+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/unstaking-and-link-staking-issues/staking-and-trading-account-linking-issues.md · получено 2026-11-03T20:32:36.343959+00:00\nhttps://hyperliquid.gitbook.io/hyperliquid-docs/trading/contract-specifications · получено 2026-11-03T20:32:36.206378+00:00\nНе удалось прочитать: https://app.hyperliquid.xyz/trade · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://hyperfoundation.org/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://app.hyperliquid.xyz/explorer/token/0x0d01dc56dcaaca66ad901c959b4011ec · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://app.hyperliquid.xyz/sitemap.xml · Карта сайта: Неподдерживаемый XML карты сайта.\nНе удалось прочитать: https://hyperfoundation.org/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nCoinCarp: CoinCarp: недостаточно валидных адресов и балансов.\nTokenomist, обновление 2026-11-03T20:29:00+00:00. The next unlock for Hyperliquid is scheduled for November 6, 2026. Released to Core Contributors. Объём ближайшего события в открытом тексте не раскрыт; ноль не подставлен. https://tokenomist.ai/hyperliquid\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 13 пробелам: найдено документов 14, ссылок в индексах 0.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Hyperliquid L1; TVL=2,608,986,639.29 USD. Идентификатор gecko_id=hyperliquid. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Hyperliquid is a performant blockchain built with the vision of a fully onchain open financial system.». Сведения источника требуют проверки.",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (28). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «* Performance: Up to 200,000 transactions per second can be processed. &#x20;\nCore development is led by Hyperliquid Labs, with multiple teams contributing to the blockchain and ecosystem.\nIndependent teams using Hyperliquid’s liquidity infrastructure (e.g., mobile apps, trading terminals, self-custodial wallets) have generated >$65M in revenue through builder codes, which monetize user activity<sup>2</sup>.\nThe ecosystem extends beyond trading, supporting borrowing, lending, minting compliant s».",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/hyperliquid-101-for-non-crypto-audiences.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Hyperliquid L1; TVL=2,608,986,639.29 USD. Идентификатор gecko_id=hyperliquid. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Perps on vehicles or wrappers that hold primarily crypto assets\nPerps tracking gold price, because PAXG-USDC already tracks gold price\nIn summary, the baseline all-in taker rate under growth mode will be between 0.0045%-0.009% (5-10x lower than the 0.045% baseline fee for validator-operated perps).». Сведения источника требуют проверки.",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Derivatives; дата 2026-11-03; все денежные значения в USD. Hyperliquid: капитализация=20382295707, FDV=85140000000.0, база=max supply. Lighter: капитализация=830645440, FDV источника=3262473862, обновление=2026-11-03T20:31:46.000Z. Derive: капитализация=330904536, FDV источника=467266848, обновление=2026-11-03T20:31:46.000Z. Pendle: капитализация=304878015, FDV источника=493494576, обновление=2026-11-03T20:31:46.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-derivatives&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (28). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «About Hyperliquid\nHyperliquid 101 for non-crypto audiences\nCore contributors\nHyperliquid 101 for non-crypto audiences\nCore contributors\nHyperliquid 101 for non-crypto audiences\nCore contributors\nOnboarding\nCore contributors\nOnboarding\nHyperCore».",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/hyperliquid-101-for-non-crypto-audiences",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (28). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Hyperliquid is a blockchain designed to upgrade the existing financial system.\nJust as electronic trading dramatically improved markets in the 2000s, Hyperliquid offers an opportunity for a massive technical upgrade of the existing financial system through a transparent, open, and performant blockchain.».",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/hyperliquid-101-for-non-crypto-audiences",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив HYPE.",
+      "source": "https://www.coingecko.com/en/coins/hyperliquid",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «HYPE is used to secure the network, pay for network costs, provide trading fee discounts, and more.». Сведения источника требуют проверки.",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/hyperliquid-101-for-non-crypto-audiences",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Staking linking\nA \"staking user\" and a \"trading user\" can be linked so that the staking user's HYPE staked can be attributed to the trading user's fees.». Сведения источника требуют проверки.",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «The staking reward rate formula is inspired by Ethereum, where the reward rate is inversely proportional to the square root of total HYPE staked.». Сведения источника требуют проверки.",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/staking",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=239406814.37414145; total_supply=951538272.9141414; max_supply=1000000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/hyperliquid",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (28). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Hyperliquid follows a vesting schedule with allocations to the Future Emissions and Community Rewards, Genesis Distribution, Core Contributors, Hyper Foundation Budget, Community Grants and HIP-2: Hyperliquidity.\nThe Hyperliquid allocation includes Genesis Distribution at 31.00%, Core Contributors at 23.80%, Hyper Foundation Budget at 6.00%, Community Grants at 0.30%, HIP-2: Hyperliquidity at 0.01% and Future Emissions and Community Rewards at 38.89%.».",
+      "source": "https://tokenomist.ai/hyperliquid",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:29:00+00:00. Распределение: «The Hyperliquid allocation includes Genesis Distribution at 31.00%, Core Contributors at 23.80%, Hyper Foundation Budget at 6.00%, Community Grants at 0.30%, HIP-2: Hyperliquidity at 0.01% and Future Emissions and Community Rewards at 38.89%.». Описание vesting: «Hyperliquid follows a vesting schedule with allocations to the Future Emissions and Community Rewards, Genesis Distribution, Core Contributors, Hyper Foundation Budget, Community Grants and HIP-2: Hyperliquidity. Most allocations are released through a cliff mechanism. The full unlock schedule extends into 2027.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/hyperliquid",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (28). Для критерия «График разблокировок известен» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The next unlock for Hyperliquid is scheduled for November 6, 2026.\nHyperliquid follows a vesting schedule with allocations to the Future Emissions and Community Rewards, Genesis Distribution, Core Contributors, Hyper Foundation Budget, Community Grants and HIP-2: Hyperliquidity.\nMost allocations are released through a cliff mechanism.\nThe full unlock schedule extends into 2027.».",
+      "source": "https://tokenomist.ai/hyperliquid",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "CoinGecko Public Treasuries, получено 2026-11-03T20:32:26.471748+00:00: 4 именованных корпоративных держателей Hyperliquid. Hyperliquid Strategies Inc.: 29275085.0 HYPE (12.228% в поле percentage_of_total_supply источника); Hyperion DeFi: 1930000.0 HYPE (0.806% в поле percentage_of_total_supply источника); Galaxy Digital Holdings Ltd: 1212527.0 HYPE (0.506% в поле percentage_of_total_supply источника); Lion Group Holding: 194727.0 HYPE (0.081% в поле percentage_of_total_supply источника). Разобран только раскрытый корпоративный сегмент, не все крупные владельцы. Данные основаны на отчётности и заявлениях; адреса компаний API не раскрыл, поэтому им не приписываются адреса из rich list. Даты индивидуальной отчётности и единая высота цепи не указаны; получение сегодня не доказывает свежесть каждого остатка. Доли использованы в определении агрегатора; это не полная доля китов, анонимных адресов, стейкинга или бирж.",
+      "source": "https://api.coingecko.com/api/v3/companies/public_treasury/hyperliquid",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase HYPE-USD, время 2026-11-03T20:32:24.899791577Z: bid=85.1 USD, ask=85.12 USD; спред=0.0235%; глубина ±2% от средней цены: bids=1,187,486.21 USD, asks=1,102,436.78 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/HYPE-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Derivatives; дата 2026-11-03; все денежные значения в USD. Hyperliquid: капитализация=20382295707, FDV=85140000000.0, база=max supply. Lighter: капитализация=830645440, FDV источника=3262473862, обновление=2026-11-03T20:31:46.000Z. Derive: капитализация=330904536, FDV источника=467266848, обновление=2026-11-03T20:31:46.000Z. Pendle: капитализация=304878015, FDV источника=493494576, обновление=2026-11-03T20:31:46.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-derivatives&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (28). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The engagement involved a review of the following targets:\nHyperliquid Contracts\nRepository https:/ /github.com/hyperliquid-dex/contracts↗\nHyperliquid Contracts\nRepository https:/ /github.com/hyperliquid-dex/contracts↗\nHyperliquid Contracts\nRepository https:/ /github.com/hyperliquid-dex/contracts↗\nVersions 204f017e52954d9c6814f1427bb66aa78bc6c07c\nRepository https:/ /github.com/hyperliquid-dex/contracts↗».",
+      "source": "https://2356094849-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FyUdp569E6w18GdfqlGvJ%2Fuploads%2FRhEpax5uWlJelxdFNb9c%2F2312%20Hyperliquid%20-%20Zellic%20Audit%20Report.pdf?alt=media&token=1e76a9b0-3a04-4d44-a8c9-a468e60cf7f1",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": true,
+      "evidence": "Прочитан PDF-аудит. Аудитор: Zellic; год в отчёте: 2023. Область проверки, цитата: «Changes since previous assessment\nThe following changes were observed in the in-scope commits:». Проверка относится только к области и версии, указанным в этом отчёте; не подтверждает аудит всей сети или текущего кода. Статус исправлений следует сверять с разделом findings/remediation отчёта.",
+      "source": "https://2356094849-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FyUdp569E6w18GdfqlGvJ%2Fuploads%2FRhEpax5uWlJelxdFNb9c%2F2312%20Hyperliquid%20-%20Zellic%20Audit%20Report.pdf?alt=media&token=1e76a9b0-3a04-4d44-a8c9-a468e60cf7f1",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (28). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Hyperliquid is a blockchain designed to upgrade the existing financial system.\nJust as electronic trading dramatically improved markets in the 2000s, Hyperliquid offers an opportunity for a massive technical upgrade of the existing financial system through a transparent, open, and performant blockchain.».",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/hyperliquid-101-for-non-crypto-audiences",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (28). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Note that this form cannot receive or view files or images for security purposes\nNote that this form cannot receive or view files or images for security purposes\nNote that applications on the HyperEVM are from independent teams building on the Hyperliquid blockchain.».",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/support",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (28). Для критерия «Сеть и актив однозначно определены» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «There are few contract-specific details and no address-specific restrictions.\nContract specifications | Hyperliquid Docs\nContract specifications | Hyperliquid Docs\nHyperliquid Docs\nContract specifications | Hyperliquid Docs\nHyperliquid Docs\nAbout Hyperliquid».",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/contract-specifications",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:32:24.289344+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/hyperliquid",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:30:51+00:00.",
+      "source": "https://www.coingecko.com/en/coins/hyperliquid",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "HYPE",
+  "network": "hyperliquid",
+  "contract": "hyperliquid: 0x0d01dc56dcaaca66ad901c959b4011ec",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 85.14,
+    "circulating_supply": 239406814.37414145,
+    "total_supply": 951538272.9141414,
+    "max_supply": 1000000000,
+    "market_cap_usd": 20382295707,
+    "fdv_usd": null,
+    "volume_24h_usd": 1231787654,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "2026-11-06",
+    "source": "https://www.coingecko.com/en/coins/hyperliquid; last_updated=2026-11-03T20:30:51+00:00; vesting: https://tokenomist.ai/hyperliquid"
+  }
+}

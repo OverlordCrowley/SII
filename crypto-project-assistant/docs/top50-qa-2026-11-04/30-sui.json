@@ -1,0 +1,207 @@
+{
+  "name": "Sui",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/sui\nРыночное обновление: 2026-11-03T20:56:45+00:00\nОфициальный сайт по данным агрегатора: https://sui.io/\n\nОписание источника (требует проверки):\nSui s a Layer 1 blockchain developed by Mysten Labs, a team founded by former lead engineers from Meta’s blockchain research division. It is designed for global adoption by providing a secure, high-speed environment for digital asset ownership and removing technical barriers for Web3 applications. The platform utilizes the Move programming language to create a safe framework and supports horizontal scaling to keep fees stable and speeds high as the network grows. Significant institutional support comes from major venture capital firms including Andreessen Horowitz, Coinbase Ventures, Circle Ventures, and YZi Labs.\n\nThe system functions by organizing data into independent objects rather than a single ledger of accounts. This object-centric data model enables parallel execution, allowing the network to process many transactions simultaneously instead of waiting for one to finish before starting the next. This architecture is built for rapid transaction finalization to ensure near-instant results. To maintain long-term stability, the network collects fees into a storage fund that rewards validators for keeping data on the network indefinitely.\n\nSui offers several advanced tools including zkLogin for easier account access and sponsored transactions that allow users to interact with apps without managing complex wallets or immediate fees. Developers can also create tailored object types that work across the entire network, which encourages innovation and deep composability. These features are designed to create a more user-friendly experience for interacting with decentralized applications and digital games.\n\nThe SUI token is central to the ecosystem, serving as the primary asset for transaction fees and on-chain utility within decentralized exchanges and lending platforms. Users participate in a proof-of-stake mechanism by locking their tokens to support validators and secure the blockchain in exchange for rewards. Additionally, token holders have a role in governance, allowing them to participate in voting on network rules and future protocol upgrades. Value moves through the system through these staking rewards and transaction fees to ensure the platform scales sustainably\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 42; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://github.com/MystenLabs/sui · получено 2026-11-03T20:57:21.713238+00:00\nhttps://api.exchange.coinbase.com/products/SUI-USD/book?level=2 · получено 2026-11-03T20:57:21.873440+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:57:20.444025+00:00\nhttps://api.coinpaprika.com/v1/tickers · получено 2026-11-03T20:57:21.736462+00:00\nhttps://api.coinpaprika.com/v1/coins/sui-sui · получено 2026-11-03T20:57:21.736462+00:00\nhttps://api.coinpaprika.com/v1/tags/layer-1-l1?additional_fields=coins · получено 2026-11-03T20:57:21.736462+00:00\nhttps://tokenomist.ai/sui · получено 2026-11-03T20:57:21.994449+00:00\nhttps://www.sui.io/ · получено 2026-11-03T20:57:21.301611+00:00\nhttps://raw.githubusercontent.com/MystenLabs/sui/main/doc/paper/sui.pdf · получено 2026-11-03T20:57:21.153387+00:00\nhttps://docs.sui.io/ · получено 2026-11-03T20:57:22.260441+00:00\nhttps://docs.sui.io/skills · получено 2026-11-03T20:57:22.162392+00:00\nhttps://docs.sui.io/getting-started · получено 2026-11-03T20:57:22.157686+00:00\nhttps://docs.sui.io/develop/transactions/ · получено 2026-11-03T20:57:22.874458+00:00\nhttps://docs.sui.io/references/release-notes · получено 2026-11-03T20:57:22.927093+00:00\nhttps://docs.sui.io/onchain-finance/fungible-tokens/ · получено 2026-11-03T20:57:22.874255+00:00\nhttps://www.sui.io/blog/gas-fees-explained · получено 2026-11-03T20:57:26.075996+00:00\nhttps://www.sui.io/about · получено 2026-11-03T20:57:26.409545+00:00\nhttps://status.sui.io/history · получено 2026-11-03T20:57:26.340101+00:00\nhttps://www.sui.io/blog/suins-governance-voting-rewards · получено 2026-11-03T20:57:26.010067+00:00\nhttps://www.sui.io/blog/unlock-sui-with-the-right-wallet · получено 2026-11-03T20:57:25.978981+00:00\nhttps://www.sui.io/blog/suins-ns-token-distribution-plan · получено 2026-11-03T20:57:26.059555+00:00\nhttps://www.sui.io/blog/security-audits-and-move-registry · получено 2026-11-03T20:57:26.601652+00:00\nhttps://www.sui.io/tag/governance · получено 2026-11-03T20:57:26.442272+00:00\nhttps://www.sui.io/blog/sui-mainnet-halts-resolved-after-major-upgrade.md · получено 2026-11-03T20:57:26.322073+00:00\nhttps://www.sui.io/blog/storage-fees-explained · получено 2026-11-03T20:57:27.567075+00:00\nhttps://www.sui.io/founder-starter-pack · получено 2026-11-03T20:57:27.536286+00:00\nhttps://status.sui.io/history.rss · получено 2026-11-03T20:57:27.723350+00:00\nhttps://www.sui.io/blog/how-sui-engages-with-independent-audits · получено 2026-11-03T20:57:27.642615+00:00\nhttps://www.sui.io/tag/governance?2cf878f6_page=2 · получено 2026-11-03T20:57:28.458796+00:00\nhttps://www.sui.io/security · получено 2026-11-03T20:57:27.997643+00:00\nhttps://raw.githubusercontent.com/sui-foundation/security-audits/main/docs/ecvrf.pdf · получено 2026-11-03T20:57:29.700277+00:00\nhttps://status.sui.io/history.atom · получено 2026-11-03T20:57:29.546775+00:00\nhttps://raw.githubusercontent.com/sui-foundation/security-audits/main/docs/sui_misc_audit.pdf · получено 2026-11-03T20:57:29.708962+00:00\nhttps://www.sui.io/blog/real-vision-integrates-sui · получено 2026-11-03T20:57:29.771259+00:00\nhttps://raw.githubusercontent.com/sui-foundation/security-audits/main/docs/VM%20Rewrite%20-%20Zellic%20Audit%20Report.pdf · получено 2026-11-03T20:57:30.357483+00:00\nhttps://raw.githubusercontent.com/sui-foundation/security-audits/main/docs/mysten_walrus_contracts_audit_final.pdf · получено 2026-11-03T20:57:30.332738+00:00\nhttps://raw.githubusercontent.com/sui-foundation/security-audits/main/docs/Groth16.pdf · получено 2026-11-03T20:57:30.650754+00:00\nhttps://docs.sui.io/develop/transaction-payment/gas-in-sui · получено 2026-11-03T20:57:32.116643+00:00\nhttps://raw.githubusercontent.com/sui-foundation/security-audits/main/docs/Secp256r1.pdf · получено 2026-11-03T20:57:32.162165+00:00\nhttps://github.com/MystenLabs/sui/releases · получено 2026-11-03T20:57:32.762501+00:00\nhttps://www.sui.io/blog/how-to-stake-on-sui · получено 2026-11-03T20:57:31.838451+00:00\nhttps://docs.sui.io/onchain-finance/fungible-tokens/token-vesting-strategies · получено 2026-11-03T20:57:32.318192+00:00\nНе удалось прочитать: https://suiscan.xyz/mainnet/home · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nGitHub API недоступен: доступность кода проверена через публичную страницу репозитория.\nCoinGecko peers: Источник недоступен: HTTP 429.\nCoinCarp: CoinCarp: не найден точный контракт исследуемого токена.\nCoinGecko Treasuries: Источник недоступен: HTTP 429.\nDatawallet Treasuries: Источник недоступен: HTTP 404.\nTokenomist, обновление 2026-11-03T20:53:00+00:00. The next unlock for Sui is scheduled for December 1, 2026. Released to Community Reserve. Объём ближайшего события в открытом тексте не раскрыт; ноль не подставлен. https://tokenomist.ai/sui\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 10 пробелам: найдено документов 27, ссылок в индексах 2591.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Sui; TVL=455,887,155.18 USD. Идентификатор gecko_id=sui. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Repository files navigation\nWelcome to Sui\nSui is a next-generation smart contract platform with high throughput, low latency, and an asset-oriented programming model powered by the Move programming language.». Сведения источника требуют проверки.",
+      "source": "https://github.com/MystenLabs/sui",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «The language is platform-agnostic, and in ad-\ndition to being adopted by Sui, it has been gaining popularity on». Сведения источника требуют проверки.",
+      "source": "https://raw.githubusercontent.com/MystenLabs/sui/main/doc/paper/sui.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Sui; TVL=455,887,155.18 USD. Идентификатор gecko_id=sui. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Fee computation\nAs a decentralized, permissionless network, anyone can set up a Validator to help support Sui's infrastructure.». Сведения источника требуют проверки.",
+      "source": "https://www.sui.io/blog/gas-fees-explained",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Экономическое сравнение с именованными проектами одной функциональной группы. CoinPaprika, функциональная группа Layer 1 (L1); дата 2026-11-03; USD. Sui: капитализация=3705370280, FDV=8952240000.0 (исходный рыночный снимок проекта). Bitcoin: капитализация=1564042416751, расчётный FDV=1633454997918.46281000000, обновление=2026-11-03T20:54:13Z; Ethereum: капитализация=279796108153, расчётный FDV=275321730392.274473678214, обновление=2026-11-03T20:54:13Z; Solana: капитализация=55157098121, расчётный FDV=59518961022.20153668773546, обновление=2026-11-03T20:54:13Z. FDV аналогов = цена × положительное max supply, иначе total supply; неизвестные величины не заменяются нулём. Категория задана агрегатором и не означает одинаковую технологию, риск или справедливую цену; источники могут различаться методикой.",
+      "source": "https://api.coinpaprika.com/v1/tickers",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Sui Ecosystem\nSui Basecamp 2025 Lands in Dubai with Hands-on Access to SuiPlay0X1 and Other Unveils\nJoin the global Sui ecosystem in Dubai May 1-2, 2025 as Mysten Co-Founder and Sui creator, Evan Cheng, Real Vision CEO, Raoul Pal, and more leading voices drop big news and unveil Sui’s roadmap.». Сведения источника требуют проверки.",
+      "source": "https://www.sui.io/tag/governance?2cf878f6_page=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (42). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «<rss version=\"2.0\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\">\n<channel>\n<title>Sui Status - Incident History</title>\n<channel>\n<title>Sui Status - Incident History</title>\n<channel>\n<title>Sui Status - Incident History</title>\n<link>https://status.sui.io</link>\n<title>Sui Status - Incident History</title>».",
+      "source": "https://status.sui.io/history.rss",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив SUI.",
+      "source": "https://www.coingecko.com/en/coins/sui",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «The SUI token is used to pay for gas, and is also used as delegated stake on authorities within an epoch.». Сведения источника требуют проверки.",
+      "source": "https://github.com/MystenLabs/sui",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «The SUI token is used to pay for gas, and is also used as delegated stake on authorities within an epoch.». Сведения источника требуют проверки.",
+      "source": "https://github.com/MystenLabs/sui",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «The stake rewards that accrue from this activity pay the Validators to offset the costs of storing data on Sui.». Сведения источника требуют проверки.",
+      "source": "https://www.sui.io/blog/storage-fees-explained",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=4139043544.1303763; total_supply=10000000000.0; max_supply=10000000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/sui",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (42). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Creation functioncoin::create_currencycoin_registry::new_currency or coin_registry::new_currency_with_otw\nMetadata storageStandalone CoinMetadata objectCentralized in CoinRegistry at address 0xc\nSupply modelsUncontrolled onlyFixed, burn-only, or uncontrolled\nMetadata storageStandalone CoinMetadata objectCentralized in CoinRegistry at address 0xc\nSupply modelsUncontrolled onlyFixed, burn-only, or uncontrolled\nMetadata storageStandalone CoinMetadata objectCentralized in CoinRegistry at address 0xc».",
+      "source": "https://docs.sui.io/onchain-finance/fungible-tokens/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:53:00+00:00. Распределение: «The Sui allocation includes Community Access Program at 5.82%, Mysten Labs Treasury at 1.63%, Allocated, Released After 2030 at 52.17%, Community Reserve at 10.65%, Stake Subsidies at 9.49%, Series A at 7.14%, Series B at 6.96% and Early Contributors at 6.13%.». Описание vesting: «Sui follows a vesting schedule with allocations to the Allocated, Released After 2030, Community Reserve, Stake Subsidies, Series A, Series B, Early Contributors, Community Access Program and Mysten Labs Treasury. Most allocations are released through a cliff mechanism. The full unlock schedule extends into 2030.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/sui",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (42). Для критерия «График разблокировок известен» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «StrategyHow tokens releaseExample contract\nCliffAll tokens release after the cliff period passescliff.move\nGradedTokens release gradually, often in equal portions, during the vesting periodNo dedicated example.\nCliffAll tokens release after the cliff period passescliff.move\nGradedTokens release gradually, often in equal portions, during the vesting periodNo dedicated example.\nHybridCombines models, such as a cliff followed by linear releasehybrid.move\nBackloadedMost tokens release near the end o».",
+      "source": "https://docs.sui.io/onchain-finance/fungible-tokens/token-vesting-strategies",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (42). Для критерия «Концентрация владения разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «How the SuiNS Token Distribution Supports Community Governance\nHow the SuiNS Token Distribution Supports Community Governance\nSui Basecamp starts this week.\nResearch\nSui blog\nHow the SuiNS Token Distribution Supports Community Governance\nSui blog\nHow the SuiNS Token Distribution Supports Community Governance».",
+      "source": "https://www.sui.io/blog/suins-ns-token-distribution-plan",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase SUI-USD, время 2026-11-03T20:57:21.014057487Z: bid=0.8953 USD, ask=0.8954 USD; спред=0.0112%; глубина ±2% от средней цены: bids=838,798.11 USD, asks=557,297.87 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/SUI-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "CoinPaprika, функциональная группа Layer 1 (L1); дата 2026-11-03; USD. Sui: капитализация=3705370280, FDV=8952240000.0 (исходный рыночный снимок проекта). Bitcoin: капитализация=1564042416751, расчётный FDV=1633454997918.46281000000, обновление=2026-11-03T20:54:13Z; Ethereum: капитализация=279796108153, расчётный FDV=275321730392.274473678214, обновление=2026-11-03T20:54:13Z; Solana: капитализация=55157098121, расчётный FDV=59518961022.20153668773546, обновление=2026-11-03T20:54:13Z. FDV аналогов = цена × положительное max supply, иначе total supply; неизвестные величины не заменяются нулём. Категория задана агрегатором и не означает одинаковую технологию, риск или справедливую цену; источники могут различаться методикой.",
+      "source": "https://api.coinpaprika.com/v1/tickers",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Без авторизации прочитана публичная страница репозитория MystenLabs/sui со ссылками на исходники, например https://github.com/MystenLabs/sui/tree/main/crates. GitHub API недоступен; лицензия, даты релизов и соответствие кода развёрнутой версии этой проверкой не установлены.",
+      "source": "https://github.com/MystenLabs/sui",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": true,
+      "evidence": "Прочитан PDF-аудит. Аудитор: OtterSec; год в отчёте: 2025. Область проверки, цитата: «All Rights Reserved. 3 / 26\n02 — Scope\nThe source code was delivered to us in a Git repository at https://github.com/MystenLabs/walrus.». Проверка относится только к области и версии, указанным в этом отчёте; не подтверждает аудит всей сети или текущего кода. Статус исправлений следует сверять с разделом findings/remediation отчёта.",
+      "source": "https://raw.githubusercontent.com/sui-foundation/security-audits/main/docs/mysten_walrus_contracts_audit_final.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (42). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Governance\nThe Agentic Economy is Coming to Sui as Agentic Finance Protocol, Beep, Emerges from Stealth\nThe world’s largest AI models can now remote control DeFi via Sui’s first agentic wallet framework, Beep.\nSui Governance: Network Voting & Updates\nSui Governance: Network Voting & Updates\nSui Basecamp starts this week.\nTrusted data layer\nSeal\nEncryption with access control».",
+      "source": "https://www.sui.io/tag/governance",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Announcements\nSui Mainnet Halts Resolved After Major Upgrade\nSummary On Thursday, May 28 and Friday, May 29, 2026, Sui Mainnet experienced three outage incidents.». Сведения источника требуют проверки.",
+      "source": "https://www.sui.io/blog/suins-governance-voting-rewards",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Sui has a native token called SUI, with a fixed supply.». Сведения источника требуют проверки.",
+      "source": "https://github.com/MystenLabs/sui",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:57:20.211443+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/sui",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:56:45+00:00.",
+      "source": "https://www.coingecko.com/en/coins/sui",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "SUI",
+  "network": "sui",
+  "contract": "sui: 0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 0.895224,
+    "circulating_supply": 4139043544.1303763,
+    "total_supply": 10000000000,
+    "max_supply": 10000000000,
+    "market_cap_usd": 3705370280,
+    "fdv_usd": null,
+    "volume_24h_usd": 257721749,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "2026-12-01",
+    "source": "https://www.coingecko.com/en/coins/sui; last_updated=2026-11-03T20:56:45+00:00; vesting: https://tokenomist.ai/sui"
+  }
+}

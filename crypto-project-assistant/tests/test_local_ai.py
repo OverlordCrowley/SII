@@ -127,12 +127,55 @@ class LocalAITests(unittest.TestCase):
         self.config_path.unlink()
         self.assertEqual(load_config(self.config_path), DEFAULTS)
 
+    def test_corrupt_config_message_names_the_actual_file(self):
+        self.config_path.write_text('broken', encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'ai.json'):
+            load_config(self.config_path)
+
+    def test_deterministic_explanations_do_not_call_the_unavailable_model(self):
+        client = LocalAI({**DEFAULTS, 'enabled': True, 'base_url': 'http://127.0.0.1:1'})
+        with patch.object(client, 'request', side_effect=LocalAIError('недоступна')) as request:
+            for question in ['Абракадабра qqq', 'Можно ли купить монету?', 'Какой балл у проекта?']:
+                with self.subTest(question=question):
+                    self.assertFalse(client.explain(self.result, question)['model_selection'])
+            self.assertFalse(request.called)
+            with self.assertRaises(LocalAIError):
+                client.explain(self.result, 'Что не хватает?')
+
+    def test_frame_find_warns_about_unknown_slot_but_exits_zero(self):
+        with tempfile.TemporaryDirectory() as directory:
+            run = subprocess.run([sys.executable, '-m', 'project_assistant', 'frame', '--state', str(Path(directory) / 'f.json'),
+                                  'find', 'no_such_slot_xyz', '1'], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(run.returncode, 0)
+        self.assertIn('no_such_slot_xyz', run.stderr)
+
     def test_auto_model_and_v1_url(self):
         config = {**self.config, 'base_url': self.config['base_url'] + '/v1'}
         self.assertEqual(LocalAI(config).check()['model'], 'qwen-local')
         self.assertEqual(self.api('/api/local-ai/check', config)['model'], 'qwen-local')
         with self.assertRaisesRegex(LocalAIError, 'не найдена'):
             LocalAI({**config, 'model': 'missing'}).check()
+
+    def test_chat_page_and_assets_are_served_with_correct_content_types(self):
+        for path, kind, marker in [('/chat', 'text/html', 'Сообщение Криптоскопу'),
+                                    ('/chat.css', 'text/css', '.chat-app'),
+                                    ('/chat.js', 'text/javascript', '/api/local-ai/chat')]:
+            with self.subTest(path=path), urlopen(self.url + path) as response:
+                self.assertEqual(response.headers.get_content_type(), kind)
+                self.assertIn(marker, response.read().decode('utf-8'))
+
+    def test_chat_endpoint_keeps_expert_result_and_includes_the_answer_in_the_report(self):
+        answer = {'model': 'qwen-local', 'base_url': self.config['base_url'], 'question': 'Расскажи о монете',
+                  'content': 'Ответ о выбранной монете.', 'truncated': False}
+        history = [{'role': 'user', 'content': 'Предыдущий вопрос'}]
+        with patch.object(LocalAI, 'chat', return_value=answer) as chat:
+            data = self.api('/api/local-ai/chat', {'project': self.profile, 'question': answer['question'], 'history': history})
+        self.assertEqual(data['score'], self.result['score'])
+        self.assertEqual(data['local_ai'], answer)
+        self.assertIn(answer['content'], data['markdown'])
+        self.assertEqual(chat.call_args.args[1:], (answer['question'], history))
+        self.assertIn('ожидается', self.assert_api_error(400, '/api/local-ai/chat', {'project': self.profile, 'messages': []}).lower())
+        self.assert_api_error(403, '/api/local-ai/chat', {'project': self.profile, 'question': 'test'}, 'https://example.com')
 
     def test_generation_receives_bounded_expert_context(self):
         data = self.api('/api/local-ai/explain', {'project': self.profile, 'question': 'Почему важен vesting?'})

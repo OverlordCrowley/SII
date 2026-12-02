@@ -1,0 +1,207 @@
+{
+  "name": "Hedera",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/hedera-hashgraph\nРыночное обновление: 2026-11-03T20:59:50+00:00\nОфициальный сайт по данным агрегатора: https://www.hedera.com/\n\nОписание источника (требует проверки):\nHedera is a decentralized public network where developers can build secure, fair applications with near real-time consensus. The platform is owned and governed by a council of global innovators including Avery Dennison, Boeing, Deutsche Telekom, DLA Piper, FIS (WorldPay), Google, IBM, LG Electronics, Magalu, Nomura, Swirlds, Tata Communications, University College London (UCL), Wipro, and Zain Group. \n\nThe Hedera Consensus Service (HCS) acts as a trust layer for any application or permissioned network and allows for the creation of an immutable and verifiable log of messages. Application messages are submitted to the Hedera network for consensus, given a trusted timestamp, and fairly ordered. Use HCS to track assets across a supply chain, create auditable logs of events in an advertising platform, or even use it as a decentralized ordering service.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 2; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T21:00:59.298476+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:00:59.718030+00:00\nНе удалось прочитать: https://www.hedera.com/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://hedera.com/news · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://hedera.com/wp-content/uploads/2025/12/hh_whitepaper.pdf · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://hashscan.io/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://www.hedera.com/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://hedera.com/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nGitHub: дополнительные данные недоступны (Источник недоступен: HTTP 404.).\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nCoinCarp: Источник недоступен: HTTP 404.\nCoinGecko Treasuries: Источник недоступен: HTTP 404.\nDatawallet Treasuries: Источник недоступен: HTTP 404.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 18 пробелам: найдено документов 0, ссылок в индексах 0.\nНедостаточно открытого текста для локальных выписок.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Hedera; TVL=25,430,560.12 USD. Идентификатор gecko_id=hedera-hashgraph. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Описана решаемая проблема» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Есть реальные пользователи» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Hedera; TVL=25,430,560.12 USD. Идентификатор gecko_id=hedera-hashgraph. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Hedera: капитализация=3082507212, FDV=3477000000.0, база=max supply. Bitcoin: капитализация=1565136208839, FDV источника=1565136208839, обновление=2026-11-03T20:59:50.000Z. Ethereum: капитализация=279845192761, FDV источника=279845192761, обновление=2026-11-03T20:59:50.000Z. BNB: капитализация=91966035920, FDV источника=91966035920, обновление=2026-11-03T20:59:50.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Команда и её история разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив HBAR.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Роль токена описана» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Права держателя описаны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=44327151978.78103; total_supply=50000000000.0; max_supply=50000000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «График разблокировок известен» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Концентрация владения разобрана» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Ликвидность исследована» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Hedera: капитализация=3082507212, FDV=3477000000.0, база=max supply. Bitcoin: капитализация=1565136208839, FDV источника=1565136208839, обновление=2026-11-03T20:59:50.000Z. Ethereum: капитализация=279845192761, FDV источника=279845192761, обновление=2026-11-03T20:59:50.000Z. BNB: капитализация=91966035920, FDV источника=91966035920, обновление=2026-11-03T20:59:50.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Код доступен для изучения» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Аудит доступен для изучения» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Права администраторов разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «История инцидентов проверена» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Сеть и актив однозначно определены» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:00:59.131186+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:59:50+00:00.",
+      "source": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "HBAR",
+  "network": "Hedera",
+  "contract": "Нативный актив; адрес контракта не применяется",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 0.06954,
+    "circulating_supply": 44327151978.78103,
+    "total_supply": 50000000000,
+    "max_supply": 50000000000,
+    "market_cap_usd": 3082507212,
+    "fdv_usd": null,
+    "volume_24h_usd": 39990640,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/hedera-hashgraph; last_updated=2026-11-03T20:59:50+00:00"
+  }
+}

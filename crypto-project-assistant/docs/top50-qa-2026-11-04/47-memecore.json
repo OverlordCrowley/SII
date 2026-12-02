@@ -1,0 +1,207 @@
+{
+  "name": "MemeCore",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/memecore\nРыночное обновление: 2026-11-03T21:16:58+00:00\nОфициальный сайт по данным агрегатора: https://memecore.com/\n\nОписание источника (требует проверки):\nMemeCore is the first Layer 1 blockchain, built for Meme 2.0 — a new paradigm where meme coins transcend speculation to become engines of culture, value, and community coordination. In this new era, memes are not just content — they are currency, governance, and creative expression.\n\nMission\nTo structure and sustain the meme viral economy, empowering anyone to launch tokens, earn from cultural contributions, and build openly in a decentralized, meme-native environment.\n\nVision\nMemeCore envisions a world where meme coins are vehicles of shared ownership and viral innovation. Every social post, meme remix, and on-chain action becomes a part of an economic feedback loop — fueling a participatory ecosystem where culture is capital.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 27; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:18:02.394034+00:00\nhttps://memecore.com/ · получено 2026-11-03T21:18:02.152181+00:00\nhttps://docs.memecore.com/ · получено 2026-11-03T21:18:01.696248+00:00\nhttps://memecorescan.io/ · получено 2026-11-03T21:18:02.514759+00:00\nhttps://docs.memecore.com/memecore/transaction-fees-and-burn · получено 2026-11-03T21:18:03.178114+00:00\nhttps://docs.memecore.com/memecore/token · получено 2026-11-03T21:18:03.128864+00:00\nhttps://docs.memecore.com/support/ecosystem · получено 2026-11-03T21:18:03.067213+00:00\nhttps://docs.memecore.com/memecore/what-is-meme-2.0 · получено 2026-11-03T21:18:03.361010+00:00\nhttps://docs.memecore.com/memecore/token/token-allocation · получено 2026-11-03T21:18:03.911275+00:00\nhttps://docs.memecore.com/developer-guide/deploying-smart-contracts · получено 2026-11-03T21:18:03.939550+00:00\nhttps://docs.memecore.com/memecore/transaction-fees-and-burn.md · получено 2026-11-03T21:18:03.849713+00:00\nhttps://docs.memecore.com/memecore/token.md · получено 2026-11-03T21:18:03.957418+00:00\nhttps://docs.memecore.com/memecore/token/token-allocation.md · получено 2026-11-03T21:18:04.392134+00:00\nhttps://docs.memecore.com/guides/consensus.md · получено 2026-11-03T21:18:04.973112+00:00\nhttps://docs.memecore.com/memecore/proof-of-meme-pom/pom-contributors · получено 2026-11-03T21:18:05.958221+00:00\nhttps://docs.memecore.com/guides/consensus · получено 2026-11-03T21:18:05.380285+00:00\nhttps://docs.memecore.com/support/hardforks.md · получено 2026-11-03T21:18:05.231411+00:00\nhttps://docs.memecore.com/guides/consensus/running-a-node.md · получено 2026-11-03T21:18:06.659174+00:00\nhttps://docs.memecore.com/memecore/proof-of-meme-pom/pom-contributors.md · получено 2026-11-03T21:18:06.501964+00:00\nhttps://docs.memecore.com/guides/consensus/validator · получено 2026-11-03T21:18:06.613771+00:00\nhttps://docs.memecore.com/developer-guide/deploying-smart-contracts.md · получено 2026-11-03T21:18:06.558115+00:00\nhttps://docs.memecore.com/memecore/connect-to-memecore.md · получено 2026-11-03T21:18:07.255933+00:00\nhttps://docs.memecore.com/guides/consensus/validator.md · получено 2026-11-03T21:18:07.126798+00:00\nhttps://docs.memecore.com/developer-guide/quickstart/add-the-memecore-network-to-your-wallet · получено 2026-11-03T21:18:07.343714+00:00\nhttps://docs.memecore.com/memecore/connect-to-memecore · получено 2026-11-03T21:18:08.074385+00:00\nhttps://docs.memecore.com/guides/consensus/multi-reward · получено 2026-11-03T21:18:07.906491+00:00\nhttps://docs.memecore.com/developer-guide/quickstart/add-the-memecore-network-to-your-wallet.md · получено 2026-11-03T21:18:07.969950+00:00\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\nCoinCarp: CoinCarp: недостаточно валидных адресов и балансов.\nCoinGecko Treasuries: Источник недоступен: HTTP 404.\nDatawallet Treasuries: Источник недоступен: HTTP 404.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 16 пробелам: найдено документов 14, ссылок в индексах 62.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «> For the complete documentation index, see [llms.txt](https://docs.memecore.com/llms.txt).\nMarkdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://docs.memecore.com/guides/consensus.md).\n# Consensus\nHere is the current architecture of the MemeCore mainnet.\nHere is the current architecture of the MemeCore mainnet.».",
+      "source": "https://docs.memecore.com/guides/consensus.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «MemeCore | Playground for Meme Coins\nBuy $M\nMemeCore is the first Layer 1 blockchain, built for Meme 2.0». Сведения источника требуют проверки.",
+      "source": "https://memecore.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «$MBridged Token AddressesMRC-20Token Allocation\nPreviousMeme integrated on POM\nNext$M». Сведения источника требуют проверки.",
+      "source": "https://docs.memecore.com/memecore/token",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Whether you’re creating memes, driving viral engagement, or generating on-chain transaction volume, your contribution is measured, verified, and rewarded — fueling a participatory economy that thrives on activity, not just attention.».",
+      "source": "https://docs.memecore.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Proof of Meme (PoM)\nToken\nTransaction Fees & Burn\nToken\nTransaction Fees & Burn\nConnect to MemeCore\nTransaction Fees & Burn\nConnect to MemeCore\nTransaction Fees & Burn\nConnect to MemeCore\nGuides».",
+      "source": "https://docs.memecore.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Meme; дата 2026-11-03; все денежные значения в USD. MemeCore: капитализация=1970932488, FDV=8592000000.0, база=max supply. Dogecoin: капитализация=11795961313, FDV источника=11800145639, обновление=2026-11-03T21:16:58.000Z. Shiba Inu: капитализация=2726311008, FDV источника=2727502374, обновление=2026-11-03T21:16:58.000Z. Pepe: капитализация=2046386937, FDV источника=2046386937, обновление=2026-11-03T21:16:58.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «PoM Contributors | MemeCore Docs\nPoM Contributors | MemeCore Docs\nMemeCore Docs\nPoM Contributors | MemeCore Docs\nMemeCore Docs\n™️MemeCore\nProof of Meme (PoM)\nPoM Contributors».",
+      "source": "https://docs.memecore.com/memecore/proof-of-meme-pom/pom-contributors",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «All MemeCore hardforks are planned, coordinated upgrades shipped in a specific `gmeme` client release and activated at a predetermined block number or timestamp.\n## Hardforks\nThis page is the canonical record of all protocol upgrades (hardforks) that have been activated on the MemeCore Mainnet.\nThis page is the canonical record of all protocol upgrades (hardforks) that have been activated on the MemeCore Mainnet.\n| ---------- | --------- | --------------------------------------- | --------------».",
+      "source": "https://docs.memecore.com/support/hardforks.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив M.",
+      "source": "https://www.coingecko.com/en/coins/memecore",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «MetaMask) wallet must have M tokens and your private key is needed (for signing transactions and paying fees).». Сведения источника требуют проверки.",
+      "source": "https://docs.memecore.com/developer-guide/deploying-smart-contracts",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «MetaMask) wallet must have M tokens and your private key is needed (for signing transactions and paying fees).». Сведения источника требуют проверки.",
+      "source": "https://docs.memecore.com/developer-guide/deploying-smart-contracts",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «**Claim**\nTo claim $M rewards, users must send a `stake(0)` or `withdraw(0)` transaction to the Reward Distribution Contract.». Сведения источника требуют проверки.",
+      "source": "https://docs.memecore.com/guides/consensus.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=2293728900.14677; total_supply=5432718645.629617; max_supply=10000000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/memecore",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «* Blob base fees introduced by EIP-4844 are burned in the same way as the regular base fee — see Transaction Fees & Burn.\n### GasTree\nThe GasTree hardfork lowered the network's **minimum base fee by 100×**, from 1,500 Gwei to 15 Gwei, to make transactions on MemeCore substantially cheaper while keeping the EIP-1559 fee market and burn mechanism unchanged.\nThe GasTree hardfork lowered the network's **minimum base fee by 100×**, from 1,500 Gwei to 15 Gwei, to make transactions on MemeCore substant».",
+      "source": "https://docs.memecore.com/support/hardforks.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Token Allocation | MemeCore Docs\nToken Allocation | MemeCore Docs\nMemeCore Docs\nToken Allocation | MemeCore Docs\nMemeCore Docs\n™️MemeCore\nBridged Token Addresses\nMRC-20\nToken Allocation».",
+      "source": "https://docs.memecore.com/memecore/token/token-allocation",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «График разблокировок известен» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Ratio (Max supply)\nInitial Supply\nCliff».",
+      "source": "https://docs.memecore.com/memecore/token/token-allocation",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Концентрация владения разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Distribution across validators, delegators and PoM participants is unchanged — see Multi-reward.\n* **Token holders:** the change reduces ongoing $M issuance; see Token Allocation for the overall supply schedule.».",
+      "source": "https://docs.memecore.com/support/hardforks.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Ликвидность исследована» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Tokenomics that reward cultural momentum: Meme 2.0 captures the real drivers of meme coin value — not just speculation, but meme creation, remixing, and viral spread — and integrates them into the reward system.».",
+      "source": "https://docs.memecore.com/memecore/what-is-meme-2.0",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Meme; дата 2026-11-03; все денежные значения в USD. MemeCore: капитализация=1970932488, FDV=8592000000.0, база=max supply. Dogecoin: капитализация=11795961313, FDV источника=11800145639, обновление=2026-11-03T21:16:58.000Z. Shiba Inu: капитализация=2726311008, FDV источника=2727502374, обновление=2026-11-03T21:16:58.000Z. Pepe: капитализация=2046386937, FDV источника=2046386937, обновление=2026-11-03T21:16:58.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «See [EIP-1559](https://eips.ethereum.org/EIPS/eip-1559) and [`consensus/misc/eip1559/eip1559.go`](https://github.com/memecore-foundation/Go-MemeCore/blob/master/consensus/misc/eip1559/eip1559.go) in the MemeCore client for the exact implementation.\nSource: [`params/protocol_params.go`](https://github.com/memecore-foundation/Go-MemeCore/blob/master/params/protocol_params.go), [`consensus/misc/eip1559/eip1559.go`](https://github.com/memecore-foundation/Go-MemeCore/blob/master/consensus/misc/eip155».",
+      "source": "https://docs.memecore.com/memecore/transaction-fees-and-burn.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Аудит доступен для изучения» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/memecore",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «After the end of each epoch, a new set of validators will be selected from the governance delegation contract.\nA registrationFee baseAmount must be included in the transaction, and this fee can later be adjusted by the governance contract.\nThe Meme tokens eligible for delegation are listed in the MemeWhiteList, which can be extended via the Governance contract.\nBefore minting, the ERC-20 token deployer must call the waitlist function in the vault, ensuring the token contract is open source and s».",
+      "source": "https://docs.memecore.com/guides/consensus",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Through delegation, they contribute indirectly to the security and stability of the network.\n🛡️ Validator\nComposed of blockchain validators who maintain network security and reliability through block creation, verification, and finalization.\nComposed of blockchain validators who maintain network security and reliability through block creation, verification, and finalization.».",
+      "source": "https://docs.memecore.com/memecore/proof-of-meme-pom/pom-contributors",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Сеть и актив однозначно определены» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «### 2. **Deploying Contracts and Checking Results**\n> The following examples are based on MemeCore’s **testnet**, the Insectarium network.\n```\n{% hint style=\"info\" %}\nIf you are connecting to the mainnet, please refer to the Mainnet RPC URL in the [Memecore Network Information](/memecore/connect-to-memecore.md).\n{% hint style=\"info\" %}\nIf you are connecting to the mainnet, please refer to the Mainnet RPC URL in the [Memecore Network Information](/memecore/connect-to-memecore.md).\nIf you are conn».",
+      "source": "https://docs.memecore.com/developer-guide/deploying-smart-contracts.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:18:01.282980+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/memecore",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:16:58+00:00.",
+      "source": "https://www.coingecko.com/en/coins/memecore",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "M",
+  "network": "binance-smart-chain",
+  "contract": "binance-smart-chain: 0x22b1458e780f8fa71e2f84502cee8b5a3cc731fa",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 0.8592,
+    "circulating_supply": 2293728900.14677,
+    "total_supply": 5432718645.629617,
+    "max_supply": 10000000000,
+    "market_cap_usd": 1970932488,
+    "fdv_usd": null,
+    "volume_24h_usd": 577398,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/memecore; last_updated=2026-11-03T21:16:58+00:00"
+  }
+}

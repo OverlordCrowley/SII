@@ -1,0 +1,207 @@
+{
+  "name": "Avalanche",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/avalanche-2\nРыночное обновление: 2026-11-03T20:53:49+00:00\nОфициальный сайт по данным агрегатора: https://www.avax.network\n\nОписание источника (требует проверки):\nAvalanche is a high throughput smart contract blockchain platform. Validators secure the network through a proof-of-stake consensus protocol. It is said to be fast, low cost, and environmental friendly.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 33; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:54:31.788113+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:54:32.174617+00:00\nhttps://www.avalanche.com/ · получено 2026-11-03T20:54:32.644292+00:00\nhttps://cdn.prod.website-files.com/5d80307810123f5ffbb34d6e/6008d7bbf8b10d1eb01e7e16_Avalanche%20Platform%20Whitepaper.pdf · получено 2026-11-03T20:54:32.070862+00:00\nhttps://www.avalanche.com/about/press/john-wu-on-avalanches-edge-in-race-for-enterprise-adoption/ · получено 2026-11-03T20:54:37.227107+00:00\nhttps://www.avalanche.com/gas-fees/ · получено 2026-11-03T20:54:37.170596+00:00\nhttps://www.avalanche.com/about/blog/how-to-find-your-co-founder/ · получено 2026-11-03T20:54:37.257776+00:00\nhttps://www.avalanche.com/about/press/anticipated-avalanche9000-upgrade-goes-live-the-block/ · получено 2026-11-03T20:54:37.240126+00:00\nhttps://www.avalanche.com/about/blog/octane-optimizing-c-chain-gas-fees/ · получено 2026-11-03T20:54:37.033203+00:00\nhttps://www.avalanche.com/proxy-voting-shareholder-governance/ · получено 2026-11-03T20:54:36.953592+00:00\nhttps://www.avalanche.com/primary-issuance-and-verification/ · получено 2026-11-03T20:54:37.473313+00:00\nhttps://www.avalanche.com/about/blog/tokenomics-101-the-blockchain-big-picture/ · получено 2026-11-03T20:54:37.679234+00:00\nhttps://www.avalanche.com/about/blog/can-blockchain-unlock-true-fan-ownership-in-sports-through-tokenized-equity/ · получено 2026-11-03T20:54:37.954987+00:00\nhttps://www.avalanche.com/fund-administration-distribution/ · получено 2026-11-03T20:54:37.901563+00:00\nhttps://www.avalanche.com/about/blog/fis-intain-avalanche-digital-liquidity-gateway/ · получено 2026-11-03T20:54:37.797022+00:00\nhttps://www.avalanche.com/about/blog/avalanche-foundation-launches-ted-yin-grant-program-to-expand-open-source-technology-development/ · получено 2026-11-03T20:54:37.859562+00:00\nhttps://www.avalanche.com/build/resource-hub/resources/customizing-your-network-governance-and-control-options/ · получено 2026-11-03T20:54:38.284320+00:00\nhttps://www.avalanche.com/about/blog/sigma-prime-to-expand-security-tooling-for-avalanche/ · получено 2026-11-03T20:54:38.269985+00:00\nhttps://www.avalanche.com/about/blog/avalanche-warp-messaging-awm-launches-with-the-first-native-subnet-to-subnet-message-on-avalanche-mainnet/ · получено 2026-11-03T20:54:38.574724+00:00\nhttps://www.avalanche.com/build/resource-hub/resources/privacy-the-key-to-100x-blockchain-adoption/ · получено 2026-11-03T20:54:39.472096+00:00\nhttps://www.avalanche.com/about/blog/optimizing-gas-fees-cost-efficient-strategies-for-developers/ · получено 2026-11-03T20:54:39.535250+00:00\nhttps://www.avalanche.com/about/blog/founders-guide-to-preparing-for-codebase/ · получено 2026-11-03T20:54:39.564886+00:00\nhttps://www.avalanche.com/about/blog/ar-platform-really-to-upgrade-entertainment-using-avalanche/ · получено 2026-11-03T20:54:39.547192+00:00\nhttps://www.avalanche.com/about/blog/value-accrual-as-equilibrium-how-we-think-about-avax-tokenomics/ · получено 2026-11-03T20:54:39.355258+00:00\nhttps://www.avalanche.com/regulated-stablecoin-issuance-bringing-compliant-digital-dollars-to-market/ · получено 2026-11-03T20:54:39.629468+00:00\nhttps://www.avalanche.com/about/press/galaxy-tokenizes-first-clo-on-avalanche-with-usd50m-grove-allocation/ · получено 2026-11-03T20:54:40.172656+00:00\nhttps://www.avalanche.com/about/blog/unity-by-xsy-launches-on-avalanche-to-unlock-native-yield-capital-efficiency-and-composable-liquidity/ · получено 2026-11-03T20:54:40.242234+00:00\nhttps://www.avalanche.com/capital-distribution-investor-access/ · получено 2026-11-03T20:54:40.152250+00:00\nhttps://www.avalanche.com/about/blog/nonco-brings-institutional-fx-liquidity-on-chain-powered-by-avalanche/ · получено 2026-11-03T20:54:40.120466+00:00\nhttps://www.avalanche.com/about/blog/avax-startup-house-hosts-codebase-demo-day-at-consensus/ · получено 2026-11-03T20:54:40.112836+00:00\nhttps://www.avalanche.com/about/blog/what-business-leaders-need-to-know-about-blockchain-security/ · получено 2026-11-03T20:54:40.400251+00:00\nhttps://www.avalanche.com/avalanche-payments-collective-how-a-payments-ecosystem-took-shape-on-avalanche/ · получено 2026-11-03T20:54:42.017172+00:00\nhttps://www.avalanche.com/about/blog/research-grants-avalanche-network-economics/ · получено 2026-11-03T20:54:41.845619+00:00\nНе удалось прочитать: https://snowtrace.io/ · Источник недоступен: HTTP 403.\nНе удалось прочитать: https://cdn.prod.website-files.com/sitemap.xml · Карта сайта: Источник недоступен: HTTP 403.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nGitHub: дополнительные данные недоступны (GitHub: не найден публичный список исходников.).\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nCoinCarp: Источник недоступен: HTTP 404.\nCoinGecko Treasuries: Источник недоступен: HTTP 429.\nDatawallet Treasuries: Источник недоступен: HTTP 404.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 16 пробелам: найдено документов 29, ссылок в индексах 450.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Avalanche; TVL=585,163,511.63 USD. Идентификатор gecko_id=avalanche-2. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «EnterprisesLearn More\nConsumer ApplicationsLearn More\nAvalanche is the Business Chain for Real-World Finance​». Сведения источника требуют проверки.",
+      "source": "https://www.avalanche.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «9.17.2026 / 1 Minute Read\nA LatAm telecom operator is putting part of its finances on Avalanche\nLed by former IBM Blockchain partner Jules Miller, Iris is helping Bolivia's VIVA use stablecoins for settlement, dollar reserves and new financial services without replacing its existing telecom systems.». Сведения источника требуют проверки.",
+      "source": "https://www.avalanche.com/about/press/john-wu-on-avalanches-edge-in-race-for-enterprise-adoption/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Avalanche; TVL=585,163,511.63 USD. Идентификатор gecko_id=avalanche-2. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The Avalanche Foundation Opens Up to $50,000 in Research Grants on Avalanche Network Economics\nThe Avalanche Foundation Opens Up to $50,000 in Research Grants on Avalanche Network Economics\nAvalanche Blog\nThe Avalanche Foundation Opens Up to $50,000 in Research Grants on Avalanche Network Economics\nAvalanche Blog\nThe Avalanche Foundation Opens Up to $50,000 in Research Grants on Avalanche Network Economics\nAvalanche Blog\nThe Avalanche Foundation Opens Up to $50,000 in Research Grants on Avalanch».",
+      "source": "https://www.avalanche.com/about/blog/research-grants-avalanche-network-economics/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Avalanche: капитализация=3783218169, FDV=6134400000.0, база=max supply. Bitcoin: капитализация=1563920036093, FDV источника=1563920036093, обновление=2026-11-03T20:53:49.000Z. Ethereum: капитализация=279647323972, FDV источника=279647323972, обновление=2026-11-03T20:53:49.000Z. BNB: капитализация=91910457575, FDV источника=91910457575, обновление=2026-11-03T20:53:49.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": true,
+      "evidence": "Именованный основатель в документе проекта: «How to Find Your Co-Founder 10.8.2024 / By Avalanche / 4 Minute Read It can be a challenge for developers to become founders.». Это история основания; текущая должность и состав всей команды отдельно не подтверждены.",
+      "source": "https://www.avalanche.com/about/blog/how-to-find-your-co-founder/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «AR Platform Really to Upgrade Entertainment Using Avalanche\nAR Platform Really to Upgrade Entertainment Using Avalanche\nAvalanche Blog\nAR Platform Really to Upgrade Entertainment Using Avalanche\nAvalanche Blog\nAR Platform Really to Upgrade Entertainment Using Avalanche\nAvalanche Blog\nAR Platform Really to Upgrade Entertainment Using Avalanche».",
+      "source": "https://www.avalanche.com/about/blog/ar-platform-really-to-upgrade-entertainment-using-avalanche/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив AVAX.",
+      "source": "https://www.coingecko.com/en/coins/avalanche-2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «of building predictable technology: the staked tokens are not at risk, even in the presence of software or\nhardware ﬂaws.255\nIn Avalanche, a node that wants to participate issues a special stake transaction to the validator chain.». Сведения источника требуют проверки.",
+      "source": "https://cdn.prod.website-files.com/5d80307810123f5ffbb34d6e/6008d7bbf8b10d1eb01e7e16_Avalanche%20Platform%20Whitepaper.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «You no longer need to stake 2000 AVAX or validate the Primary Network.». Сведения источника требуют проверки.",
+      "source": "https://www.avalanche.com/about/blog/tokenomics-101-the-blockchain-big-picture/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «What This Means for Your Company\nFor a public company, transfer agent, or governance services provider, extending proxy infrastructure onchain gives tokenized equity holders the same governance rights and voting mechanics as traditional shareholders, without the organization maintaining a parallel voting system.\nFor a public company, transfer agent, or governance services provider, extending proxy infrastructure onchain gives tokenized equity holders the same governance rights and voting mechani».",
+      "source": "https://www.avalanche.com/proxy-voting-shareholder-governance/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=444099225.502958; total_supply=470768034.4650093; max_supply=720000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/avalanche-2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Primary Issuance and Verification: Making Every Ticket Provably Genuine\nPrimary Issuance and Verification: Making Every Ticket Provably Genuine\nAvalanche\nPrimary Issuance and Verification: Making Every Ticket Provably Genuine\nAvalanche\nPrimary Issuance and Verification: Making Every Ticket Provably Genuine\nAvalanche\nPrimary Issuance and Verification: Making Every Ticket Provably Genuine».",
+      "source": "https://www.avalanche.com/primary-issuance-and-verification/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений. Найдены исторические материалы; они не подтверждают текущие оставшиеся обязательства и будущие разблокировки. Связанный фрагмент, который ещё не доказывает ответ: «Tokenomics 101: The Blockchain Big Picture\nTokenomics 101: The Blockchain Big Picture\nAvalanche Blog\nTokenomics 101: The Blockchain Big Picture\nAvalanche Blog\nTokenomics 101: The Blockchain Big Picture\nAvalanche Blog\nTokenomics 101: The Blockchain Big Picture».",
+      "source": "https://www.avalanche.com/about/blog/tokenomics-101-the-blockchain-big-picture/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «График разблокировок известен» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Equity raises for sports teams aren’t new, but tokenizing equity unlocks additional benefits: real-time settlement, fewer intermediaries, and greater efficiency in a transparent, secure, and global market.».",
+      "source": "https://www.avalanche.com/about/blog/can-blockchain-unlock-true-fan-ownership-in-sports-through-tokenized-equity/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Концентрация владения разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Because the token is programmable, income distributions pass through to holders automatically as reserves generate returns, rather than requiring a separate administrative sweep.\nFund Administration & Distribution\nFund Administration & Distribution\nAvalanche\nFund Administration & Distribution\nAvalanche\nFund Administration & Distribution».",
+      "source": "https://www.avalanche.com/fund-administration-distribution/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Ликвидность исследована» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Targeted FX pricing:\nThe RFQ-based system, coupled with institutional-grade liquidity, will maintain pricing and spreads that are more reflective of traditional FX markets vs AMM-style options.\nThe RFQ-based system, coupled with institutional-grade liquidity, will maintain pricing and spreads that are more reflective of traditional FX markets vs AMM-style options.\nNonco Brings Institutional FX Liquidity On-Chain, Powered by Avalanche\nNonco Brings Institutional FX Liquidity On-Chain, Powered by A».",
+      "source": "https://www.avalanche.com/about/blog/nonco-brings-institutional-fx-liquidity-on-chain-powered-by-avalanche/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Avalanche: капитализация=3783218169, FDV=6134400000.0, база=max supply. Bitcoin: капитализация=1563920036093, FDV источника=1563920036093, обновление=2026-11-03T20:53:49.000Z. Ethereum: капитализация=279647323972, FDV источника=279647323972, обновление=2026-11-03T20:53:49.000Z. BNB: капитализация=91910457575, FDV источника=91910457575, обновление=2026-11-03T20:53:49.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The platform also features an open-source Layer 0 (L0) framework, enabling the seamless creation of interoperable Layer 1 blockchains with high throughput on both public and private networks.\nWebsite | Whitepapers | Twitter | Discord | GitHub | Documentation | Telegram | Facebook | LinkedIn | Reddit | YouTube\nWebsite | Whitepapers | Twitter | Discord | GitHub | Documentation | Telegram | Facebook | LinkedIn | Reddit | YouTube\n‍\nWebsite | Whitepapers | Twitter | Discord | GitHub | Documentation |».",
+      "source": "https://www.avalanche.com/about/blog/avalanche-foundation-launches-ted-yin-grant-program-to-expand-open-source-technology-development/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «EVM compatibility means the wallets, audit firms, and smart contract libraries the industry already trusts work natively on Avalanche.».",
+      "source": "https://www.avalanche.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Customizing Your Network: Governance and Control Options\nCustomizing Your Network: Governance and Control Options\nResource HubAvalanche 101\nCustomizing Your Network: Governance and Control Options\nResource HubAvalanche 101\nCustomizing Your Network: Governance and Control Options\nResource HubAvalanche 101\nCustomizing Your Network: Governance and Control Options».",
+      "source": "https://www.avalanche.com/build/resource-hub/resources/customizing-your-network-governance-and-control-options/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The team has extensive expertise in vulnerability research, penetration testing, and secure software development making them an ideal partner for assisting with the security posture of the Avalanche blockchain.\nSigma Prime to Expand Security Tooling for Avalanche\nSigma Prime to Expand Security Tooling for Avalanche\nAvalanche Blog\nSigma Prime to Expand Security Tooling for Avalanche\nAvalanche Blog\nSigma Prime to Expand Security Tooling for Avalanche».",
+      "source": "https://www.avalanche.com/about/blog/sigma-prime-to-expand-security-tooling-for-avalanche/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (33). Для критерия «Сеть и актив однозначно определены» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Avalanche Warp Messaging (AWM) Launches with the First Native Chain-to-Chain Message on Avalanche Mainnet\n1.28.2023 / By Avax Developers / 5 Minute Read\nBanff 5 (AvalancheGo) is live–featuring AWM, which allows developers to use high-performance, interoperable blockchain networks fast and easy.\nAvalanche Warp Messaging (AWM) Launches with the First Native Chain-to-Chain Message on Avalanche Mainnet\nAvalanche Warp Messaging (AWM) Launches with the First Native Chain-to-Chain Message on Avalanche ».",
+      "source": "https://www.avalanche.com/about/blog/avalanche-warp-messaging-awm-launches-with-the-first-native-subnet-to-subnet-message-on-avalanche-mainnet/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:54:31.682262+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/avalanche-2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:53:49+00:00.",
+      "source": "https://www.coingecko.com/en/coins/avalanche-2",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "AVAX",
+  "network": "Avalanche",
+  "contract": "Нативный актив; адрес контракта не применяется",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 8.52,
+    "circulating_supply": 444099225.502958,
+    "total_supply": 470768034.4650093,
+    "max_supply": 720000000,
+    "market_cap_usd": 3783218169,
+    "fdv_usd": null,
+    "volume_24h_usd": 175340892,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/avalanche-2; last_updated=2026-11-03T20:53:49+00:00"
+  }
+}

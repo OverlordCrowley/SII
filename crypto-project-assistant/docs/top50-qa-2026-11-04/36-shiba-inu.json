@@ -1,0 +1,207 @@
+{
+  "name": "Shiba Inu",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/shiba-inu\nРыночное обновление: 2026-11-03T21:03:46+00:00\nОфициальный сайт по данным агрегатора: https://shibatoken.com/\n\nОписание источника (требует проверки):\nShiba Inu (SHIB) is a decentralized, community-led cryptocurrency ecosystem built on the Ethereum blockchain. Originally launched as a meme-based project, it has evolved into a comprehensive financial ecosystem designed to offer a decentralized alternative to traditional banking. Its main value proposition lies in its transition from a social phenomenon into a functional utility network, supported by a vast global community known as the ShibArmy and a commitment to 100% community ownership with no central leadership.\n\nThe ecosystem features its own decentralized exchange, ShibaSwap, where users can trade, provide liquidity, and earn rewards. To address Ethereum’s high costs and slow speeds, the project utilizes Shibarium, a Layer 2 scaling solution that processes transactions faster and more affordably.\n\nThe project employs a unique three-token model to manage its economy and governance. SHIB serves as the primary currency for trading and payments, while LEASH offers scarcity-based incentives for dedicated supporters. BONE acts as the governance token, allowing holders to vote on proposals through the Doggy DAO and serving as the native gas token for the Shibarium network.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 27; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.exchange.coinbase.com/products/SHIB-USD/book?level=2 · получено 2026-11-03T21:04:58.818106+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:04:57.987763+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce/holders · получено 2026-11-03T21:04:58.353464+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce · получено 2026-11-03T21:04:58.353464+00:00\nhttps://tokenomist.ai/shiba-inu · получено 2026-11-03T21:04:59.492249+00:00\nhttps://shib.io/ · получено 2026-11-03T21:04:58.081464+00:00\nhttps://shib.io/documents/SHIBPAPER-ABRIDGED-V.1.pdf · получено 2026-11-03T21:04:58.529521+00:00\nhttps://etherscan.io/token/0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce · получено 2026-11-03T21:04:57.780060+00:00\nhttps://docs.shib.io/get-started/shibarium · получено 2026-11-03T21:05:03.852994+00:00\nhttps://docs.shib.io/get-started/tools-sdks · получено 2026-11-03T21:05:03.420266+00:00\nhttps://shib.io/ecosystem · получено 2026-11-03T21:05:02.894275+00:00\nhttps://shib.io/tokens · получено 2026-11-03T21:05:02.936772+00:00\nhttps://docs.shib.io/staking/getting-started · получено 2026-11-03T21:05:04.575286+00:00\nhttps://docs.shib.io/sou/introduction · получено 2026-11-03T21:05:04.585921+00:00\nhttps://docs.shib.io/get-started/deploy-contracts · получено 2026-11-03T21:05:04.548504+00:00\nhttps://shib.io/ecosystem/nfts · получено 2026-11-03T21:05:14.376507+00:00\nhttps://shib.io/shibarium/validator/history/unbound · получено 2026-11-03T21:05:14.366667+00:00\nhttps://docs.shib.io/sou/user-flows/burn-and-claim · получено 2026-11-03T21:05:14.533739+00:00\nhttps://docs.shib.io/sou/audit · получено 2026-11-03T21:05:14.540238+00:00\nhttps://docs.shib.io/staking/features/governance · получено 2026-11-03T21:05:14.521785+00:00\nhttps://docs.shib.io/sns/overview · получено 2026-11-03T21:05:14.996123+00:00\nhttps://shib.io/ecosystem/defi · получено 2026-11-03T21:05:14.934621+00:00\nhttps://shib.io/shibarium/validator/history/rewards · получено 2026-11-03T21:05:14.945210+00:00\nhttps://docs.shib.io/shib-dao/overview · получено 2026-11-03T21:05:15.412534+00:00\nhttps://shib.io/ecosystem/games · получено 2026-11-03T21:05:15.338884+00:00\nhttps://docs.shib.io/get-started/products · получено 2026-11-03T21:05:15.844386+00:00\nhttps://shib.io/ecosystem/identity · получено 2026-11-03T21:05:15.860273+00:00\nНе удалось прочитать: https://shibatoken.com/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://shibatoken.com/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://docs.shib.io/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\nНе удалось прочитать: https://shib.io/defi/staking/transactions · Источник недоступен: HTTP 404.\nНе удалось прочитать: https://shib.io/rollups/explorer/transactions · Источник недоступен: HTTP 404.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\nЦелевой поиск по 13 пробелам: найдено документов 12, ссылок в индексах 100.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Overview - Shiba Inu  Documentation\nOverview - Shiba Inu  Documentation\nDocumentation Index\nOverview - Shiba Inu  Documentation\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\nDocumentation Index\nFetch the complete documentation index at: /llms.txt».",
+      "source": "https://docs.shib.io/shib-dao/overview",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Описана решаемая проблема» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Article 6: Financial Integrity and Transparency 11\nArticle 7: Preservation of Privacy 11\nArticle 8: Decentralized Harmony and\nArticle 7: Preservation of Privacy 11\nArticle 8: Decentralized Harmony and\nArticle 7: Preservation of Privacy 11\nArticle 8: Decentralized Harmony and\nGlobal Interaction 12\nArticle 8: Decentralized Harmony and».",
+      "source": "https://shib.io/documents/SHIBPAPER-ABRIDGED-V.1.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Есть реальные пользователи» недостаточно подтверждений.",
+      "source": "https://shib.io/ecosystem/nfts",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Manage Staking: Update or withdraw your stake at any time (early withdrawal incurs a penalty)\nTransactions: View all your staking-related activity\nManage Staking: Update or withdraw your stake at any time (early withdrawal incurs a penalty)\nTransactions: View all your staking-related activity\nFAQ: Find answers to common questions\nTransactions: View all your staking-related activity\nTransactions: View all your staking-related activity\nFAQ: Find answers to common questions».",
+      "source": "https://docs.shib.io/staking/getting-started",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений.",
+      "source": "https://shib.io/documents/SHIBPAPER-ABRIDGED-V.1.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Meme; дата 2026-11-03; все денежные значения в USD. Shiba Inu: капитализация=2725302388, FDV=2729365160.6348467, база=total supply. Dogecoin: капитализация=11778592801, FDV источника=11782770965, обновление=2026-11-03T21:03:46.000Z. Pepe: капитализация=2040163992, FDV источника=2040163992, обновление=2026-11-03T21:03:46.000Z. Pump.fun: капитализация=1976190576, FDV источника=3545087724, обновление=2026-11-03T21:03:46.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «All terms herein that are\noriginal are TM , are trademarks of Shib Doggy DAO\nFoundation & Shibarium Tech.\noriginal are TM , are trademarks of Shib Doggy DAO\nFoundation & Shibarium Tech.\nThe Shiba Inu State: A Digital Utopia for\nCollective Prosperity 1\nFoundation and Ethics: The Canine Code &\nCollective Prosperity 1\nFoundation and Ethics: The Canine Code &».",
+      "source": "https://shib.io/documents/SHIBPAPER-ABRIDGED-V.1.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений.",
+      "source": "https://shib.io/shibarium/validator/history/unbound",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив SHIB.",
+      "source": "https://www.coingecko.com/en/coins/shiba-inu",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Bury 2.0 is Shiba Inu’s advanced staking platform for locking your SHIB, TREAT, LEASH, or BONE tokens to gain voting power (veTokens) for governance.». Сведения источника требуют проверки.",
+      "source": "https://docs.shib.io/staking/getting-started",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Bury 2.0 is Shiba Inu’s advanced staking platform for locking your SHIB, TREAT, LEASH, or BONE tokens to gain voting power (veTokens) for governance.». Сведения источника требуют проверки.",
+      "source": "https://docs.shib.io/staking/getting-started",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Bury 2.0 is Shiba Inu’s advanced staking platform for locking your SHIB, TREAT, LEASH, or BONE tokens to gain voting power (veTokens) for governance.». Сведения источника требуют проверки.",
+      "source": "https://docs.shib.io/staking/getting-started",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Предложение токена раскрыто» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Shiba Inu: капитализация=2725302388, FDV=2729365160.6348467, база=total supply.\nБаза FDV источника может отличаться от max supply.».",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Burn & Claim - Shiba Inu  Documentation\nBurn & Claim - Shiba Inu  Documentation\nDocumentation Index\nBurn & Claim - Shiba Inu  Documentation\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\n2\nSelect Tokens\nSelect the tokens you wish to burn.».",
+      "source": "https://docs.shib.io/sou/user-flows/burn-and-claim",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:26:00+00:00. Распределение: «The Shiba Inu allocation includes Vitalik Buterin at 50.50% and Initial Uniswap Liquidity at 49.50%.». Описание vesting: «Shiba Inu followed a vesting schedule with allocations to the Vitalik Buterin and Initial Uniswap Liquidity. Most allocations were released through a cliff mechanism. The unlock schedule ended in 2020.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/shiba-inu",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:26:00+00:00. Статус планового vesting, цитата: «Shiba Inu is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/shiba-inu",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T21:04:58.353464+00:00: рассмотрено 50 крупных адресов Shiba Inu. 0xdEAD000000000000000042069420694206942069 — Null: 0xdea...069 (адрес): 41.0444%; 0x02E2201576FBbeFb52812f2eE7F08eB4774B481e — Без публичной метки (адрес): 6.4106%; 0x40B38765696e3d5d8d9d834D8AaD4bB6e418E489 — Robinhood 1 (адрес): 3.9274%; 0x5a52E96BAcdaBb82fd05763E25335261B270Efcb — Binance: Hot Wallet (адрес): 3.5344%; 0xA023f08c70A23aBc7EdFc5B6b5E171d78dFc947e — Crypto.com 22 (адрес): 2.7131%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase SHIB-USD, время 2026-11-03T21:04:57.245233487Z: bid=4.62e-06 USD, ask=4.63e-06 USD; спред=0.2162%; глубина ±2% от средней цены: bids=88,001.69 USD, asks=86,719.54 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/SHIB-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Meme; дата 2026-11-03; все денежные значения в USD. Shiba Inu: капитализация=2725302388, FDV=2729365160.6348467, база=total supply. Dogecoin: капитализация=11778592801, FDV источника=11782770965, обновление=2026-11-03T21:03:46.000Z. Pepe: капитализация=2040163992, FDV источника=2040163992, обновление=2026-11-03T21:03:46.000Z. Pump.fun: капитализация=1976190576, FDV источника=3545087724, обновление=2026-11-03T21:03:46.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Read Custom\nWrite Custom\nSource Code Verified Exact Match\nWrite Custom\nSource Code Verified Exact Match\nWrite Custom\nSource Code Verified Exact Match\nAPI\nSource Code Verified Exact Match».",
+      "source": "https://etherscan.io/token/0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Audit Report - Shiba Inu  Documentation\nAudit Report - Shiba Inu  Documentation\nDocumentation Index\nAudit Report - Shiba Inu  Documentation\nDocumentation Index\nFetch the complete documentation index at: /llms.txt».",
+      "source": "https://docs.shib.io/sou/audit",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Maintain control over critical decisions\n​\nImportant Governance Concepts\nGovernance & Voting - Shiba Inu  Documentation\nGovernance & Voting - Shiba Inu  Documentation\nDocumentation Index\nGovernance & Voting - Shiba Inu  Documentation\nDocumentation Index\nFetch the complete documentation index at: /llms.txt».",
+      "source": "https://docs.shib.io/staking/features/governance",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Response Rules:\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for thorough code review, security audits, or professional advice.\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for t».",
+      "source": "https://etherscan.io/token/0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce в сети ethereum, тип ERC-20 и тикер shib совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:04:57.303054+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/shiba-inu",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:03:46+00:00.",
+      "source": "https://www.coingecko.com/en/coins/shiba-inu",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "SHIB",
+  "network": "ethereum",
+  "contract": "ethereum: 0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 0.00000463,
+    "circulating_supply": 589238224705680.5,
+    "total_supply": 589495715039923.8,
+    "max_supply": null,
+    "market_cap_usd": 2725302388,
+    "fdv_usd": null,
+    "volume_24h_usd": 40640433,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/shiba-inu; last_updated=2026-11-03T21:03:46+00:00; vesting: https://tokenomist.ai/shiba-inu"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "name": "Ripple USD",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/ripple-usd\nРыночное обновление: 2026-11-03T21:06:49+00:00\nОфициальный сайт по данным агрегатора: https://ripple.com/solutions/stablecoin/\n\nОписание источника (требует проверки):\nRipple USD (“RLUSD”), issued by Standard Custody & Trust Company, LLC, a wholly owned subsidiary of Ripple Labs, is a USD denominated stablecoin created with trust, liquidity, and compliance at its core. Each RLUSD is backed by at least an equivalent amount of U.S. dollars and other cash equivalents. RLUSD is purpose-built for cross-border payments and delivers reliable access to digital dollars.\n\nAs an industry leader for over a decade, Ripple has a proven track record of delivering breakthrough blockchain solutions at scale. Strong ecosystem relationships built over a decade facilitates RLUSD’s broad accessibility for use by financial institutions, enterprises and developers. Ripple’s commitment to regulatory compliance, combined with its global license portfolio, enables RLUSD users to transact with confidence.\n\nRLUSD delivers the reliability of USD combined with the efficiencies of blockchain technology in a trusted, liquid, and compliant manner.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 45; локальных выписок с проверенными цитатами: 1.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.coinpaprika.com/v1/tickers · получено 2026-11-03T21:08:13.252897+00:00\nhttps://api.coinpaprika.com/v1/coins/rlusd-ripple-usd · получено 2026-11-03T21:08:13.252897+00:00\nhttps://api.coinpaprika.com/v1/tags/stablecoin?additional_fields=coins · получено 2026-11-03T21:08:13.252897+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x8292bb45bf1ee4d140127049757c2e0ff06317ed/holders · получено 2026-11-03T21:08:12.891136+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x8292bb45bf1ee4d140127049757c2e0ff06317ed · получено 2026-11-03T21:08:12.891136+00:00\nhttps://ripple.com/products/stablecoin/ · получено 2026-11-03T21:08:12.531295+00:00\nhttps://xrpl.org/ · получено 2026-11-03T21:08:12.123092+00:00\nhttps://docs.ripple.com/ · получено 2026-11-03T21:08:12.173868+00:00\nhttps://docs.ripple.com/products/payments-odl · получено 2026-11-03T21:08:13.398878+00:00\nhttps://docs.rail.io/ · получено 2026-11-03T21:08:13.500584+00:00\nhttps://docs.ripple.com/products/collections · получено 2026-11-03T21:08:13.386380+00:00\nhttps://docs.ripple.com/products/payments-direct-2 · получено 2026-11-03T21:08:13.372733+00:00\nhttps://docs.ripple.com/products/payments-odl/api-docs/ripplenet/best-practices/fees · получено 2026-11-03T21:08:14.592784+00:00\nhttps://docs.ripple.com/products/payments-odl/user-interface/home · получено 2026-11-03T21:08:14.619622+00:00\nhttps://docs.ripple.com/products/payments-odl/change-history · получено 2026-11-03T21:08:14.484007+00:00\nhttps://xrpl.org/docs/references.md · получено 2026-11-03T21:08:19.346970+00:00\nhttps://ripple.com/ripple-press/ripple-payments-sees-first-european-bank-adoption-with-amina-bank/ · получено 2026-11-03T21:08:20.478145+00:00\nhttps://xrpl.org/resources/dev-tools/xrpl-explorers.md · получено 2026-11-03T21:08:19.293992+00:00\nhttps://docs.rail.io/guides/managementui_revenue.md · получено 2026-11-03T21:08:19.480660+00:00\nhttps://xrpl.org/blog/2025/move-to-the-new-xrpl-foundation-commences.md · получено 2026-11-03T21:08:19.323740+00:00\nhttps://xrpl.org/blog/2024/rippled-2.2.3.md · получено 2026-11-03T21:08:19.283218+00:00\nhttps://xrpl.org/docs/concepts/transactions/fees · получено 2026-11-03T21:08:19.661591+00:00\nhttps://ripple.com/ripple-press/ripple-integrates-rlusd-into-ripple-payments-driving-enterprise-demand-and-utility/ · получено 2026-11-03T21:08:20.861393+00:00\nhttps://xrpl.org/docs/concepts/consensus-protocol/fee-voting · получено 2026-11-03T21:08:19.732274+00:00\nhttps://xrpl.org/docs/references/protocol/ledger-data/ledger-entry-types/mptoken.md · получено 2026-11-03T21:08:19.725470+00:00\nhttps://ripple.com/products/stablecoin/transparency/ · получено 2026-11-03T21:08:20.421619+00:00\nhttps://xrpl.org/blog/2024/deep-dive-into-amm-integration.md · получено 2026-11-03T21:08:20.022534+00:00\nhttps://ripple.com/ripple-press/xrp-liquidity-increase-listings-six-new-exchanges/ · получено 2026-11-03T21:08:21.527379+00:00\nhttps://xrpl.org/docs/introduction/what-is-xrp.md · получено 2026-11-03T21:08:20.066993+00:00\nhttps://xrpl.org/docs/agents/track-agent-behavior.md · получено 2026-11-03T21:08:20.360534+00:00\nhttps://xrpl.org/docs/concepts/networks-and-servers/amendments.md · получено 2026-11-03T21:08:20.373490+00:00\nhttps://xrpl.org/docs/concepts/accounts/multi-signing.md · получено 2026-11-03T21:08:20.844502+00:00\nhttps://xrpl.org/docs/concepts/networks-and-servers/peer-protocol · получено 2026-11-03T21:08:22.889765+00:00\nhttps://ripple.com/ripple-press/ripple-transforms-payments-experience-to-unlock-enterprise-crypto-adoption/ · получено 2026-11-03T21:08:23.940310+00:00\nhttps://xrpl.org/docs/concepts/ledgers.md · получено 2026-11-03T21:08:22.962328+00:00\nhttps://xrpl.org/docs/concepts/accounts/sponsored-fees-and-reserves.md · получено 2026-11-03T21:08:22.969825+00:00\nhttps://ripple.com/ripple-press/ripple-teams-up-with-mastercard-webbank-and-gemini/ · получено 2026-11-03T21:08:23.954748+00:00\nhttps://xrpl.org/docs/concepts/networks-and-servers/ledger-history · получено 2026-11-03T21:08:22.971720+00:00\nhttps://xrpl.org/docs/concepts/transactions/fees.md · получено 2026-11-03T21:08:23.224152+00:00\nhttps://xrpl.org/docs/use-cases/defi/algorithmic-trading.md · получено 2026-11-03T21:08:23.387175+00:00\nhttps://xrpl.org/docs/concepts/consensus-protocol/fee-voting.md · получено 2026-11-03T21:08:23.311576+00:00\nhttps://xrpl.org/docs/references/protocol/ledger-data/ledger-entry-types/mptokenissuance.md · получено 2026-11-03T21:08:23.287562+00:00\nhttps://ripple.com/ripple-press/ripple-announces-ripple-usd-exchange-partners-for-global-distribution/ · получено 2026-11-03T21:08:24.893616+00:00\nhttps://xrpl.org/blog/2025/fortstock-xrpl-case-study-mpt-standard.md · получено 2026-11-03T21:08:23.618694+00:00\nhttps://ripple.com/ripple-press/ripple-and-finci-introduce-the-benefits-of-on-demand-liquidity-to-lithuania/ · получено 2026-11-03T21:08:25.042634+00:00\nНе удалось прочитать: https://xrpscan.com/token/524C555344000000000000000000000000000000.rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nliquidity: дополнительные данные недоступны (Не удалось прочитать публичный источник по HTTP(S).).\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\nCoinGecko peers: Источник недоступен: HTTP 429.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 17 пробелам: найдено документов 30, ссылок в индексах 3783.\nЛокальная Qwen: принято 1 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «# References\nThe XRP Ledger References provides reference documentation for the XRP Ledger protocol, API methods, and more.\nThe XRP Ledger References provides reference documentation for the XRP Ledger protocol, API methods, and more.\nGo\nJava\n[See more...](/docs/references/client-libraries/)\nJava\n[See more...](/docs/references/client-libraries/)».",
+      "source": "https://xrpl.org/docs/references.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «↓\nPayments\nRLUSD enables instant, low-cost money movement for fintechs, PSPs, and corporates, from cross-border payments and payroll to stablecoin-backed cards, replacing slow, fragmented correspondent banking.». Сведения источника требуют проверки.",
+      "source": "https://ripple.com/products/stablecoin/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Ripple Payments sees first European bank adoption with AMINA Bank | Ripple\nRipple Payments sees first European bank adoption with AMINA Bank | Ripple\nPress Releases\nRipple Payments sees first European bank adoption with AMINA Bank | Ripple\nPress Releases\nRipple Payments sees first European bank adoption with AMINA Bank\nPress Releases\nRipple Payments sees first European bank adoption with AMINA Bank».",
+      "source": "https://ripple.com/ripple-press/ripple-payments-sees-first-european-bank-adoption-with-amina-bank/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Explorers provide information about consensus and transactions.».",
+      "source": "https://xrpl.org/resources/dev-tools/xrpl-explorers.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «The Revenue section in the Management UI allows you to configure developer fees and manage the accounts where those fees are collected.». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://docs.rail.io/guides/managementui_revenue.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Экономическое сравнение с именованными проектами одной функциональной группы. CoinPaprika, функциональная группа Stablecoin; дата 2026-11-03; USD. Ripple USD: капитализация=2581325970, FDV=2581325561.657144 (исходный рыночный снимок проекта). Tether: капитализация=178971713586, расчётный FDV=184434270652.4576667988863520, обновление=2026-11-03T21:04:15Z; Usds: капитализация=9621982538, расчётный FDV=9621982538.7991539857880634, обновление=2026-11-03T21:04:15Z; Dai: капитализация=4598395849, расчётный FDV=4588998729.3706052617388307, обновление=2026-11-03T21:04:15Z. FDV аналогов = цена × положительное max supply, иначе total supply; неизвестные величины не заменяются нулём. Категория задана агрегатором и не означает одинаковую технологию, риск или справедливую цену; источники могут различаться методикой.",
+      "source": "https://api.coinpaprika.com/v1/tickers",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Ripple has assembled a powerhouse advisory board, including former Federal Deposit Insurance Corporation (FDIC) Chair Sheila Bair, Vice Chairman of Partners Capital and former CENTRE Consortium CEO David Puth, and Ripple co-founder and Executive Chairman Chris Larsen, to guide the responsible introduction of RLUSD to the market.». Сведения источника требуют проверки.",
+      "source": "https://ripple.com/ripple-press/ripple-announces-ripple-usd-exchange-partners-for-global-distribution/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «This release fixes a problem that can cause full-history servers to run out of space in their SQLite databases, depending on configuration.\n## Action Required\nIf you run a full-history XRP Ledger Mainnet server, upgrade to version 2.2.3 as soon as possible to ensure service continuity.\nIf you run a full-history XRP Ledger Mainnet server, upgrade to version 2.2.3 as soon as possible to ensure service continuity.\nThere are no new amendments in this release.».",
+      "source": "https://xrpl.org/blog/2024/rippled-2.2.3.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив RLUSD.",
+      "source": "https://www.coingecko.com/en/coins/ripple-usd",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «In short order, RLUSD is being used for a number of use cases, including use as collateral in both crypto and tradfi trading markets.». Сведения источника требуют проверки.",
+      "source": "https://ripple.com/ripple-press/ripple-integrates-rlusd-into-ripple-payments-driving-enterprise-demand-and-utility/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Ripple Integrates RLUSD into Ripple Payments Driving Enterprise Demand and Utility  | Ripple\nRipple Integrates RLUSD into Ripple Payments Driving Enterprise Demand and Utility  | Ripple\nPress Releases\nRipple Integrates RLUSD into Ripple Payments Driving Enterprise Demand and Utility  | Ripple\nPress Releases\nRipple Integrates RLUSD into Ripple Payments Driving Enterprise Demand and Utility\nPress Releases\nRipple Integrates RLUSD into Ripple Payments Driving Enterprise Demand and Utility».",
+      "source": "https://ripple.com/ripple-press/ripple-integrates-rlusd-into-ripple-payments-driving-enterprise-demand-and-utility/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Fee Voting\nSkip to content\nDevelop\nDirect XRP PaymentsCross-currency PaymentsEscrowChecksTokenization\nStablecoinNFTCredit\nLending (Open for Voting)Trading\nStablecoinNFTCredit\nLending (Open for Voting)Trading\nStablecoinNFTCredit\nLending (Open for Voting)Trading\nDEXPermissioned TradingAMMCommunity».",
+      "source": "https://xrpl.org/docs/concepts/consensus-protocol/fee-voting",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=2581462379.1632395; total_supply=2581462379.1632395; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/ripple-usd",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «- The `MPTokenIssuanceID` for the issuance being held.».",
+      "source": "https://xrpl.org/docs/references/protocol/ledger-data/ledger-entry-types/mptoken.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Ripple Announces Ripple USD Exchange Partners for Global Distribution | Ripple\nRipple Announces Ripple USD Exchange Partners for Global Distribution | Ripple\nPress Releases\nRipple Announces Ripple USD Exchange Partners for Global Distribution | Ripple\nPress Releases\nRipple Announces Ripple USD Exchange Partners for Global Distribution\nPress Releases\nRipple Announces Ripple USD Exchange Partners for Global Distribution».",
+      "source": "https://ripple.com/ripple-press/ripple-announces-ripple-usd-exchange-partners-for-global-distribution/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «График разблокировок известен» недостаточно подтверждений. Найдены исторические материалы; они не подтверждают текущие оставшиеся обязательства и будущие разблокировки. Связанный фрагмент, который ещё не доказывает ответ: «# How XRP Ledger’s MPT Standard Helps FortStock Unlock Trillions in Idle Inventory\n# How XRP Ledger’s MPT Standard Helps FortStock Unlock Trillions in Idle Inventory\nLearn how FortStock is using the XRP Ledger’s Multi-Purpose Token (MPT) standard to turn idle warehouse inventory into usable collateral.».",
+      "source": "https://xrpl.org/blog/2025/fortstock-xrpl-case-study-mpt-standard.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T21:08:12.891136+00:00: рассмотрено 50 крупных адресов Ripple USD. 0xFC8C624B6080a0a780583799f2A862DE936F6E22 — VaultV2 (контракт): 27.5983%; 0x80a9B4aAb0AD3c73cCE1C9223236b722DB5d6628 — Bybit: Deposit Address (адрес): 10.2000%; 0x8D6D3479c94BB95e737B72186192ff5e7fedf3a2 — Без публичной метки (адрес): 10.2000%; 0x549d835356d92983AbB76E4cae639f7857963425 — Без публичной метки (адрес): 5.1308%; 0xE3190143Eb552456F88464662f0c0C4aC67A77eB — ARLUSD (контракт): 4.2008%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x8292bb45bf1ee4d140127049757c2e0ff06317ed/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «Ликвидность исследована» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «XRP Liquidity to Increase With Listings on Six New Exchanges | Ripple\nXRP Liquidity to Increase With Listings on Six New Exchanges | Ripple\nPress Releases\nXRP Liquidity to Increase With Listings on Six New Exchanges | Ripple\nPress Releases\nXRP Liquidity to Increase With Listings on Six New Exchanges\nPress Releases\nXRP Liquidity to Increase With Listings on Six New Exchanges».",
+      "source": "https://ripple.com/ripple-press/xrp-liquidity-increase-listings-six-new-exchanges/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "CoinPaprika, функциональная группа Stablecoin; дата 2026-11-03; USD. Ripple USD: капитализация=2581325970, FDV=2581325561.657144 (исходный рыночный снимок проекта). Tether: капитализация=178971713586, расчётный FDV=184434270652.4576667988863520, обновление=2026-11-03T21:04:15Z; Usds: капитализация=9621982538, расчётный FDV=9621982538.7991539857880634, обновление=2026-11-03T21:04:15Z; Dai: капитализация=4598395849, расчётный FDV=4588998729.3706052617388307, обновление=2026-11-03T21:04:15Z. FDV аналогов = цена × положительное max supply, иначе total supply; неизвестные величины не заменяются нулём. Категория задана агрегатором и не означает одинаковую технологию, риск или справедливую цену; источники могут различаться методикой.",
+      "source": "https://api.coinpaprika.com/v1/tickers",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «Код доступен для изучения» недостаточно подтверждений.",
+      "source": "https://xrpl.org/docs/introduction/what-is-xrp.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The XRP Ledger provides two lightweight fields that turn the ledger into a\nqueryable audit trail: `SourceTag` for attribution, and `Memos` for structured\nThe XRP Ledger provides two lightweight fields that turn the ledger into a\nqueryable audit trail: `SourceTag` for attribution, and `Memos` for structured\nmetadata.\nqueryable audit trail: `SourceTag` for attribution, and `Memos` for structured\nqueryable audit trail: `SourceTag` for attribution, and `Memos` for structured\nmetadata.».",
+      "source": "https://xrpl.org/docs/agents/track-agent-behavior.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «To unblock your Clio server, upgrade to a newer Clio release that was built with a compatible `libxrpl`.\nOn networks where the amendment was enabled, the [Amendments entry](/docs/references/protocol/ledger-data/ledger-entry-types/amendments) maintains a record of the amendment's existence, and the [feature method](/docs/references/http-websocket-apis/admin-api-methods/status-and-debugging-methods/feature) also lists retired amendments.».",
+      "source": "https://xrpl.org/docs/concepts/networks-and-servers/amendments.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (45). Для критерия «История инцидентов проверена» недостаточно подтверждений.",
+      "source": "https://xrpl.org/docs/concepts/accounts/multi-signing.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x8292bb45bf1ee4d140127049757c2e0ff06317ed в сети ethereum, тип ERC-20 и тикер rlusd совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:08:11.197251+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/ripple-usd",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:06:49+00:00.",
+      "source": "https://www.coingecko.com/en/coins/ripple-usd",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "RLUSD",
+  "network": "xrp, ethereum",
+  "contract": "xrp: 524C555344000000000000000000000000000000.rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De; ethereum: 0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 0.999947,
+    "circulating_supply": 2581462379.1632395,
+    "total_supply": 2581462379.1632395,
+    "max_supply": null,
+    "market_cap_usd": 2581325970,
+    "fdv_usd": null,
+    "volume_24h_usd": 147987860,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/ripple-usd; last_updated=2026-11-03T21:06:49+00:00"
+  }
+}

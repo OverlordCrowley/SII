@@ -1,0 +1,207 @@
+{
+  "name": "Tether",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/tether\nРыночное обновление: 2026-11-03T20:13:53+00:00\nОфициальный сайт по данным агрегатора: https://tether.to/\n\nОписание источника (требует проверки):\nTether (USDT) is a cryptocurrency with a value meant to mirror the value of the U.S. dollar. The idea was to create a stable cryptocurrency that can be used like digital dollars. Coins that serve this purpose of being a stable dollar substitute are called “stable coins.” Tether is the most popular stable coin and even acts as a dollar replacement on many popular exchanges! According to their site, Tether converts cash into digital currency, to anchor or “tether” the value of the coin to the price of national currencies like the US dollar, the Euro, and the Yen. Like other cryptos it uses blockchain. Unlike other cryptos, it is [according to the official Tether site] “100% backed by USD” (USD is held in reserve). The primary use of Tether is that it offers some stability to the otherwise volatile crypto space and offers liquidity to exchanges who can’t deal in dollars and with banks (for example to the sometimes controversial but leading exchange Bitfinex)\n\nThe digital coins are issued by a company called Tether Limited that is governed by the laws of the British Virgin Islands, according to the legal part of its website. It is incorporated in Hong Kong. It has emerged that Jan Ludovicus van der Velde is the CEO of cryptocurrency exchange Bitfinex, which has been accused of being involved in the price manipulation of bitcoin, as well as tether. Many people trading on exchanges, including Bitfinex, will use tether to buy other cryptocurrencies like bitcoin. Tether Limited argues that using this method to buy virtual currencies allows users to move fiat in and out of an exchange more quickly and cheaply. Also, exchanges typically have rocky relationships with banks, and using Tether is a way to circumvent that.\n\nUSDT is fairly simple to use. Once on exchanges like Poloniex or Bittrex, it can be used to purchase Bitcoin and other cryptocurrencies. It can be easily transferred from an exchange to any Omni Layer enabled wallet. Tether has no transaction fees, although external wallets and exchanges may charge one. In order to convert USDT to USD and vise versa through the Tether.to Platform, users must pay a small fee. Buying and selling Tether for Bitcoin can be done through a variety of exchanges like the ones mentioned previously or through the Tether.to platform, which also allows the conversion between USD to and from your bank account.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 3; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:14:47.493349+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0xdac17f958d2ee523a2206206994597c13d831ec7/holders · получено 2026-11-03T20:14:50.545909+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0xdac17f958d2ee523a2206206994597c13d831ec7 · получено 2026-11-03T20:14:50.545909+00:00\nНе удалось прочитать: https://tether.to/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://tether.to/wp-content/uploads/2016/06/TetherWhitePaper.pdf · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://etherscan.io/token/0xdac17f958d2ee523a2206206994597c13d831ec7 · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://tether.to/sitemap.xml · Карта сайта: Неподдерживаемый XML карты сайта.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 18 пробелам: найдено документов 0, ссылок в индексах 0.\nНедостаточно открытого текста для локальных выписок.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Есть работающий продукт» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Описана решаемая проблема» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Есть реальные пользователи» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Stablecoins; дата 2026-11-03; все денежные значения в USD. Tether: капитализация=178961032922, FDV=184423248325.2655, база=total supply. USDC: капитализация=70780622176, FDV источника=70780622176, обновление=2026-11-03T20:13:53.000Z. USDS: капитализация=9616037552, FDV источника=9616037552, обновление=2026-11-03T20:13:53.000Z. Dai: капитализация=4517667063, FDV источника=4517667063, обновление=2026-11-03T20:13:53.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Команда и её история разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив USDT.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Роль токена описана» недостаточно подтверждений.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0xdac17f958d2ee523a2206206994597c13d831ec7/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Права держателя описаны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=179115594476.11313; total_supply=184582543059.9262; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «График разблокировок известен» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T20:14:50.545909+00:00: рассмотрено 50 крупных адресов Tether. 0xF977814e90dA44bFA03b6295A0616a897441aceC — Binance: Hot Wallet 20 (адрес): 16.8449%; 0x47ac0Fb4F2D84898e4D9E7b4DaB3C24507a6D503 — Binance: Binance-Peg Tokens (адрес): 10.8958%; 0x6C96dE32CEa08842dcc4058c14d3aaAD7Fa41dee — USDT0: OAdapterUpgradeable (контракт): 3.8417%; 0x835678a611B28684005a5e2233695fB6cbbB0007 — Binance: Hot Wallet (адрес): 3.5330%; 0x5a52E96BAcdaBb82fd05763E25335261B270Efcb — Binance: Hot Wallet (адрес): 3.2093%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0xdac17f958d2ee523a2206206994597c13d831ec7/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Ликвидность исследована» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Stablecoins; дата 2026-11-03; все денежные значения в USD. Tether: капитализация=178961032922, FDV=184423248325.2655, база=total supply. USDC: капитализация=70780622176, FDV источника=70780622176, обновление=2026-11-03T20:13:53.000Z. USDS: капитализация=9616037552, FDV источника=9616037552, обновление=2026-11-03T20:13:53.000Z. Dai: капитализация=4517667063, FDV источника=4517667063, обновление=2026-11-03T20:13:53.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Код доступен для изучения» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Аудит доступен для изучения» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «Права администраторов разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (3). Для критерия «История инцидентов проверена» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0xdac17f958d2ee523a2206206994597c13d831ec7 в сети ethereum, тип ERC-20 и тикер usdt совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:14:47.007327+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:13:53+00:00.",
+      "source": "https://www.coingecko.com/en/coins/tether",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "USDT",
+  "network": "ethereum, klay-token, tezos, tron, solana, near-protocol, kava, celo, the-open-network, aptos, avalanche",
+  "contract": "ethereum: 0xdac17f958d2ee523a2206206994597c13d831ec7; klay-token: 0xd077a400968890eacc75cdc901f0356c943e4fdb; tezos: KT1XnTn74bUtxHfDtBmm2bGZAQfhPbvKWR8o; tron: TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t; solana: Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB;",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 0.999137,
+    "circulating_supply": 179115594476.11313,
+    "total_supply": 184582543059.9262,
+    "max_supply": null,
+    "market_cap_usd": 178961032922,
+    "fdv_usd": null,
+    "volume_24h_usd": 41887175094,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/tether; last_updated=2026-11-03T20:13:53+00:00"
+  }
+}

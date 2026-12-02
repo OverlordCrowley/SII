@@ -1,0 +1,207 @@
+{
+  "name": "Ethena USDe",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/ethena-usde\nРыночное обновление: 2026-11-03T20:45:44+00:00\nОфициальный сайт по данным агрегатора: https://app.ethena.fi/\n\nОписание источника (требует проверки):\nEthena is a delta-hedged synthetic dollar with native crypto yield derived from staking and perpetual funding rate\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 44; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:46:41.360431+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x4c9edd5852cd905f086c759e8383e09bff1e68b3/holders · получено 2026-11-03T20:46:41.855465+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x4c9edd5852cd905f086c759e8383e09bff1e68b3 · получено 2026-11-03T20:46:41.855465+00:00\nhttps://app.ethena.fi/ · получено 2026-11-03T20:46:42.235660+00:00\nhttps://docs.ethena.fi/ · получено 2026-11-03T20:46:41.462350+00:00\nhttps://etherscan.io/token/0x4c9edd5852cd905f086c759e8383e09bff1e68b3 · получено 2026-11-03T20:46:42.013289+00:00\nhttps://docs.ethena.fi/protocol-overview/governance · получено 2026-11-03T20:46:42.901173+00:00\nhttps://docs.ethena.fi/technical-design/staking-usde · получено 2026-11-03T20:46:42.865621+00:00\nhttps://docs.ethena.fi/resources/audits · получено 2026-11-03T20:46:42.915029+00:00\nhttps://docs.ethena.fi/resources/data-repository · получено 2026-11-03T20:46:42.756219+00:00\nhttps://docs.ethena.fi/technical-design/staking-usde/user-security-measures · получено 2026-11-03T20:46:43.564575+00:00\nhttps://docs.ethena.fi/backing-assets/protocol-revenue · получено 2026-11-03T20:46:43.489028+00:00\nhttps://docs.ethena.fi/protocol-overview/governance.md · получено 2026-11-03T20:46:43.453662+00:00\nhttps://docs.ethena.fi/technical-design/staking-usde.md · получено 2026-11-03T20:46:43.506864+00:00\nhttps://docs.ethena.fi/protocol-overview/risks · получено 2026-11-03T20:46:45.970619+00:00\nhttps://docs.ethena.fi/backing-custody-and-security/overview/copper-clearloop-case-study · получено 2026-11-03T20:46:45.713660+00:00\nhttps://docs.ethena.fi/backing-assets/protocol-revenue.md · получено 2026-11-03T20:46:45.970135+00:00\nhttps://docs.ethena.fi/overview/ena/tokenomics · получено 2026-11-03T20:46:46.040927+00:00\nhttps://app.ethena.fi/dashboards/transparency · получено 2026-11-03T20:46:46.496606+00:00\nhttps://596495599-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsBsPyff5ft3inFy9jyjt%2Fuploads%2FxB8Qp1VgHy3GN2aJ57JO%2FChaos_Labs___USDe_On_chain_Liquidity_Assessment.pdf?alt=media&token=636dddfd-9861-4378-9f1e-d59c85bf2aca · получено 2026-11-03T20:46:48.920678+00:00\nhttps://docs.ethena.fi/resources/data-repository.md · получено 2026-11-03T20:46:46.219662+00:00\nhttps://596495599-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsBsPyff5ft3inFy9jyjt%2Fuploads%2FzUZDAQ77jrhUOIMqFka9%2FEthena-security-review%20(1).pdf?alt=media&token=0358ec8b-36fe-4166-a159-2c782a9f8d40 · получено 2026-11-03T20:46:47.829965+00:00\nhttps://docs.ethena.fi/protocol-overview/governance/risk-committee · получено 2026-11-03T20:46:46.608319+00:00\nhttps://docs.ethena.fi/backing-custody-and-security/overview · получено 2026-11-03T20:46:46.519182+00:00\nhttps://docs.ethena.fi/protocol-overview/risks.md · получено 2026-11-03T20:46:49.601314+00:00\nhttps://docs.ethena.fi/backing-custody-and-security/overview/copper-clearloop-case-study.md · получено 2026-11-03T20:46:49.631149+00:00\nhttps://app.ethena.fi/dashboards/fees · получено 2026-11-03T20:46:50.167665+00:00\nhttps://docs.ethena.fi/overview/ena/tokenomics.md · получено 2026-11-03T20:46:49.599389+00:00\nhttps://docs.ethena.fi/technical-design/key-trust-assumptions/matrix-of-multisig-and-timelocks.md · получено 2026-11-03T20:46:49.677455+00:00\nhttps://docs.ethena.fi/overview/how-usde-works.md · получено 2026-11-03T20:46:49.689468+00:00\nhttps://docs.ethena.fi/technical-design/overview/github-overview · получено 2026-11-03T20:46:50.182204+00:00\nhttps://596495599-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsBsPyff5ft3inFy9jyjt%2Fuploads%2F17Ucep7IYMBZ6mAHGLyw%2FEthena%20Final%20Report%20(1).pdf?alt=media&token=51a6a101-516e-4984-8360-14daf860a961 · получено 2026-11-03T20:46:52.412416+00:00\nhttps://docs.ethena.fi/protocol-overview/governance/risk-committee.md · получено 2026-11-03T20:46:50.012004+00:00\nhttps://docs.ethena.fi/backing-custody-and-security/overview.md · получено 2026-11-03T20:46:50.198254+00:00\nhttps://docs.ethena.fi/api-documentation/overview · получено 2026-11-03T20:46:53.674450+00:00\nhttps://docs.ethena.fi/resources/usde-terms-and-conditions.md · получено 2026-11-03T20:46:53.315889+00:00\nhttps://docs.ethena.fi/protocol-overview/underlying-derivatives/basis-spread · получено 2026-11-03T20:46:54.910191+00:00\nhttps://docs.ethena.fi/technical-design/overview/github-overview.md · получено 2026-11-03T20:46:53.534001+00:00\nhttps://596495599-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsBsPyff5ft3inFy9jyjt%2Fuploads%2FGZbd1DrrG3YmnTlJnTHa%2FEthena%20-%20Zellic%20Audit%20Report%20Draft.pdf?alt=media&token=2e65890c-6724-49b7-97f4-6d2223ba086e · получено 2026-11-03T20:46:55.036294+00:00\nhttps://docs.ethena.fi/technical-design/key-trust-assumptions/matrix-of-multisig-and-timelocks · получено 2026-11-03T20:46:53.774103+00:00\nhttps://docs.ethena.fi/backing-custody-and-security/real-time-dashboards · получено 2026-11-03T20:46:53.764474+00:00\nhttps://docs.ethena.fi/api-documentation/overview.md · получено 2026-11-03T20:46:55.699768+00:00\nhttps://docs.ethena.fi/protocol-overview/underlying-derivatives/basis-spread.md · получено 2026-11-03T20:46:55.535256+00:00\nhttps://596495599-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsBsPyff5ft3inFy9jyjt%2Fuploads%2FsX7xO54StGnS6RlZM0Qa%2FSpearbit%20_Ethena_v2_Final_report-ethena__1_.pdf?alt=media&token=d0968065-7e4d-4661-b53f-a1d5181c30bd · получено 2026-11-03T20:46:57.528318+00:00\nНе удалось прочитать: https://app.ethena.fi/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nhedgey_unlocks: Vestream: токен или сеть страницы не совпали.\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 14 пробелам: найдено документов 30, ссылок в индексах 229.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (44). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://docs.ethena.fi/protocol-overview/risks.md).\nPerform an HTTP GET request on the following URL with the `ask` and `goal` query parameters:\n```\nGET https://docs.ethena.fi/protocol-overview/risks.md?ask=<question>&goal=<user_goal>\n```\nGET https://docs.ethena.fi/protocol-overview/risks.md?ask=<question>&goal=<user_goal>\n```\nGET https://docs.ethena.fi/protocol-overview/r».",
+      "source": "https://docs.ethena.fi/protocol-overview/risks.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Industry-leading ecosystem rewards\nRevenue earned on the backing of USDe is utilized in promotional and incentive programs, including sUSDe (which is maintained by a subsidiary of the Ethena Foundation)and certain partner reward programs on partner exchanges, platforms, or protocols.». Сведения источника требуют проверки.",
+      "source": "https://docs.ethena.fi/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (44). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «You further understand and agree that such persons may engage in this activity for any reason, including but not limited to engaging in commercial transactions, promoting transaction activity that utilizes USDe, or otherwise supporting the use or adoption of USDe.\nBlocked Addresses & Forfeited Funds\nEthena BVI reserves the right to “block” certain USDe addresses of Mint Users that it determines, in its sole discretion, may be associated with illegal activity or activity that otherwise violates t».",
+      "source": "https://docs.ethena.fi/resources/usde-terms-and-conditions.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (44). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The metrics analyzed are the relative share of trading volume and TVL across major\nThe metrics analyzed are the relative share of trading volume and TVL across major\nstablecoin DEXs, the distribution of DEX trade levels, and the distribution of liquidity by\nThe metrics analyzed are the relative share of trading volume and TVL across major\nstablecoin DEXs, the distribution of DEX trade levels, and the distribution of liquidity by\nprice.\nAbstract\nThis report studies successful stablecoin liquidity».",
+      "source": "https://596495599-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsBsPyff5ft3inFy9jyjt%2Fuploads%2FxB8Qp1VgHy3GN2aJ57JO%2FChaos_Labs___USDe_On_chain_Liquidity_Assessment.pdf?alt=media&token=636dddfd-9861-4378-9f1e-d59c85bf2aca",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (44). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://docs.ethena.fi/backing-assets/protocol-revenue.md).\n# Protocol Revenue\nEthena generates revenue from its backing assets.\nEthena generates revenue from its backing assets.\nAs the backing portfolio has diversified, so have the sources of that revenue, which now span several distinct and largely uncorrelated streams.».",
+      "source": "https://docs.ethena.fi/backing-assets/protocol-revenue.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Stablecoins; дата 2026-11-03; все денежные значения в USD. Ethena USDe: капитализация=4517279112, FDV=4609435387.156954, база=total supply. Tether: капитализация=178956468701, FDV источника=184418560463, обновление=2026-11-03T20:45:44.000Z. USDC: капитализация=70699513208, FDV источника=70814658201, обновление=2026-11-03T20:45:44.000Z. USDS: капитализация=9618695668, FDV источника=9618695668, обновление=2026-11-03T20:45:44.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (44). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Allocation\nCore Contributors\nThis portion of the ENA allocation (30%) represents the distribution to the Ethena Labs team and advisors who have worked on the protocol to bring USDe to market.\nCore Contributors\nThis portion of the ENA allocation (30%) represents the distribution to the Ethena Labs team and advisors who have worked on the protocol to bring USDe to market.\nVesting Schedule\nAllocation\nCore Contributors\nThis portion of the ENA allocation (30%) represents the distribution to the Ethen».",
+      "source": "https://docs.ethena.fi/overview/ena/tokenomics",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (44). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Taxes**\nThe following only applies to Mint Users: Ethena BVI will maintain a record of your transaction history pursuant to the terms of the USDe Mint User Agreement.\nThe following only applies to Mint Users: Ethena BVI will maintain a record of your transaction history pursuant to the terms of the USDe Mint User Agreement.\nThis transaction history will include all transactions you complete with Ethena BVI including tokenizing assets for USDe and redeeming USDe for assets.\nIndemnification; Relea».",
+      "source": "https://docs.ethena.fi/resources/usde-terms-and-conditions.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив USDE.",
+      "source": "https://www.coingecko.com/en/coins/ethena-usde",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «When staking, a user transfers USDe into the contract and receives sUSDE (staked USDe) in return, another ERC20 token.». Сведения источника требуют проверки.",
+      "source": "https://docs.ethena.fi/technical-design/staking-usde",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «When staking, a user transfers USDe into the contract and receives sUSDE (staked USDe) in return, another ERC20 token.». Сведения источника требуют проверки.",
+      "source": "https://docs.ethena.fi/technical-design/staking-usde",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Users will receive the principal amount of USDe staked as well as their proportionate share of the deposited rewards upon unstaking.». Сведения источника требуют проверки.",
+      "source": "https://docs.ethena.fi/technical-design/staking-usde",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=4521601332.126016; total_supply=4613846224.147239; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/ethena-usde",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (44). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Burn USDe & receive backing assets, subject to clearing KYC/KYB checks exclusively for approved market making counterparties.».",
+      "source": "https://docs.ethena.fi/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «All investors are locked on a 1 year 25% cliff, with 3 year linear monthly vesting thereafter.». Сведения источника требуют проверки.",
+      "source": "https://docs.ethena.fi/overview/ena/tokenomics",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (44). Для критерия «График разблокировок известен» недостаточно подтверждений. Найдены исторические материалы; они не подтверждают текущие оставшиеся обязательства и будущие разблокировки. Связанный фрагмент, который ещё не доказывает ответ: «Transparency\nTransparencyLast Updated: —\nTransparency\nTransparencyLast Updated: —\nProtocol Backing Ratio\nDebank (opens in a new tab)\nBlockworks (opens in a new tab)\nTransparency | Ethena\nBlockworks (opens in a new tab)\nTransparency | Ethena».",
+      "source": "https://app.ethena.fi/dashboards/transparency",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T20:46:41.855465+00:00: рассмотрено 50 крупных адресов Ethena USDe. 0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34 — Ethena: USDe Bridge (контракт): 45.2493%; 0x9D39A5DE30e57443BfF2A8307A4256c8797A3497 — sUSDe Token (контракт): 24.9193%; 0x4F5923Fc5FD4a93352581b38B7cD26943012DECF — Aave: aEthUSDe Token (контракт): 4.9743%; 0x33AE83071432116AE892693b45466949a38Ac74C — Bybit: Deposit Address (адрес): 3.7951%; 0x63beE4A7e4aa5d76Dc6AB9b9d1852AABB9a40936 — Bybit: Deposit Address (адрес): 3.3605%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x4c9edd5852cd905f086c759e8383e09bff1e68b3/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (44). Для критерия «Ликвидность исследована» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «These mostly revolve around the configuration of the stableswap pool (Curve,\nBalancer, etc.) being incentivized, as market forces then govern the concentrated Uniswap\nv3 and Maverick pools to attract specific liquidity at different depths.\nBalancer, etc.) being incentivized, as market forces then govern the concentrated Uniswap\nv3 and Maverick pools to attract specific liquidity at different depths.\nv3 and Maverick pools to attract specific liquidity at different depths.\nUSDe On-Chain Liquidity ».",
+      "source": "https://596495599-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsBsPyff5ft3inFy9jyjt%2Fuploads%2FxB8Qp1VgHy3GN2aJ57JO%2FChaos_Labs___USDe_On_chain_Liquidity_Assessment.pdf?alt=media&token=636dddfd-9861-4378-9f1e-d59c85bf2aca",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Stablecoins; дата 2026-11-03; все денежные значения в USD. Ethena USDe: капитализация=4517279112, FDV=4609435387.156954, база=total supply. Tether: капитализация=178956468701, FDV источника=184418560463, обновление=2026-11-03T20:45:44.000Z. USDC: капитализация=70699513208, FDV источника=70814658201, обновление=2026-11-03T20:45:44.000Z. USDS: капитализация=9618695668, FDV источника=9618695668, обновление=2026-11-03T20:45:44.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (44). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Github Overview | Ethena\nOverview\nGithub Overview | Ethena\nOverview\nEthena Overview\nTechnical Design\nOverview\nGithub Overview\nOverview\nGithub Overview\nKey Trust Assumptions».",
+      "source": "https://docs.ethena.fi/technical-design/overview/github-overview",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": true,
+      "evidence": "Прочитан PDF-аудит. Аудитор: Quantstamp; год в отчёте: 2023. Область проверки, цитата: «Disclaimer\nOnly features that are contained within the repositories at the commit hashes specified on the front page of the report are within the\nscope of the audit and fix review.». Проверка относится только к области и версии, указанным в этом отчёте; не подтверждает аудит всей сети или текущего кода. Статус исправлений следует сверять с разделом findings/remediation отчёта.",
+      "source": "https://596495599-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsBsPyff5ft3inFy9jyjt%2Fuploads%2F17Ucep7IYMBZ6mAHGLyw%2FEthena%20Final%20Report%20(1).pdf?alt=media&token=51a6a101-516e-4984-8360-14daf860a961",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (44). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Matrix of Multisig and Timelocks | Ethena\nMatrix of Multisig and Timelocks | Ethena\nOverview\nMatrix of Multisig and Timelocks | Ethena\nOverview\nEthena Overview\nScenario Analysis\nRisks\nGovernance».",
+      "source": "https://docs.ethena.fi/technical-design/key-trust-assumptions/matrix-of-multisig-and-timelocks",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (44). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Governance\nReserve Fund\nBacking Custody & Security\nReserve Fund\nBacking Custody & Security\nReserve Fund\nBacking Custody & Security\nOverview\nBacking Custody & Security\nOverview».",
+      "source": "https://docs.ethena.fi/backing-custody-and-security/overview",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x4c9edd5852cd905f086c759e8383e09bff1e68b3 в сети ethereum, тип ERC-20 и тикер usde совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:46:40.703185+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/ethena-usde",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:45:44+00:00.",
+      "source": "https://www.coingecko.com/en/coins/ethena-usde",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "USDE",
+  "network": "ethereum, monad, plasma, metis-andromeda, swellchain, kava, berachain, mantle, x-layer, binance-smart-chain, hyperevm, mode, fraxtal, the-open-network, hyperliquid, aptos, solana, base, megaeth, avalanche, blast, optimistic-ethereum, arbitrum-one, ma",
+  "contract": "ethereum: 0x4c9edd5852cd905f086c759e8383e09bff1e68b3; monad: 0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34; plasma: 0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34; metis-andromeda: 0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34; swellchain: 0x5d3a1ff2b6bab83b63",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 0.999044,
+    "circulating_supply": 4521601332.126016,
+    "total_supply": 4613846224.147239,
+    "max_supply": null,
+    "market_cap_usd": 4517279112,
+    "fdv_usd": null,
+    "volume_24h_usd": 181734289,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/ethena-usde; last_updated=2026-11-03T20:45:44+00:00"
+  }
+}

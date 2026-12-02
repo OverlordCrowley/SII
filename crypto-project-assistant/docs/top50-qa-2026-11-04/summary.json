@@ -1,0 +1,43 @@
+{
+  "records": 50,
+  "passed": 50,
+  "reused": 10,
+  "fresh": 40,
+  "fresh_attempts": 43,
+  "failed_attempts": [
+    {
+      "rank": 12,
+      "symbol": "XMR",
+      "error": "CoinGecko: Лимит запросов исчерпан. Подождите минуту и повторите."
+    },
+    {
+      "rank": 14,
+      "symbol": "USDS",
+      "error": "CoinGecko: Лимит запросов исчерпан. Подождите минуту и повторите."
+    },
+    {
+      "rank": 12,
+      "symbol": "XMR",
+      "error": "CoinGecko: Лимит запросов исчерпан. Подождите минуту и повторите."
+    }
+  ],
+  "min_known": 7,
+  "max_known": 26,
+  "median_known": 14.0,
+  "fully_known": [
+    "BTC",
+    "ETH",
+    "LINK",
+    "AAVE"
+  ],
+  "least_known": [
+    "BUIDL",
+    "PUMP"
+  ],
+  "widths": [
+    542
+  ],
+  "verification_passed": true,
+  "new_run_start_local": "2026-11-04T01:32:23.607000+05:00",
+  "new_run_end_local": "2026-11-04T02:23:17.325000+05:00"
+}

@@ -1,0 +1,207 @@
+{
+  "name": "Rain",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/rain\nРыночное обновление: 2026-11-03T20:47:54+00:00\nОфициальный сайт по данным агрегатора: https://rain.one\n\nОписание источника (требует проверки):\nRain is a decentralized options protocol built on Arbitrum. It enables anyone to create and trade custom markets without restrictions, offering a permissionless framework for prediction and options trading. Public markets are resolved using Olympus AI’s oracle agent, while private markets allow creators to act as resolvers. The protocol supports secondary trading, account abstraction for smoother user experience, and a deflationary token model where 2.5% of trading volume is allocated to buy and burn the $RAIN token. Governance of the protocol is carried out by token holders through a DAO.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 5; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.llama.fi/protocols · получено 2026-11-03T20:49:01.272578+00:00\nhttps://api.llama.fi/summary/fees/rain?dataType=dailyRevenue · получено 2026-11-03T20:49:01.707535+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-options&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:49:01.297536+00:00\nhttps://whitepaper.rain.one/ · получено 2026-11-03T20:49:01.809757+00:00\nhttps://arbiscan.io/token/0x25118290e6A5f4139381D072181157035864099d · получено 2026-11-03T20:49:01.476759+00:00\nНе удалось прочитать: https://rain.one/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://rain.one/sitemap.xml · Карта сайта: Неподдерживаемый XML карты сайта.\nНе удалось прочитать: https://whitepaper.rain.one/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nBlockscout arbitrum-one: Источник недоступен: HTTP 403.\nCoinCarp: Источник недоступен: HTTP 404.\nCoinGecko Treasuries: CoinGecko Treasuries: недостаточно атрибутированных держателей.\nDatawallet Treasuries: Источник недоступен: HTTP 404.\ntokenomist_unlocks: Tokenomist противоречит себе: полностью unlocked и одновременно остаются locked-токены.\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 17 пробелам: найдено документов 0, ссылок в индексах 0.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Rain; TVL=11,104,307.81 USD. Идентификатор gecko_id=rain. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/protocols",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Описана решаемая проблема» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «decentralized\nprediction\nmarkets\ndecentralized\ngovernance\nsystem\na\ndecentralized\nprediction-market\ndecentralized\nprediction-market».",
+      "source": "https://whitepaper.rain.one/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Есть реальные пользователи» недостаточно подтверждений.",
+      "source": "https://whitepaper.rain.one/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Rain; TVL=11,104,307.81 USD. Идентификатор gecko_id=rain. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/protocols",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "DefiLlama dailyRevenue за последние 24 часа: 0.00 USD. Доход протокола в определении агрегатора; это не автоматические выплаты владельцам токена. Методика: {\"Fees\": \"All fees paid by users for each pool in USDT via Rain Protocol Markets.\", \"Revenue\": \"Platform Fees are used to buy back and burn RAIN Token.\", \"ProtocolRevenue\": \"Protocol doesnt earn any revenue.\", \"HoldersRevenue\": \"Platform Fees are used to buy back and burn RAIN Token.\"}",
+      "source": "https://api.llama.fi/summary/fees/rain?dataType=dailyRevenue",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Options; дата 2026-11-03; все денежные значения в USD. Rain: капитализация=4382660104, FDV=7055031500.0, база=max supply. Derive: капитализация=331902166, FDV источника=468675591, обновление=2026-11-03T20:48:56.000Z. Hegic: капитализация=14734800, FDV источника=14734800, обновление=2026-11-03T20:48:56.000Z. Strike: капитализация=6938551, FDV источника=9636876, обновление=2026-11-03T20:48:56.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-options&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Команда и её история разобраны» недостаточно подтверждений.",
+      "source": "https://whitepaper.rain.one/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol\nPrompt\nSave History\nLoading\nLatest 2 proxy upgrades\nLoading\nLatest 2 proxy upgrades\nTransaction Hash\nLatest 2 proxy upgrades\nTransaction Hash».",
+      "source": "https://arbiscan.io/token/0x25118290e6A5f4139381D072181157035864099d",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив RAIN.",
+      "source": "https://www.coingecko.com/en/coins/rain",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «staking\nincentives,\ndevelopment,».",
+      "source": "https://whitepaper.rain.one/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений.",
+      "source": "https://whitepaper.rain.one/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Права держателя описаны» недостаточно подтверждений.",
+      "source": "https://whitepaper.rain.one/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=714392077466.4235; total_supply=1142404644442.527; max_supply=1150000000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/rain",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений.",
+      "source": "https://whitepaper.rain.one/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений.",
+      "source": "https://whitepaper.rain.one/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «График разблокировок известен» недостаточно подтверждений.",
+      "source": "https://whitepaper.rain.one/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Концентрация владения разобрана» недостаточно подтверждений.",
+      "source": "https://whitepaper.rain.one/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Ликвидность исследована» недостаточно подтверждений.",
+      "source": "https://whitepaper.rain.one/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Options; дата 2026-11-03; все денежные значения в USD. Rain: капитализация=4382660104, FDV=7055031500.0, база=max supply. Derive: капитализация=331902166, FDV источника=468675591, обновление=2026-11-03T20:48:56.000Z. Hegic: капитализация=14734800, FDV источника=14734800, обновление=2026-11-03T20:48:56.000Z. Strike: капитализация=6938551, FDV источника=9636876, обновление=2026-11-03T20:48:56.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-options&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «RAIN (RAIN)\nERC-20\nSource Code (Proxy)\nERC-20\nSource Code (Proxy)\nImplementation:\nSource Code (Proxy)\nImplementation:\nSource Code (Proxy)\nImplementation:\n0x47716E35...0Ed2c3F0B».",
+      "source": "https://arbiscan.io/token/0x25118290e6A5f4139381D072181157035864099d",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «More Options\nSol2Uml\nSubmit Audit\nSubmit Audit\nCompare\nSimilar Contracts\n🤖 Code Reader\nContract Source Code (Solidity Standard Json-Input format)\nContract Security Audit\nContract Source Code (Solidity Standard Json-Input format)\nContract Security Audit».",
+      "source": "https://arbiscan.io/token/0x25118290e6A5f4139381D072181157035864099d",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol\nlib/openzeppelin-contracts-upgradeable/contracts/utils/cryptography/EIP712Upgradeable.sol\nlib/openzeppelin-contracts-upgradeable/contracts/governance/utils/VotesUpgradeable.sol\nlib/openzeppelin-contracts-upgradeable/contracts/utils/cryptography/EIP712Upgradeable.sol\nlib/openzeppelin-contracts-upgradeable/contracts/governance/utils/VotesUpgradeable.sol\nlib/openzeppelin-contracts-upgradeable/co».",
+      "source": "https://arbiscan.io/token/0x25118290e6A5f4139381D072181157035864099d",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Response Rules:\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for thorough code review, security audits, or professional advice.\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for t».",
+      "source": "https://arbiscan.io/token/0x25118290e6A5f4139381D072181157035864099d",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Сеть и актив однозначно определены» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/beacon/IBeacon.sol\nlib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC1967.sol\nlib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Address.sol\nlib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC1967.sol\nlib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Address.sol\nlib/openzep».",
+      "source": "https://arbiscan.io/token/0x25118290e6A5f4139381D072181157035864099d",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:49:00.753954+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/rain",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:47:54+00:00.",
+      "source": "https://www.coingecko.com/en/coins/rain",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "RAIN",
+  "network": "arbitrum-one",
+  "contract": "arbitrum-one: 0x25118290e6a5f4139381d072181157035864099d",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 0.00613481,
+    "circulating_supply": 714392077466.4235,
+    "total_supply": 1142404644442.527,
+    "max_supply": 1150000000000,
+    "market_cap_usd": 4382660104,
+    "fdv_usd": null,
+    "volume_24h_usd": 12995380,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/rain; last_updated=2026-11-03T20:47:54+00:00"
+  }
+}

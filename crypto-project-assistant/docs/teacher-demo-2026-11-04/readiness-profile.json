@@ -1,0 +1,123 @@
+{
+  "name": "Example Token — неполная токеномика",
+  "description": "Вымышленный криптопроект для проверки правил и численных сигналов.",
+  "type": "infrastructure",
+  "facts": {
+    "product_exists": {
+      "value": false,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": false,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": false,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": false,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": false,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": false,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": false,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": false,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": false,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": false,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": false,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "",
+      "source": "Анкета пользователя",
+      "date": "",
+      "origin": "input"
+    }
+  },
+  "symbol": "RISK",
+  "network": "Учебная сеть",
+  "contract": "",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 1,
+    "circulating_supply": 10000000,
+    "total_supply": 100000000,
+    "max_supply": 100000000,
+    "market_cap_usd": null,
+    "fdv_usd": null,
+    "volume_24h_usd": null,
+    "next_unlock_tokens": 2000000,
+    "as_of": "2026-10-04",
+    "unlock_date": "2026-10-20",
+    "source": "Учебные числа; не рыночные котировки"
+  }
+}

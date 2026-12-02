@@ -8,7 +8,7 @@ from unittest.mock import Mock, patch
 
 from project_assistant.assistant import ProjectAssistant
 from project_assistant.local_ai import LocalAIError
-from project_assistant.open_research import OpenResearch, apply_quotes, evidence, excerpts, scoped_observations, source_year
+from project_assistant.open_research import OpenResearch, apply_quotes, clean_quote, evidence, excerpts, scoped_observations, source_year
 from project_assistant.pdf_text import normalize_glyphs
 from project_assistant.public_sources import (DocumentParser, PublicFetcher, SourceError,
                                               canonical_url, collect_documents, collect_targeted_documents,
@@ -582,6 +582,39 @@ class OpenResearchTests(unittest.TestCase):
         self.assertIn('2020', facts['incident_history_known']['evidence'])
         for change in ('The price pair will be updated to broadcast the correct information.', 'An updated tutorial is available for operators.'):
             self.assertNotIn('incident_history_known', scoped_observations(self.profile, {**doc, 'text': doc['text'].rsplit('\n', 1)[0] + '\n' + change}))
+
+
+class QuoteCleaningTests(unittest.TestCase):
+    def test_page_boilerplate_and_repeated_lines_are_removed_from_quotes(self):
+        raw = ('Skip to content GitHub Navigation Menu Sign in\n'
+               'Vitalik Buterin, co-founder of Ethereum, wrote this.\n'
+               'Vitalik Buterin, co-founder of Ethereum, wrote this.')
+        self.assertEqual(clean_quote(raw), 'Vitalik Buterin, co-founder of Ethereum, wrote this.')
+
+    def test_real_sentences_are_not_damaged_by_boilerplate_cleaning(self):
+        for text in ['Users must sign in to vote.', 'Users must Sign in to vote.', 'Sign up for the airdrop by May.',
+                     'GitHub is where code lives.']:
+            with self.subTest(text=text):
+                self.assertEqual(clean_quote(text), text)
+        self.assertEqual(clean_quote('GitHub is where code lives. GitHub is where code lives.'), 'GitHub is where code lives.')
+
+    def test_menu_labels_are_removed_only_as_navigation(self):
+        self.assertEqual(clean_quote('Skip to content\nToggle navigation Sign in Sign up\nSolana is fast.'), 'Solana is fast.')
+        self.assertEqual(clean_quote('Skip to content GitHub Navigation Menu Sign in\nSolana is fast. Solana is fast.'),
+                         'Solana is fast.')
+
+    def test_abbreviations_and_numbers_do_not_split_sentences_and_only_adjacent_repeats_are_removed(self):
+        for text in ['Mr. A founded it. Mr. B joined.', 'Version 1. Supply 21M. Version 1. Fee 0.']:
+            with self.subTest(text=text):
+                self.assertEqual(clean_quote(text), text)
+        self.assertEqual(clean_quote('Solana is fast. Solana is fast.'), 'Solana is fast.')
+        self.assertEqual(clean_quote('Supply is fixed. Fee is low. Supply is fixed.'), 'Supply is fixed. Fee is low. Supply is fixed.')
+        self.assertEqual(clean_quote(None), '')
+        self.assertEqual(clean_quote(''), '')
+
+    def test_leading_sign_in_before_sign_up_is_still_treated_as_menu(self):
+        # Известное ограничение: «Sign in Sign up to continue.» теряет «Sign in» как подпись меню.
+        self.assertEqual(clean_quote('Sign in Sign up to continue.'), 'Sign up to continue.')
 
 
 if __name__ == '__main__':

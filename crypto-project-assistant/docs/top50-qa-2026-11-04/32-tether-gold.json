@@ -1,0 +1,207 @@
+{
+  "name": "Tether Gold",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/tether-gold\nРыночное обновление: 2026-11-03T20:58:53+00:00\nОфициальный сайт по данным агрегатора: https://gold.tether.to/\n\nОписание источника (требует проверки):\nEach XAU₮ token represents ownership of one troy fine ounce of physical gold on a specific gold bar. XAU₮, which is available as an ERC-20 token on the Ethereum blockchain and as a TRC20 token on the TRON blockchain, can be transferred to any on-chain address from the purchasers’ Tether wallet. Furthermore, Tether Gold (XAU₮) is the only product among the competition that offers zero custody fees and has direct control over the physical gold storage, safely held in a Switzerland vault, adopting best in class security and anti-threat measures. Today, Tether Gold (XAU₮) is the best way to hold Gold.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 4; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-gold&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:59:35.185558+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x68749665ff8d2d112fa859aa293f07a622782f38/holders · получено 2026-11-03T20:59:39.634250+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x68749665ff8d2d112fa859aa293f07a622782f38 · получено 2026-11-03T20:59:39.634250+00:00\nhttps://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38 · получено 2026-11-03T20:59:35.345056+00:00\nНе удалось прочитать: https://gold.tether.to/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://gold.tether.to/Relevant%20Information%20Document%20-%20TG%20Commodities,%20S.A.%20de%20C.V.%20(ENG).pdf · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://gold.tether.to/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nliquidity: дополнительные данные недоступны (Не удалось прочитать публичный источник по HTTP(S).).\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 18 пробелам: найдено документов 0, ссылок в индексах 0.\nНедостаточно открытого текста для локальных выписок.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Auto (System)\nSite Settings\nEthereum Mainnet\nSite Settings\nEthereum Mainnet\nSite Settings\nEthereum Mainnet\nSepolia Testnet\nEthereum Mainnet\nSepolia Testnet».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Описана решаемая проблема» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether-gold",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Source Code Interactor:\nThe Source Code Interactor is an AI-powered feature specifically designed to guide users in utilizing contract functions effectively.\nThe Source Code Interactor is an AI-powered feature specifically designed to guide users in utilizing contract functions effectively.\nView All Transactions Private Notes\nView All Transactions Private Notes\nCancel».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «View All Transactions Private Notes\nView All Transactions Private Notes\nCancel\nView All Transactions Private Notes\nCancel\nSave changes».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Furthermore, Tether Gold (XAU₮) is the only product among the competition that offers zero custody fees and has direct control over the physical gold storage.».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Tokenized Gold; дата 2026-11-03; все денежные значения в USD. Tether Gold: капитализация=3166594173, FDV=3238702909.8749, база=total supply. PAX Gold: капитализация=1755679752, FDV источника=1755679752, обновление=2026-11-03T20:58:53.000Z. Kinesis Gold: капитализация=346718187, FDV источника=346718187, обновление=2026-11-03T20:58:53.000Z. Tether Gold Tokens: капитализация=107741323, FDV источника=107741323, обновление=2026-11-03T20:58:53.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-gold&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Команда и её история разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether-gold",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol\nPrompt\nSave History\nLoading\nLatest 2 proxy upgrades\nLoading\nLatest 2 proxy upgrades\nTransaction Hash\nLatest 2 proxy upgrades\nTransaction Hash».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив XAUT.",
+      "source": "https://www.coingecko.com/en/coins/tether-gold",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Sepolia Testnet\nHoodi Testnet\nToken\nHoodi Testnet\nToken\nTether Gold (XAUt)\nDocumentation\nAPI\nCheck previous token supply\nAPI\nCheck previous token supply».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Furthermore, Tether Gold (XAU₮) is the only product among the competition that offers zero custody fees and has direct control over the physical gold storage.\nIt assists you in understanding the parameters required for each function, provides sample values for those parameters, and demonstrates the function's behavior through interactive examples.».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Stake\n200% Bonus, Instant Withdrawals, 100K Daily Giveaways, BEST VIP Club Claim Bonus!\nMax Total Supply\n827,417.63 XAUt\nHolders\n827,417.63 XAUt\nHolders\n63,747  ( 0.115%)\nHolders\n63,747  ( 0.115%)\nTransfers».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=808994.63; total_supply=827417.63; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/tether-gold",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Update Token Info\nUpdate Name Tag or Label\nSubmit Burn Details\nUpdate Name Tag or Label\nSubmit Burn Details\nUpdate Name Tag or Label\nSubmit Burn Details\nReport/Flag Address\nSubmit Burn Details\nReport/Flag Address».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether-gold",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «График разблокировок известен» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether-gold",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T20:59:39.634250+00:00: рассмотрено 50 крупных адресов Tether Gold. 0x73f17D2F6572b436E0F5ED90Ea66DC54123ac32E — Без публичной метки (адрес): 17.0447%; 0x5754284f345afc66a98fbB0a0Afe71e0F007B949 — Bitfinex: Cold Wallet (адрес): 9.4262%; 0x785f041A4DAe0C1E5eDcBB081F1a2BB9684eFF76 — Без публичной метки (адрес): 4.9316%; 0xf9b35626AE6A1940F4310145B28b2F72e4098057 — Без публичной метки (адрес): 4.6246%; 0xb9c2321BB7D0Db468f570D10A424d1Cc8EFd696C — XAUt0: OAdapterUpgradeable (контракт): 3.6911%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x68749665ff8d2d112fa859aa293f07a622782f38/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Ликвидность исследована» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/tether-gold",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Tokenized Gold; дата 2026-11-03; все денежные значения в USD. Tether Gold: капитализация=3166594173, FDV=3238702909.8749, база=total supply. PAX Gold: капитализация=1755679752, FDV источника=1755679752, обновление=2026-11-03T20:58:53.000Z. Kinesis Gold: капитализация=346718187, FDV источника=346718187, обновление=2026-11-03T20:58:53.000Z. Tether Gold Tokens: капитализация=107741323, FDV источника=107741323, обновление=2026-11-03T20:58:53.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-gold&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «ERC-20\nSource Code (Proxy)\nImplementation:\nSource Code (Proxy)\nImplementation:\nSource Code (Proxy)\nImplementation:\n0x4C0d2c74...471F9e566\nRead Custom\nWrite Custom\nSource Code Verified Similar Match: 0xe540204a...3a477A7da».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «More Options\nSol2Uml\nSubmit Audit\nSubmit Audit\nCompare\nProxy Checker  Similar Contracts\n🤖 Code Reader\nContract Source Code (Solidity Standard Json-Input format)\nContract Security Audit\nContract Source Code (Solidity Standard Json-Input format)\nContract Security Audit».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Furthermore, Tether Gold (XAU₮) is the only product among the competition that offers zero custody fees and has direct control over the physical gold storage.\nLoading\nLatest 2 proxy upgrades\nLoading\nLatest 2 proxy upgrades\nTransaction Hash\nLatest 2 proxy upgrades\nTransaction Hash».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (4). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Response Rules:\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for thorough code review, security audits, or professional advice.\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for t».",
+      "source": "https://etherscan.io/token/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x68749665ff8d2d112fa859aa293f07a622782f38 в сети ethereum, тип ERC-20 и тикер xaut совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x68749665ff8d2d112fa859aa293f07a622782f38",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:59:34.613416+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/tether-gold",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:58:53+00:00.",
+      "source": "https://www.coingecko.com/en/coins/tether-gold",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "XAUT",
+  "network": "ethereum",
+  "contract": "ethereum: 0x68749665ff8d2d112fa859aa293f07a622782f38",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 3914.23,
+    "circulating_supply": 808994.63,
+    "total_supply": 827417.63,
+    "max_supply": null,
+    "market_cap_usd": 3166594173,
+    "fdv_usd": null,
+    "volume_24h_usd": 171046514,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/tether-gold; last_updated=2026-11-03T20:58:53+00:00"
+  }
+}

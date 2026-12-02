@@ -1,0 +1,207 @@
+{
+  "name": "USD1",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/usd1-wlfi\nРыночное обновление: 2026-11-03T20:54:51+00:00\nОфициальный сайт по данным агрегатора: https://www.worldlibertyfinancial.com/\n\nОписание источника (требует проверки):\n\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 41; локальных выписок с проверенными цитатами: 1.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:56:10.369034+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d/holders · получено 2026-11-03T20:56:11.245427+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d · получено 2026-11-03T20:56:11.245427+00:00\nhttps://worldlibertyfinancial.com/ · получено 2026-11-03T20:56:10.854719+00:00\nhttps://docs.worldlibertyfinancial.com/agentpay-sdk/install · получено 2026-11-03T20:56:11.487092+00:00\nhttps://worldlibertyfinancial.com/staking · получено 2026-11-03T20:56:11.311093+00:00\nhttps://worldlibertyfinancial.com/governance · получено 2026-11-03T20:56:11.113307+00:00\nhttps://worldlibertyfinancial.com/unlock · получено 2026-11-03T20:56:11.335930+00:00\nhttps://docs.worldlibertyfinancial.com/wlfi-token/tokenomics · получено 2026-11-03T20:56:12.073420+00:00\nhttps://docs.worldlibertyfinancial.com/usd1-token/what-is-usd1 · получено 2026-11-03T20:56:12.145958+00:00\nhttps://docs.worldlibertyfinancial.com/usd1-token/contract-addresses · получено 2026-11-03T20:56:12.119439+00:00\nhttps://docs.worldlibertyfinancial.com/wlfi-token/wlfi-governance · получено 2026-11-03T20:56:12.175606+00:00\nhttps://docs.worldlibertyfinancial.com/wlfi-token/tokenomics.md · получено 2026-11-03T20:56:12.653429+00:00\nhttps://docs.worldlibertyfinancial.com/wlfi-markets/overview · получено 2026-11-03T20:56:15.982125+00:00\nhttps://docs.worldlibertyfinancial.com/agentpay-sdk/workflows/mpp.md · получено 2026-11-03T20:56:15.774904+00:00\nhttps://worldlibertyfinancial.com/trade/activity · получено 2026-11-03T20:56:15.727486+00:00\nhttps://worldlibertyfinancial.com/about · получено 2026-11-03T20:56:15.648301+00:00\nhttps://docs.worldlibertyfinancial.com/wlfi-token/unlock-wlfi · получено 2026-11-03T20:56:16.068664+00:00\nhttps://governance.worldlibertyfinancial.com/ · получено 2026-11-03T20:56:16.679681+00:00\nhttps://docs.worldlibertyfinancial.com/agentpay-sdk/overview · получено 2026-11-03T20:56:17.360322+00:00\nhttps://governance.worldlibertyfinancial.com/t/proposal-usd1-payments-wallet-with-wlfi-buyback-burn/54688 · получено 2026-11-03T20:56:17.810563+00:00\nhttps://worldlibertyfinancial.com/bridge/activity · получено 2026-11-03T20:56:17.167525+00:00\nhttps://governance.worldlibertyfinancial.com/t/proposal-use-100-of-wlfi-treasury-liquidity-fees-for-buyback-burn/41226 · получено 2026-11-03T20:56:17.967388+00:00\nhttps://governance.worldlibertyfinancial.com/t/proposal-early-supporter-founder-team-partner-token-unlock/53266 · получено 2026-11-03T20:56:18.424841+00:00\nhttps://governance.worldlibertyfinancial.com/t/redesigning-public-finance-through-government-currency-credit-creation-a-proposal-for-abolishing-taxes-and-establishing-a-budgetary-system-independent-of-new-government-bond-issuance/54756 · получено 2026-11-03T20:56:17.802104+00:00\nhttps://governance.worldlibertyfinancial.com/t/genesis-allocation-a-transparent-30-distribution-to-85k-verified-supporters/32936 · получено 2026-11-03T20:56:19.166351+00:00\nhttps://docs.worldlibertyfinancial.com/wlfi-token/unlock-wlfi.md · получено 2026-11-03T20:56:17.844697+00:00\nhttps://docs.worldlibertyfinancial.com/wlfi-markets/overview.md · получено 2026-11-03T20:56:19.733987+00:00\nhttps://docs.worldlibertyfinancial.com/wlfi-markets/how-to-guides/activity · получено 2026-11-03T20:56:19.876691+00:00\nhttps://docs.worldlibertyfinancial.com/wlfi-markets/how-to-guides/activity.md · получено 2026-11-03T20:56:19.734215+00:00\nhttps://governance.worldlibertyfinancial.com/t/use-all-wlfi-treasury-pol-fees-for-buyback-burn/41680 · получено 2026-11-03T20:56:20.361419+00:00\nhttps://governance.worldlibertyfinancial.com/t/proposal-early-supporter-founder-team-partner-token-unlock/53266?page=2 · получено 2026-11-03T20:56:20.859558+00:00\nhttps://governance.worldlibertyfinancial.com/t/buyback-burn-is-a-very-failed-proposal/50437 · получено 2026-11-03T20:56:20.687634+00:00\nhttps://governance.worldlibertyfinancial.com/t/genesis-allocation-a-transparent-30-distribution-to-85k-verified-supporters/32936?page=2 · получено 2026-11-03T20:56:21.306660+00:00\nhttps://governance.worldlibertyfinancial.com/t/50-unlock-wlfi/50881 · получено 2026-11-03T20:56:21.252237+00:00\nhttps://governance.worldlibertyfinancial.com/t/proposal-use-100-of-wlfi-treasury-liquidity-fees-for-buyback-burn/41226?page=2 · получено 2026-11-03T20:56:20.953359+00:00\nhttps://docs.worldlibertyfinancial.com/agentpay-sdk/overview.md · получено 2026-11-03T20:56:22.027622+00:00\nhttps://governance.worldlibertyfinancial.com/t/pol-fees-for-buyback-burn/42330 · получено 2026-11-03T20:56:22.581934+00:00\nhttps://governance.worldlibertyfinancial.com/t/proposal-early-supporter-founder-team-partner-token-unlock/53266?page=3 · получено 2026-11-03T20:56:22.651052+00:00\nhttps://governance.worldlibertyfinancial.com/t/wlfi-buyback-burn-proposal-community-explainer/41454 · получено 2026-11-03T20:56:23.038055+00:00\nhttps://governance.worldlibertyfinancial.com/t/genesis-allocation-a-transparent-30-distribution-to-85k-verified-supporters/32936?page=3 · получено 2026-11-03T20:56:22.679897+00:00\nНе удалось прочитать: https://bscscan.com/token/0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d · Источник недоступен: HTTP 403.\nНе удалось прочитать: https://vote.worldlibertyfinancial.com/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://governance.worldlibertyfinancial.com/u/VI3 · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 14 пробелам: найдено документов 28, ссылок в индексах 162.\nЛокальная Qwen: принято 1 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Overview | World Liberty Financial Docs\nOverview | World Liberty Financial Docs\nIntroducing AgentPay SDK\nOverview | World Liberty Financial Docs\nIntroducing AgentPay SDK\nGet started\nSupported network\nWLFI Markets currently operates on Ethereum Mainnet only.».",
+      "source": "https://docs.worldlibertyfinancial.com/wlfi-markets/overview",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Multichain\nUSD1 is designed to be available across multiple blockchain networks, enabling interoperability and broad usage across supported platforms and applications.». Сведения источника требуют проверки.",
+      "source": "https://docs.worldlibertyfinancial.com/usd1-token/what-is-usd1",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Motivation\nUSD1 adoption can grow significantly if it becomes useful for everyday commerce, not only for transfers and crypto-related activity.\nUSD1 adoption can grow significantly if it becomes useful for everyday commerce, not only for transfers and crypto-related activity.\nUsers would be able to hold, send, receive, and spend USD1, while merchants could accept USD1 through QR codes, payment links, e-commerce integrations, and POS systems.\nFlywheel\nMore USD1 users → More merchants → More payme».",
+      "source": "https://governance.worldlibertyfinancial.com/t/proposal-usd1-payments-wallet-with-wlfi-buyback-burn/54688",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «<figure><img src=\"https://4054725252-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F2fWzzsd7mWwKk7oKt4dT%2Fuploads%2Fgit-blob-4ff1313e0a1f7fc25ed62811bedc6ebdab276855%2Fprime-activity-page.png?alt=media\" alt=\"WLFI Markets Activity page showing transaction history\"><figcaption><p>The Activity page displays all your WLFI Markets transactions organized by date</p></figcaption></figure>\n## Understanding transaction types\nThe Activity page tracks several types of transactions:\n##».",
+      "source": "https://docs.worldlibertyfinancial.com/wlfi-markets/how-to-guides/activity.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Alignment with growth: More usage = more fees = more WLFI burned.». Сведения источника требуют проверки.",
+      "source": "https://governance.worldlibertyfinancial.com/t/proposal-use-100-of-wlfi-treasury-liquidity-fees-for-buyback-burn/41226",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Stablecoins; дата 2026-11-03; все денежные значения в USD. USD1: капитализация=3785995941, FDV=3785996714.5128183, база=total supply. Tether: капитализация=178959096686, FDV источника=184421268660, обновление=2026-11-03T20:55:52.000Z. USDC: капитализация=70701608068, FDV источника=70816756472, обновление=2026-11-03T20:55:52.000Z. USDS: капитализация=9619369402, FDV источника=9619369402, обновление=2026-11-03T20:55:52.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": true,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «Proposal: Early Supporter & Founder/Team/Partner Token Unlock - General - World Liberty Financial». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://governance.worldlibertyfinancial.com/t/proposal-early-supporter-founder-team-partner-token-unlock/53266",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «One-click install (recommended - macOS only):\nCopycurl -fsSL https://wlfi.sh | bash\nTo install the latest version explicitly, or pin a specific release:\nCopycurl -fsSL https://wlfi.sh | bash\nTo install the latest version explicitly, or pin a specific release:\nCopycurl -fsSL https://wlfi.sh | bash\nTo install the latest version explicitly, or pin a specific release:\nCopy# latest\nTo install the latest version explicitly, or pin a specific release:».",
+      "source": "https://docs.worldlibertyfinancial.com/agentpay-sdk/install",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив USD1.",
+      "source": "https://www.coingecko.com/en/coins/usd1-wlfi",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Stake your $WLFI to start earning potential rewards in USD1.». Сведения источника требуют проверки.",
+      "source": "https://worldlibertyfinancial.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Stake your $WLFI to start earning potential rewards in USD1.». Сведения источника требуют проверки.",
+      "source": "https://worldlibertyfinancial.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Stake your $WLFI to start earning potential rewards in USD1.». Сведения источника требуют проверки.",
+      "source": "https://worldlibertyfinancial.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=3791361491.0226154; total_supply=3791361491.0226154; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/usd1-wlfi",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Redesigning Public Finance Through Government-Currency Credit Creation — A Proposal for Abolishing Taxes and Establishing a Budgetary System Independent of New Government Bond Issuance — - General - World Liberty Financial\nRedesigning Public Finance Through Government-Currency Credit Creation — A Proposal for Abolishing Taxes and Establishing a Budgetary System Independent of New Government Bond Issuance — - General - World Liberty Financial\nRedesigning Public Finance Through Government-Currency».",
+      "source": "https://governance.worldlibertyfinancial.com/t/redesigning-public-finance-through-government-currency-credit-creation-a-proposal-for-abolishing-taxes-and-establishing-a-budgetary-system-independent-of-new-government-bond-issuance/54756",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Unlock agreement: View the agreement you signed\nUnlock activation tx: The remaining 80% unlock activation transaction\nFounders, Team Members & Advisors». Сведения источника требуют проверки.",
+      "source": "https://docs.worldlibertyfinancial.com/wlfi-token/unlock-wlfi",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «График разблокировок известен» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «17,043,666,558 WLFI\nUnlock type\n2-year cliff, then 2-year linear unlock\nUnlock type\n2-year cliff, then 2-year linear unlock\nUnlock type\n2-year cliff, then 2-year linear unlock\nTokens begin unlocking\n2-year cliff, then 2-year linear unlock».",
+      "source": "https://docs.worldlibertyfinancial.com/wlfi-token/unlock-wlfi",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T20:56:11.245427+00:00: рассмотрено 50 крупных адресов USD1. 0x5a52E96BAcdaBb82fd05763E25335261B270Efcb — Binance: Hot Wallet (адрес): 31.5327%; 0x47ac0Fb4F2D84898e4D9E7b4DaB3C24507a6D503 — Binance: Binance-Peg Tokens (адрес): 18.5939%; 0xF977814e90dA44bFA03b6295A0616a897441aceC — Binance: Hot Wallet 20 (адрес): 13.9453%; 0x3CC936b795A188F0e246cBB2D74C5Bd190aeCF18 — MEXC: Hot Wallet (адрес): 9.9673%; 0x003Ca23Fd5F0ca87D01F6eC6CD14A8AE60c2b97D — Dolomite: Margin 1 (контракт): 3.4742%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Ликвидность исследована» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Proposal: Use 100% of WLFI Treasury Liquidity Fees for Buyback & Burn - Page 2 - General - World Liberty Financial\nProposal: Use 100% of WLFI Treasury Liquidity Fees for Buyback & Burn - Page 2 - General - World Liberty Financial\nProposal: Use 100% of WLFI Treasury Liquidity Fees for Buyback & Burn\nProposal: Use 100% of WLFI Treasury Liquidity Fees for Buyback & Burn - Page 2 - General - World Liberty Financial\nProposal: Use 100% of WLFI Treasury Liquidity Fees for Buyback & Burn\nGeneral\nProposa».",
+      "source": "https://governance.worldlibertyfinancial.com/t/proposal-use-100-of-wlfi-treasury-liquidity-fees-for-buyback-burn/41226?page=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Stablecoins; дата 2026-11-03; все денежные значения в USD. USD1: капитализация=3785995941, FDV=3785996714.5128183, база=total supply. Tether: капитализация=178959096686, FDV источника=184421268660, обновление=2026-11-03T20:55:52.000Z. USDC: капитализация=70701608068, FDV источника=70816756472, обновление=2026-11-03T20:55:52.000Z. USDS: капитализация=9619369402, FDV источника=9619369402, обновление=2026-11-03T20:55:52.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Or install from source (requires Node.js 20+, pnpm, Rust 1.87.0+, and Xcode CLI Tools):\nCopygit clone https://github.com/worldliberty/agentpay-sdk.git\nOr install from source (requires Node.js 20+, pnpm, Rust 1.87.0+, and Xcode CLI Tools):\nCopygit clone https://github.com/worldliberty/agentpay-sdk.git\ncd agentpay-sdk\nCopygit clone https://github.com/worldliberty/agentpay-sdk.git\nCopygit clone https://github.com/worldliberty/agentpay-sdk.git\ncd agentpay-sdk».",
+      "source": "https://docs.worldlibertyfinancial.com/agentpay-sdk/install",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Users should refer to Dolomite's official documentation for detailed information on protocol mechanics, audits, and security practices.\nDolomite Audit & Security\nUsers are responsible for understanding the risks associated with interacting with decentralized lending protocols before participating.».",
+      "source": "https://docs.worldlibertyfinancial.com/wlfi-markets/overview",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «134\nOctober 30, 2026\nProposal: Launch $WLFI Governance Engagement Incentive Program\nOctober 30, 2026\nProposal: Launch $WLFI Governance Engagement Incentive Program\nOctober 30, 2026\nProposal: Launch $WLFI Governance Engagement Incentive Program\nGeneral\nProposal: Launch $WLFI Governance Engagement Incentive Program».",
+      "source": "https://governance.worldlibertyfinancial.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «История инцидентов проверена» недостаточно подтверждений.",
+      "source": "https://worldlibertyfinancial.com/governance",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d в сети ethereum, тип ERC-20 и тикер usd1 совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:56:09.863049+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/usd1-wlfi",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:54:51+00:00.",
+      "source": "https://www.coingecko.com/en/coins/usd1-wlfi",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "USD1",
+  "network": "binance-smart-chain, plume-network, ethereum, solana, tron, monad, mantle, aptos, morph-l2",
+  "contract": "binance-smart-chain: 0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d; plume-network: 0x111111d2bf19e43c34263401e0cad979ed1cdb61; ethereum: 0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d; solana: USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB; tron: TPFqcBAaaUMCS",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 0.998585,
+    "circulating_supply": 3791361491.0226154,
+    "total_supply": 3791361491.0226154,
+    "max_supply": null,
+    "market_cap_usd": 3785995941,
+    "fdv_usd": null,
+    "volume_24h_usd": 756711788,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/usd1-wlfi; last_updated=2026-11-03T20:54:51+00:00"
+  }
+}

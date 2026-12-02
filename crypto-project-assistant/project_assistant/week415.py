@@ -62,8 +62,8 @@ def demonstrate():
         print("Этот показ не требует запуска языковой модели; её фактическая проверка описана в docs/LOCAL_AI_QA_2026_10_07.md.")
     print("\nНЕДЕЛЯ 15: единый запуск, README, материалы защиты")
     for relative in ("README.md", "docs/WEEKS_04_15.md", "docs/DEFENSE.md", "docs/LOCAL_AI.md",
-                     "docs/LOCAL_AI_QA_2026_10_07.md", "presentation/Cryptoscope_Weeks_04_15_Local_AI.pptx"):
+                     "docs/LOCAL_AI_QA_2026_10_07.md", "presentation/Презентация криптоскопа.pptx"):
         assert (ROOT / relative).is_file(), relative
-    print("Презентация: presentation/Cryptoscope_Weeks_04_15_Local_AI.pptx")
+    print("Презентация: presentation/Презентация криптоскопа.pptx")
     print("Материалы для защиты: презентация и сценарий docs/DEFENSE.md.")
     print("\nИсполняемые требования недель 4–14 проверены. Материалы недели 15 подготовлены.")

@@ -13,6 +13,7 @@ from threading import Lock
 import time
 from urllib.parse import quote, urlencode, urljoin, urlsplit
 
+from .assets import founder_attributed
 from .local_ai import LocalAI, LocalAIError, load_config
 from .knowledge import ROOT
 from .public_sources import (PublicFetcher, SourceError, canonical_url, collect_documents,
@@ -102,6 +103,60 @@ def source_year(doc):
     # Some HTML renders dates without a space: "June 18, 2020bySolana Foundation".
     match = re.search(r'(?<!\d)(20\d{2})(?!\d)', doc['text'][:500])
     return int(match[1]) if match else None
+
+
+_NAV_SURE = r'(?:Skip to (?:main )?content|Toggle navigation|Navigation Menu|Appearance settings|Search or jump to)\b[.:]?'
+_NAV_SIGN = r'(?:Sign in|Sign up)\b'
+_NAV_LABEL = r'(?:GitHub\s+)?(?:' + _NAV_SURE + '|' + _NAV_SIGN + ')'
+# В начале строки: достоверные подписи меню; «Sign in/up» только если дальше конец строки или другая подпись.
+LEADING_NAV = re.compile(r'^\s*(?:(?:GitHub\s+)?' + _NAV_SURE + r'\s*|(?:GitHub\s+)?' + _NAV_SIGN
+                         + r'(?=\s*$|\s+' + _NAV_LABEL + r')\s*)+')
+# Несколько подписей подряд в любом месте строки.
+NAV_RUN = re.compile(r'(?:' + _NAV_LABEL + r'\s*){2,}')
+
+
+# Предложения делятся по «. ! ?», кроме точки после «Mr», одной буквы или числа.
+_ABBREVIATIONS = {'mr', 'mrs', 'ms', 'dr', 'prof', 'inc', 'ltd', 'co', 'corp', 'vs', 'etc', 'jr', 'sr', 'st', 'no'}
+
+
+MAX_SENTENCE_SPLIT = 5000  # длиннее — без разбора на предложения (иначе цепочка «Mr. Mr. …» даёт квадратичное время)
+
+
+def _sentences(line):
+    if len(line) > MAX_SENTENCE_SPLIT:
+        return [line]
+    parts, start = [], 0
+    for match in re.finditer(r'[.!?]\s+(?=\S)', line):
+        end = match.start()
+        previous = re.search(r'(\w+)$', line[start:end + 1].rstrip('.!?'))
+        word = previous[1] if previous else ''
+        if line[end] == '.' and (len(word) <= 1 or word.isdigit() or word.lower() in _ABBREVIATIONS):
+            continue
+        parts.append(line[start:match.end()].strip())
+        start = match.end()
+    parts.append(line[start:].strip())
+    return [part for part in parts if part]
+
+
+def clean_quote(text):
+    """Убрать служебный текст страницы (меню GitHub), повторы строк и подряд идущие одинаковые длинные предложения."""
+    if not text:
+        return ''
+    seen, lines = set(), []
+    for line in str(text).split('\n'):
+        line = ' '.join(NAV_RUN.sub(' ', LEADING_NAV.sub('', line)).split())
+        if line and line.casefold() not in seen:
+            seen.add(line.casefold())
+            lines.append(line)
+    out = []
+    for line in lines:
+        kept = []
+        for sentence in _sentences(line):
+            if kept and len(sentence) >= 12 and kept[-1].casefold() == sentence.casefold():
+                continue
+            kept.append(sentence)
+        out.append(' '.join(kept))
+    return ' '.join(out)
 
 
 def statements(text):
@@ -213,9 +268,8 @@ def scoped_observations(profile, doc):
             continue
         if re.search(r'\b(?:will|would|could|hypothetical|projected|proposed)\b', line, re.I):
             continue
-        if ('team_identified' in targets and asset.search(line) and re.search(r'co[- ]?founder|founded by', line, re.I)
-                and re.search(r'\b[A-Z][a-z]{2,} [A-Z][a-z]{2,}\b', line)):
-            found['team_identified'] = evidence(True, 'Именованный основатель в документе проекта: «' + line
+        if 'team_identified' in targets and founder_attributed(line, profile):
+            found['team_identified'] = evidence(True, 'Именованный основатель в документе проекта: «' + clean_quote(line)
                 + '». Это история основания; текущая должность и состав всей команды отдельно не подтверждены.', doc['url'])
         current = year and datetime.now(timezone.utc).year - 2 <= year <= datetime.now(timezone.utc).year
         if current and asset.search(line):
@@ -418,6 +472,8 @@ def apply_quotes(profile, content, passages, allowed=None):
             if not any(re.search(r'\b' + re.escape(name) + r'\b', text, re.I) for name in identifiers):
                 continue
         if key == 'team_identified' and not re.search(r'founder|founded by|maintainer|team (?:is|includes|consists)', text, re.I):
+            continue
+        if key == 'team_identified' and value is True and not founder_attributed(text, profile):
             continue
         if key == 'revenue_disclosed' and not re.search(r'validators?|miners?|treasury|liquidity providers?|burn|fees (?:are|go|distributed|paid to)', text, re.I):
             continue
@@ -883,7 +939,7 @@ class OpenResearch:
                         found.append('revenue_disclosed')
                     if named and not re.search(r'\b(?:was|were|had|voted)\b', line, re.I) and re.search(r'(?:holders?|stak(?:e|ing)).{0,100}(?:earn|rewards?|vot(?:e|ing))', line, re.I):
                         found.append('holder_rights_clear')
-                if named and re.search(r'co[- ]?founder|founded by', line, re.I) and re.search(r'\b[A-Z][a-z]{2,} [A-Z][a-z]{2,}\b', line):
+                if founder_attributed(line, profile):
                     found.append('team_identified')
                 if named and re.search(r'\b20\d{2}\b', line) and re.search(r'outage|halted|vulnerability|exploit|attack', line, re.I) and re.search(r'restart|resum|recover|resolv|patch|fix', line, re.I):
                     found.append('incident_history_known')
@@ -902,7 +958,7 @@ class OpenResearch:
                         note = f' Историческое распределение ({year}); актуальные оставшиеся unlock этим не подтверждены.' if historical and key == 'vesting_disclosed' else ''
                         if historical and key == 'team_identified':
                             note = f' Исторический источник ({year}); текущие должности отдельно не подтверждены.'
-                        profile['facts'][key] = evidence(True, 'Явное описание в документе проекта. Цитата: «' + line + '».' + note + ' Сведения источника требуют проверки.', doc['url'])
+                        profile['facts'][key] = evidence(True, 'Явное описание в документе проекта. Цитата: «' + clean_quote(line) + '».' + note + ' Сведения источника требуют проверки.', doc['url'])
 
     def select_facts(self, profile, docs):
         computed = {'liquidity_known', 'concentration_known', 'valuation_comparable', 'metrics_dated', 'sources_current', 'code_public'}

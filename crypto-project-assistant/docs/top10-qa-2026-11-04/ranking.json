@@ -1,0 +1,67 @@
+{
+  "checked_on": "2026-11-04",
+  "timezone": "Asia/Almaty",
+  "source": "https://www.coingecko.com/",
+  "coins": [
+    {
+      "rank": 1,
+      "label": "Bitcoin BTC",
+      "id": "bitcoin",
+      "market_cap_usd": "$1,561,492,921,280"
+    },
+    {
+      "rank": 2,
+      "label": "Ethereum ETH",
+      "id": "ethereum",
+      "market_cap_usd": "$279,657,910,989"
+    },
+    {
+      "rank": 3,
+      "label": "Tether USDT",
+      "id": "tether",
+      "market_cap_usd": "$178,964,575,882"
+    },
+    {
+      "rank": 4,
+      "label": "BNB BNB",
+      "id": "bnb",
+      "market_cap_usd": "$91,698,176,014"
+    },
+    {
+      "rank": 5,
+      "label": "XRP XRP",
+      "id": "xrp",
+      "market_cap_usd": "$80,794,063,218"
+    },
+    {
+      "rank": 6,
+      "label": "USDC USDC",
+      "id": "usdc",
+      "market_cap_usd": "$70,782,211,787"
+    },
+    {
+      "rank": 7,
+      "label": "Solana SOL",
+      "id": "solana",
+      "market_cap_usd": "$55,100,660,566"
+    },
+    {
+      "rank": 8,
+      "label": "TRON TRX",
+      "id": "tron",
+      "market_cap_usd": "$30,751,954,112"
+    },
+    {
+      "rank": 9,
+      "label": "Figure Heloc FIGR_HELOC",
+      "id": "figure-heloc",
+      "market_cap_usd": "$27,077,542,597"
+    },
+    {
+      "rank": 10,
+      "label": "Zcash ZEC",
+      "id": "zcash",
+      "market_cap_usd": "$20,569,342,431"
+    }
+  ]
+}

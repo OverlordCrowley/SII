@@ -1,0 +1,207 @@
+{
+  "name": "PayPal USD",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/paypal-usd\nРыночное обновление: 2026-11-03T21:04:57+00:00\nОфициальный сайт по данным агрегатора: https://www.paypal.com/us/digital-wallet/manage-money/crypto/pyusd\n\nОписание источника (требует проверки):\nPayPal USD is designed to contribute to the opportunity stablecoins offer for payments and is 100% backed by U.S. dollar deposits, short-term U.S Treasuries and similar cash equivalents. PayPal USD is redeemable 1:1 for U.S. dollars and is issued by Paxos Trust Company.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 41; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:06:04.482721+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x6c3ea9036406852006290770bedfcaba0e23a0e8/holders · получено 2026-11-03T21:06:05.273646+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x6c3ea9036406852006290770bedfcaba0e23a0e8 · получено 2026-11-03T21:06:05.273646+00:00\nhttps://www.paypal.com/us/digital-wallet/manage-money/crypto/pyusd · получено 2026-11-03T21:06:06.008395+00:00\nhttps://etherscan.io/token/0x6c3ea9036406852006290770bedfcaba0e23a0e8 · получено 2026-11-03T21:06:04.443430+00:00\nhttps://www.paypal.com/us/digital-wallet/paypal-consumer-fees · получено 2026-11-03T21:06:09.464063+00:00\nhttps://www.paypal.com/us/business/make-payments?locale.x=en_US · получено 2026-11-03T21:06:08.355728+00:00\nhttps://www.paypal.com/us/business/pci-compliance?locale.x=en_US · получено 2026-11-03T21:06:07.421438+00:00\nhttps://www.paypal.com/us/security?locale.x=en_US · получено 2026-11-03T21:06:07.874917+00:00\nhttps://developer.paypal.com/braintree/articles/risk-and-security/compliance/network-compliance · получено 2026-11-03T21:06:10.885286+00:00\nhttps://www.paypal.com/us/business/fees · получено 2026-11-03T21:06:11.326915+00:00\nhttps://www.paypal.com/us/business/fees?locale.x=en_US · получено 2026-11-03T21:06:11.216684+00:00\nhttps://developer.paypal.com/braintree/articles/risk-and-security/compliance/network-updates/overview · получено 2026-11-03T21:06:15.008349+00:00\nhttps://developer.paypal.com/payments · получено 2026-11-03T21:06:14.416204+00:00\nhttps://developer.paypal.com/api/payments/v2/definitions/activity_timestamps · получено 2026-11-03T21:06:14.439062+00:00\nhttps://developer.paypal.com/reports/activity-download · получено 2026-11-03T21:06:14.987409+00:00\nhttps://developer.paypal.com/payouts/fees · получено 2026-11-03T21:06:14.445983+00:00\nhttps://developer.paypal.com/payouts/supported-features?_ga=2.165757689.67084646.1740420655-1243239624.1726775322 · получено 2026-11-03T21:06:15.333775+00:00\nhttps://developer.paypal.com/log-in/upgrade · получено 2026-11-03T21:06:15.551747+00:00\nhttps://developer.paypal.com/reports/fees-reports · получено 2026-11-03T21:06:15.886100+00:00\nhttps://developer.paypal.com/negative-testing/values · получено 2026-11-03T21:06:15.635521+00:00\nhttps://developer.paypal.com/sdk/orders/v2/definitions/crypto_account_holder_name · получено 2026-11-03T21:06:16.266032+00:00\nhttps://developer.paypal.com/reports/user-audit · получено 2026-11-03T21:06:17.022195+00:00\nhttps://developer.paypal.com/pay-later/upgrade · получено 2026-11-03T21:06:17.211404+00:00\nhttps://developer.paypal.com/security-guidelines · получено 2026-11-03T21:06:17.628983+00:00\nhttps://developer.paypal.com/braintree/articles/risk-and-security/compliance/network-updates/overview?_ga=2.222927131.1637577892.1689783623-1042719997.1676051986 · получено 2026-11-03T21:06:20.751987+00:00\nhttps://developer.paypal.com/venmo/ · получено 2026-11-03T21:06:20.942928+00:00\nhttps://developer.paypal.com/api/nvp-soap/paypal-payments-pro/integration-guide/reference-transactions · получено 2026-11-03T21:06:20.592722+00:00\nhttps://developer.paypal.com/reports/overview · получено 2026-11-03T21:06:20.996231+00:00\nhttps://developer.paypal.com/payouts/fees.md · получено 2026-11-03T21:06:20.257019+00:00\nhttps://developer.paypal.com/v5-v6 · получено 2026-11-03T21:06:21.808906+00:00\nhttps://www.paypal.com/kz/business/paypal-business-fees · получено 2026-11-03T21:06:28.103920+00:00\nhttps://developer.paypal.com/braintree/articles/risk-and-security/compliance/network-updates/2024/mc-su24 · получено 2026-11-03T21:06:22.373948+00:00\nhttps://developer.paypal.com/api/orders/v2/definitions/crypto_account_holder_name · получено 2026-11-03T21:06:21.725641+00:00\nhttps://developer.paypal.com/reports/user-audit.md · получено 2026-11-03T21:06:21.750668+00:00\nhttps://developer.paypal.com/log-in/upgrade.md · получено 2026-11-03T21:06:21.681684+00:00\nhttps://developer.paypal.com/security-guidelines.md · получено 2026-11-03T21:06:22.854874+00:00\nhttps://developer.paypal.com/braintree/docs/ · получено 2026-11-03T21:06:31.159137+00:00\nhttps://developer.paypal.com/checkout/ · получено 2026-11-03T21:06:30.995194+00:00\nhttps://developer.paypal.com/api/nvp-soap/paypal-payments-pro/integration-guide/reference-transactions.md · получено 2026-11-03T21:06:31.152274+00:00\nhttps://developer.paypal.com/reports/activity-download.md · получено 2026-11-03T21:06:30.842759+00:00\nНе удалось прочитать: https://developer.paypal.com/dev-center/pyusd/ · Источник недоступен: HTTP 404.\nНе удалось прочитать: https://www.paypal.com/us/legalhub/cryptocurrencies-tnc?locale.x=en_US · Источник недоступен: HTTP 403.\nНе удалось прочитать: https://www.paypal.com/advertiser/about · Источник недоступен: HTTP 404.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nliquidity: дополнительные данные недоступны (Не удалось прочитать публичный источник по HTTP(S).).\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 18 пробелам: найдено документов 29, ссылок в индексах 4974.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Braintree SDK Docs\nRisk and Security\nOverview\nNetwork Compliance\nNetwork Updates\nOverview\nNetwork Updates\nOverview\nMastercard\nCompliance/\nNetwork Updates/\nOverview».",
+      "source": "https://developer.paypal.com/braintree/articles/risk-and-security/compliance/network-updates/overview",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Описана решаемая проблема» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Payments | PayPal Developer\nOn this page\nPayments | PayPal Developer\nOn this page\nIf you accept cookies, we’ll use them to improve and customize your experience and enable our partners to show you personalized PayPal ads when you visit other sites.\nManage cookies and learn more\nAcceptDeclineClose\nPayments\nAcceptDeclineClose\nPayments\nLock in on the checkout option that best satisfies the business need.».",
+      "source": "https://developer.paypal.com/payments",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Website Payments Pro reference transactions | PayPal Developer\nWebsite Payments Pro reference transactions | PayPal Developer\nOn this page\nWebsite Payments Pro reference transactions | PayPal Developer\nOn this page\nIf you accept cookies, we’ll use them to improve and customize your experience and enable our partners to show you personalized PayPal ads when you visit other sites.\nManage cookies and learn more\nAcceptDeclineClose\nWebsite Payments Pro reference transactions».",
+      "source": "https://developer.paypal.com/api/nvp-soap/paypal-payments-pro/integration-guide/reference-transactions",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Possible values for all activity: Completed, Denied, Reversed, Pending, Active, Expired, Unverified, Voided, Processing, Processed, Created, Canceled\nError can occur for invoice activity and MassPaymentSent (T7201) transactions.\nError can occur for invoice activity and MassPaymentSent (T7201) transactions.\nActivity Download report | PayPal Developer\nActivity Download report | PayPal Developer\nOn this page».",
+      "source": "https://developer.paypal.com/reports/activity-download",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Fees and transaction limits | PayPal Developer\nFees and transaction limits | PayPal Developer\nOn this page\nFees and transaction limits | PayPal Developer\nOn this page\nIf you accept cookies, we’ll use them to improve and customize your experience and enable our partners to show you personalized PayPal ads when you visit other sites.\nManage cookies and learn more\nAcceptDeclineClose\nFees and transaction limits».",
+      "source": "https://developer.paypal.com/payouts/fees",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Stablecoins; дата 2026-11-03; все денежные значения в USD. PayPal USD: капитализация=2698311596, FDV=2698250137.401379, база=total supply. Tether: капитализация=178958185241, FDV источника=184420329395, обновление=2026-11-03T21:05:48.000Z. USDC: капитализация=70701038946, FDV источника=70816186423, обновление=2026-11-03T21:05:48.000Z. USDS: капитализация=9618799588, FDV источника=9618799588, обновление=2026-11-03T21:05:48.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Команда и её история разобраны» недостаточно подтверждений.",
+      "source": "https://developer.paypal.com/payouts/supported-features?_ga=2.165757689.67084646.1740420655-1243239624.1726775322",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Upgrade options | PayPal Developer\nUpgrade options | PayPal Developer\nOn this page\nUpgrade options | PayPal Developer\nOn this page\nIf you accept cookies, we’ll use them to improve and customize your experience and enable our partners to show you personalized PayPal ads when you visit other sites.\nManage cookies and learn more\nAcceptDeclineClose\nUpgrade options».",
+      "source": "https://developer.paypal.com/log-in/upgrade",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив PYUSD.",
+      "source": "https://www.coingecko.com/en/coins/paypal-usd",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Fees report | PayPal Developer\nFees report | PayPal Developer\nOn this page\nFees report | PayPal Developer\nOn this page\nIf you accept cookies, we’ll use them to improve and customize your experience and enable our partners to show you personalized PayPal ads when you visit other sites.\nManage cookies and learn more\nAcceptDeclineClose\nFees report».",
+      "source": "https://developer.paypal.com/reports/fees-reports",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «29 - Retry after 8 days\n30 - Retry after 10 days\nIntroduction of Time-Based Authorization Validity Value Fees in the European Economic Area\n30 - Retry after 10 days\nIntroduction of Time-Based Authorization Validity Value Fees in the European Economic Area\n30 - Retry after 10 days\nIntroduction of Time-Based Authorization Validity Value Fees in the European Economic Area\nCountries, the United Kingdom, and Gibraltar (Switch)\nIntroduction of Time-Based Authorization Validity Value Fees in the Europe».",
+      "source": "https://developer.paypal.com/braintree/articles/risk-and-security/compliance/network-updates/2024/mc-su24",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «AcceptDeclineClose\ncrypto_account_holder_name\nCrypto account holder name.\ncrypto_account_holder_name\nCrypto account holder name.\nprefixstringOptional\nThe prefix, or title, to the account holder's name.Match^[\\S\\s]*$Length1 <= length <= 140\nprefixstringOptional\nThe prefix, or title, to the account holder's name.Match^[\\S\\s]*$Length1 <= length <= 140\ngiven_namestringRequired».",
+      "source": "https://developer.paypal.com/sdk/orders/v2/definitions/crypto_account_holder_name",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=2698382358.1369276; total_supply=2698382358.1369276; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/paypal-usd",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «1\nIssuance of and custody of PayPal USD is performed by Paxos Trust Company, N.A.\nIssuance of and custody of PayPal USD is performed by Paxos Trust Company, N.A.».",
+      "source": "https://www.paypal.com/us/digital-wallet/manage-money/crypto/pyusd",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «These monthly reports can be found on Paxos’ PayPal USD Transparency page.».",
+      "source": "https://www.paypal.com/us/digital-wallet/manage-money/crypto/pyusd",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «График разблокировок известен» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/paypal-usd",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T21:06:05.273646+00:00: рассмотрено 50 крупных адресов PayPal USD. 0xAFBb1a7E9ddEf38D9bC4A220E702B18DAcaa2a62 — Без публичной метки (адрес): 28.3059%; 0x2fb074FA59c9294c71246825C1c9A0c7782d41a4 — Paxos 7 (адрес): 20.4507%; 0x1601843c5E9bC251A3272907010AFa41Fa18347E — Spark: Liquidity Layer (контракт): 13.5926%; 0xffBc24d96F9b08789b3b80562C0cE86F22D03C61 — Без публичной метки (адрес): 6.1738%; 0x779224df1c756b4EDD899854F32a53E8c2B2ce5d — InitializableImmutableAdminUpgradeabilityProxy (контракт): 4.3630%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x6c3ea9036406852006290770bedfcaba0e23a0e8/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Ликвидность исследована» недостаточно подтверждений.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x6c3ea9036406852006290770bedfcaba0e23a0e8/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Stablecoins; дата 2026-11-03; все денежные значения в USD. PayPal USD: капитализация=2698311596, FDV=2698250137.401379, база=total supply. Tether: капитализация=178958185241, FDV источника=184420329395, обновление=2026-11-03T21:05:48.000Z. USDC: капитализация=70701038946, FDV источника=70816186423, обновление=2026-11-03T21:05:48.000Z. USDS: капитализация=9618799588, FDV источника=9618799588, обновление=2026-11-03T21:05:48.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Weekly and monthly VIP rewards. $40,000 weekly slots and live-casino tournament\nERC-20\nSource Code (Proxy)\nERC-20\nSource Code (Proxy)\nImplementation:\nSource Code (Proxy)\nImplementation:\nSource Code (Proxy)\nImplementation:\n0x8C35CaA5...A3676256a».",
+      "source": "https://etherscan.io/token/0x6c3ea9036406852006290770bedfcaba0e23a0e8",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «User Audit report specification | PayPal Developer\nUser Audit report specification | PayPal Developer\nOn this page\nUser Audit report specification | PayPal Developer\nOn this page\nIf you accept cookies, we’ll use them to improve and customize your experience and enable our partners to show you personalized PayPal ads when you visit other sites.\nManage cookies and learn more\nAcceptDeclineClose\nUser Audit report specification».",
+      "source": "https://developer.paypal.com/reports/user-audit",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Upgrade to Pay Later v6 | PayPal Developer\nUpgrade to Pay Later v6 | PayPal Developer\nOn this page\nUpgrade to Pay Later v6 | PayPal Developer\nOn this page\nIf you accept cookies, we’ll use them to improve and customize your experience and enable our partners to show you personalized PayPal ads when you visit other sites.\nManage cookies and learn more\nAcceptDeclineClose\nUpgrade to Pay Later v6».",
+      "source": "https://developer.paypal.com/pay-later/upgrade",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «PayPal security guidelines for developers | PayPal Developer\nPayPal security guidelines for developers | PayPal Developer\nOn this page\nPayPal security guidelines for developers | PayPal Developer\nOn this page\nIf you accept cookies, we’ll use them to improve and customize your experience and enable our partners to show you personalized PayPal ads when you visit other sites.\nManage cookies and learn more\nAcceptDeclineClose\nPayPal security guidelines for developers».",
+      "source": "https://developer.paypal.com/security-guidelines",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x6c3ea9036406852006290770bedfcaba0e23a0e8 в сети ethereum, тип ERC-20 и тикер pyusd совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x6c3ea9036406852006290770bedfcaba0e23a0e8",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:06:03.889305+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/paypal-usd",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:04:57+00:00.",
+      "source": "https://www.coingecko.com/en/coins/paypal-usd",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "PYUSD",
+  "network": "ethereum, polygon-pos, ink, x-layer, solana, arbitrum-one, stellar",
+  "contract": "ethereum: 0x6c3ea9036406852006290770bedfcaba0e23a0e8; polygon-pos: 0x99af3eea856556646c98c8b9b2548fe815240750; ink: 0x142cdc44890978b506e745bb3bd11607b7f7faef; x-layer: 0x87b4a8176b3df6b71e26cc095edcaf4db07506b4; solana: 2b1kV6DkPAnxd5ixfnxCpjxmKwqjj",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 0.999951,
+    "circulating_supply": 2698382358.1369276,
+    "total_supply": 2698382358.1369276,
+    "max_supply": null,
+    "market_cap_usd": 2698311596,
+    "fdv_usd": null,
+    "volume_24h_usd": 78178475,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/paypal-usd; last_updated=2026-11-03T21:04:57+00:00"
+  }
+}

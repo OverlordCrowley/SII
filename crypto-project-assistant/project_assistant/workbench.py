@@ -1,6 +1,7 @@
 """Пользовательские команды работы с фреймами и семантической сетью."""
 
 import json
+import sys
 from pathlib import Path
 
 from .frames import FrameStore
@@ -54,6 +55,8 @@ def run(args):
             result = store.describe(args.name)
         elif args.action == "find":
             result = store.find(args.slot, json.loads(args.value))
+            if not any(args.slot in store.describe(name)["slots"] for name in store.frames):
+                print(f"Предупреждение: слот «{args.slot}» не найден ни в одном фрейме.", file=sys.stderr)
         elif args.action == "create":
             result = store.create(args.name, args.parent)
             store.save(args.state)

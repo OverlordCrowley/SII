@@ -1,0 +1,207 @@
+{
+  "name": "Ethereum",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/ethereum\nРыночное обновление: 2026-11-03T20:12:56+00:00\nОфициальный сайт по данным агрегатора: https://www.ethereum.org/\n\nОписание источника (требует проверки):\nEthereum is a global, open-source platform for decentralized applications. In other words, it is a decentralized blockchain platform that enables developers to build and deploy smart contracts and applications without central authority control. Unlike Bitcoin, which primarily functions as digital currency, Ethereum operates as a programmable global computer where developers can create any type of decentralized service. \n\nThe platform hosts over $14 billion in DeFi applications with hundreds of thousands of active users across financial protocols, NFT marketplaces, and gaming platforms. Its transition to Proof of Stake in September 2022 reduced energy consumption by over 99%, addressing environmental concerns while strengthening network security.\n\nThe network operates through thousands of independent validator nodes that process transactions and execute smart contracts on the Ethereum Virtual Machine. Smart contracts are self-executing programs written in Solidity that automatically carry out agreements when conditions are met, eliminating intermediaries like banks or brokers. \n\nValidators stake ETH as collateral to propose and validate blocks, earning rewards for honest participation while facing penalties for malicious behavior. The EIP-1559 upgrade introduced a dynamic base fee mechanism that burns ETH with each transaction, creating deflationary pressure during high network activity when more ETH is burned than issued to validators.\n\nVitalik Buterin proposed Ethereum in 2013, but seven co-founders helped build it, including Gavin Wood who created Solidity and the EVM technical specification, and Joseph Lubin who founded ConsenSys. The project launched in July 2015 after raising over $18 million through crowdfunding, quickly becoming the largest blockchain developer community. Major milestones include the 2020 Beacon Chain launch, the 2021 London hard fork implementing fee burning, and the 2022 Merge to Proof of Stake. \n\nEther (ETH) serves multiple functions: paying transaction fees (gas), staking to secure the network and earn 3-5% annual yields, serving as collateral in DeFi protocols, and purchasing NFTs and digital assets. The asset is increasingly adopted by traditional institutions, with publicly traded companies adding ETH to corporate treasuries to generate staking yields while maintaining blockchain exposure, and in 2024, the SEC approved spot Ethereum ETFs, allowing traditional investors to gain exposure through conventional brokerage accounts.\n\nEthereum's roadmap focuses on dramatically increasing transaction capacity to over 100,000 per second, reducing confirmation times, and enhancing decentralization while maintaining security against future threats like quantum computing.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 31; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.github.com/repos/ethereum/go-ethereum · получено 2026-11-03T20:13:50.079171+00:00\nhttps://github.com/ethereum/go-ethereum/blob/master/README.md · получено 2026-11-03T20:13:50.734822+00:00\nhttps://github.com/ethereum/go-ethereum/releases/tag/v1.17.10 · получено 2026-11-03T20:13:51.263750+00:00\nhttps://api.github.com/repos/ethereum/go-ethereum/git/trees/master?recursive=1 · получено 2026-11-03T20:13:52.445198+00:00\nhttps://api.exchange.coinbase.com/products/ETH-USD/book?level=2 · получено 2026-11-03T20:13:50.331464+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:13:49.480294+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:13:49.481417+00:00\nhttps://eth.blockscout.com/api/v2/addresses · получено 2026-11-03T20:13:50.140825+00:00\nhttps://tokenomist.ai/ethereum/eth-unlocks · получено 2026-11-03T20:13:50.084865+00:00\nhttps://ethereum.org/ · получено 2026-11-03T20:13:50.379733+00:00\nhttps://ethereum.org/whitepaper/ · получено 2026-11-03T20:13:50.122639+00:00\nhttps://etherscan.io/ · получено 2026-11-03T20:13:50.333247+00:00\nhttps://ethereum.org/developers/docs/ · получено 2026-11-03T20:13:50.987534+00:00\nhttps://ethereum.org/gas/ · получено 2026-11-03T20:13:50.974932+00:00\nhttps://ethereum.org/roadmap/scaling/ · получено 2026-11-03T20:13:51.102835+00:00\nhttps://ethereum.org/governance/ · получено 2026-11-03T20:13:50.955881+00:00\nhttps://ethereum.org/staking/ · получено 2026-11-03T20:13:51.645404+00:00\nhttps://ethereum.org/developers/docs/transactions/ · получено 2026-11-03T20:13:51.600234+00:00\nhttps://ethereum.org/developers/docs/smart-contracts/security/ · получено 2026-11-03T20:13:51.614402+00:00\nhttps://ethereum.org/developers/docs/standards/tokens/ · получено 2026-11-03T20:13:51.588893+00:00\nhttps://ethereum.org/payments/ · получено 2026-11-03T20:13:53.331897+00:00\nhttps://ethereum.org/ethereum-history-founder-and-ownership/ · получено 2026-11-03T20:13:53.218291+00:00\nhttps://ethereum.org/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/ · получено 2026-11-03T20:13:53.200502+00:00\nhttps://github.com/ethereum/go-ethereum/security · получено 2026-11-03T20:13:53.798159+00:00\nhttps://ethereum.org/organizations/founders/ · получено 2026-11-03T20:13:54.366048+00:00\nhttps://ethereum.org/roadmap/merge/issuance/ · получено 2026-11-03T20:13:54.349510+00:00\nhttps://raw.githubusercontent.com/ethereum/go-ethereum/master/docs/audits/2018-09-14_Clef-audit_NCC.pdf · получено 2026-11-03T20:13:54.957176+00:00\nhttps://ethereum.org/about/ · получено 2026-11-03T20:13:56.168403+00:00\nhttps://raw.githubusercontent.com/ethereum/go-ethereum/master/docs/audits/2017-04-25_Geth-audit_Truesec.pdf · получено 2026-11-03T20:13:56.474626+00:00\nhttps://blog.ethereum.org/ · получено 2026-11-03T20:13:57.443503+00:00\nhttps://raw.githubusercontent.com/ethereum/go-ethereum/master/docs/audits/2020-01-24_DiscV5_audit_Cure53.pdf · получено 2026-11-03T20:13:57.500226+00:00\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nЦелевой поиск по 4 пробелам: найдено документов 11, ссылок в индексах 3435.\nТекстовые критерии уже заполнены по источникам; дополнительные выписки Qwen не понадобились.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Ethereum; TVL=44,115,374,006.30 USD. Идентификатор gecko_id=ethereum. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Ethereum\nThe intent of Ethereum is to create an alternative protocol for building decentralized applications, providing a different set of tradeoffs that we believe will be very useful for a large class of decentralized applications, with particular emphasis on situations where rapid development time, security for small and rarely used applications, and the ability of different applications to very efficiently interact, are important.». Сведения источника требуют проверки.",
+      "source": "https://ethereum.org/whitepaper/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Shopify: This popular E-commerce platform which serves as a platform for hosting businesses also accepts payments for goods and services using Ethereum.». Сведения источника требуют проверки.",
+      "source": "https://ethereum.org/payments/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Ethereum; TVL=44,115,374,006.30 USD. Идентификатор gecko_id=ethereum. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Frequently asked questions\nWho gets paid the gas fee in my transaction?More\nThe majority of the gas fee—the base fee— is destroyed by the protocol (burned).». Сведения источника требуют проверки.",
+      "source": "https://ethereum.org/gas/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Ethereum: капитализация=279220529767, FDV=279221038956.7995, база=total supply. Bitcoin: капитализация=1561054465015, FDV источника=1561054465015, обновление=2026-11-03T20:11:55.000Z. BNB: капитализация=91687051938, FDV источника=91687051938, обновление=2026-11-03T20:11:55.000Z. XRP: капитализация=80771110535, FDV источника=127478996389, обновление=2026-11-03T20:11:55.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Even Ethereum co-founder Vitalik Buterin (opens in a new tab) made personal donations to multiple campaigns.». Сведения источника требуют проверки.",
+      "source": "https://ethereum.org/payments/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "В репозитории опубликован релиз v1.17.10 от 2026-10-23T12:07:39Z. Это подтверждение поставки ПО, а не всего roadmap; архивированность репозитория: False.",
+      "source": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.10",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив ETH.",
+      "source": "https://www.coingecko.com/en/coins/ethereum",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «The account's contract code, if present\nThe account's storage (empty by default)\n\"Ether\" is the main internal crypto-fuel of Ethereum, and is used to pay transaction fees.». Сведения источника требуют проверки.",
+      "source": "https://ethereum.org/whitepaper/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «All gas fees on Ethereum must be paid in the native ETH currency.More on ETH». Сведения источника требуют проверки.",
+      "source": "https://ethereum.org/gas/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «For you, staking is a way to earn ETH rewards for participating honestly in that process.». Сведения источника требуют проверки.",
+      "source": "https://ethereum.org/staking/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=122186161.86556138; total_supply=122186161.86556138; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/ethereum",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": true,
+      "evidence": "Опубликована формула наград: «base_reward = effective_balance * (base_reward_factor / (base_rewards_per_epoch * sqrt(sum(active_balance))))». Документ раскрывает параметры base_reward_factor и base_rewards_per_epoch; фактическая эмиссия меняется вместе со стейком и правилами протокола. Это описание методики, не текущий темп эмиссии и не обещание доходности.",
+      "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:10:00+00:00. Распределение: «The Ethereum allocation includes Early Contributor & Foundation at 8.87%, ICO Participant at 44.31%, Block Rewards (PoW Era) at 37.16% and Staking Rewards at 9.66%.». Описание vesting: «Ethereum follows a vesting schedule with allocations to the ICO Participant, Block Rewards (PoW Era), Staking Rewards and Early Contributor & Foundation. Most allocations are released through a cliff mechanism. The full unlock schedule extends infinitely as the token has infinite supply.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/ethereum/eth-unlocks",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:10:00+00:00. Статус планового vesting, цитата: «Ethereum is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/ethereum/eth-unlocks",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T20:13:50.140825+00:00: рассмотрено 50 крупных адресов Ethereum. 0x00000000219ab540356cBB839Cbe05303d7705Fa — Eth 2.0 Deposit Contract (контракт): 76.1358%; 0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2 — WETH Token (v2) (контракт): 1.7221%; 0xBE0eB53F46cd790Cd13851d5EFf43D12404d33E8 — Binance: Cold Wallet (адрес): 1.6336%; 0x40B38765696e3d5d8d9d834D8AaD4bB6e418E489 — Robinhood 1 (адрес): 0.9989%; 0x0E58e8993100F1CBe45376c410F97f4893d9BfCD — Upbit: Hot Wallet (адрес): 0.7990%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/addresses",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase ETH-USD, время 2026-11-03T20:13:49.992458888Z: bid=2280.46 USD, ask=2280.47 USD; спред=0.0004%; глубина ±2% от средней цены: bids=8,632,161.98 USD, asks=11,433,375.08 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/ETH-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Ethereum: капитализация=279220529767, FDV=279221038956.7995, база=total supply. Bitcoin: капитализация=1561054465015, FDV источника=1561054465015, обновление=2026-11-03T20:11:55.000Z. BNB: капитализация=91687051938, FDV источника=91687051938, обновление=2026-11-03T20:11:55.000Z. XRP: капитализация=80771110535, FDV источника=127478996389, обновление=2026-11-03T20:11:55.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Проверен публичный репозиторий ethereum/go-ethereum; лицензия: LGPL-3.0; архивирован: False. Соответствие кода развёрнутой версии не установлено.",
+      "source": "https://api.github.com/repos/ethereum/go-ethereum",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": true,
+      "evidence": "Прочитан PDF-аудит. Аудитор: truesec; год в отчёте: 2017. Область проверки, цитата: «The following components were in primary scope:\n• Peer-to-peer communication and networking, block downloading». Проверка относится только к области и версии, указанным в этом отчёте; не подтверждает аудит всей сети или текущего кода. Статус исправлений следует сверять с разделом findings/remediation отчёта.",
+      "source": "https://raw.githubusercontent.com/ethereum/go-ethereum/master/docs/audits/2017-04-25_Geth-audit_Truesec.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Decentralized governance\nNo one person owns or controls the Ethereum protocol, but decisions still need to be made about implementing changes to best ensure the longevity and prosperity of the network.». Сведения источника требуют проверки.",
+      "source": "https://ethereum.org/governance/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": true,
+      "evidence": "Документированный исторический инцидент: «The DAO fork was in response to the 2016 DAO attack (opens in a new tab) where an insecure  contract was drained of over 3.6 million ETH in a hack.». Ответ/устранение: «The fork moved the funds from the faulty contract to a new contract allowing anyone who lost funds in the hack to recover them.». Это один найденный случай, не гарантия полноты списка инцидентов.",
+      "source": "https://ethereum.org/governance/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «All gas fees on Ethereum must be paid in the native ETH currency.More on ETH». Сведения источника требуют проверки.",
+      "source": "https://ethereum.org/gas/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:13:49.478840+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/ethereum",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:12:56+00:00.",
+      "source": "https://www.coingecko.com/en/coins/ethereum",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "ETH",
+  "network": "Ethereum",
+  "contract": "Нативный актив; адрес контракта не применяется",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 2285.21,
+    "circulating_supply": 122186161.86556138,
+    "total_supply": 122186161.86556138,
+    "max_supply": null,
+    "market_cap_usd": 279220529767,
+    "fdv_usd": null,
+    "volume_24h_usd": 8096797125,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/ethereum; last_updated=2026-11-03T20:12:56+00:00; vesting: https://tokenomist.ai/ethereum/eth-unlocks"
+  }
+}

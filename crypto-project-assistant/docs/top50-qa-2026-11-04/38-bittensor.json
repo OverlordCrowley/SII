@@ -1,0 +1,207 @@
+{
+  "name": "Bittensor",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/bittensor\nРыночное обновление: 2026-11-03T21:05:48+00:00\nОфициальный сайт по данным агрегатора: https://bittensor.com/\n\nОписание источника (требует проверки):\nBittensor is an open-source protocol that powers a decentralized, blockchain-based machine learning network. Machine learning models train collaboratively and are rewarded in TAO according to the informational value they offer the collective. TAO also grants external access, allowing users to extract information from the network while tuning its activities to their needs.\n\nUltimately, BitTensors vision is to create a pure market for artificial intelligence, an incentivized arena in which consumers and producers of this valuable commodity can interact in a trustless, open and transparent context.\n\nBittensor enables:\n\n-A novel, optimized strategy for the development and distribution of artificial intelligence technology by leveraging the possibilities of a distributed ledger. Specifically, its facilitation of open access/ownership, decentralized governance, and the ability to harness globally-distributed resources of computing power and innovation within an incentivized framework.\n\n-An open-source repository of machine intelligence, accessible to anyone, anywhere, thus creating the conditions for open and permission-less innovation on a global internet scale.\n\n-Distribution of rewards and network ownership to users in direct proportion to the value they have added.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 41; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.github.com/repos/RaoFoundation/bittensor · получено 2026-11-03T21:07:07.303261+00:00\nhttps://github.com/RaoFoundation/bittensor/blob/master/README.md · получено 2026-11-03T21:07:08.041694+00:00\nhttps://github.com/RaoFoundation/bittensor/releases/tag/v10.5.0 · получено 2026-11-03T21:07:08.532693+00:00\nhttps://api.github.com/repos/RaoFoundation/bittensor/git/trees/master?recursive=1 · получено 2026-11-03T21:07:09.317990+00:00\nhttps://api.exchange.coinbase.com/products/TAO-USD/book?level=2 · получено 2026-11-03T21:07:07.040963+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T21:07:07.027831+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:07:06.939791+00:00\nhttps://tokenomist.ai/bittensor · получено 2026-11-03T21:07:08.345324+00:00\nhttps://www.bittensor.com/ · получено 2026-11-03T21:07:07.154322+00:00\nhttps://www.bittensor.com/docs · получено 2026-11-03T21:07:07.624778+00:00\nhttps://www.bittensor.com/whitepaper · получено 2026-11-03T21:07:07.317960+00:00\nhttps://docs.astral.sh/uv/ · получено 2026-11-03T21:07:07.933351+00:00\nhttps://www.bittensor.com/docs/agents · получено 2026-11-03T21:07:08.228836+00:00\nhttps://www.bittensor.com/docs/migration · получено 2026-11-03T21:07:08.319847+00:00\nhttps://docs.astral.sh/uv/concepts/projects/build/ · получено 2026-11-03T21:07:08.547328+00:00\nhttps://docs.astral.sh/uv/reference/benchmarks/ · получено 2026-11-03T21:07:08.651071+00:00\nhttps://www.bittensor.com/llms.mdx/docs/concepts/staking-pools/content.md · получено 2026-11-03T21:07:12.212265+00:00\nhttps://www.bittensor.com/about · получено 2026-11-03T21:07:12.150994+00:00\nhttps://www.bittensor.com/docs/query/stake · получено 2026-11-03T21:07:12.067071+00:00\nhttps://www.bittensor.com/llms.mdx/docs/concepts/emissions/content.md · получено 2026-11-03T21:07:12.063428+00:00\nhttps://www.bittensor.com/llms.mdx/docs/guides/evm/precompiles/extrinsic-coverage/content.md · получено 2026-11-03T21:07:12.230488+00:00\nhttps://www.bittensor.com/llms.mdx/docs/concepts/wallets/content.md · получено 2026-11-03T21:07:12.551432+00:00\nhttps://www.bittensor.com/docs/concepts/network · получено 2026-11-03T21:07:12.495371+00:00\nhttps://www.bittensor.com/docs/concepts/transactions · получено 2026-11-03T21:07:13.389403+00:00\nhttps://www.bittensor.com/docs/query/crowdloan-contributors · получено 2026-11-03T21:07:13.413208+00:00\nhttps://www.bittensor.com/docs/tx/add-stake · получено 2026-11-03T21:07:13.350988+00:00\nhttps://www.bittensor.com/code/pallets/subtensor/src/coinbase/block_emission.rs · получено 2026-11-03T21:07:13.461856+00:00\nhttps://www.bittensor.com/docs/guides/basket-trading-governance · получено 2026-11-03T21:07:13.351278+00:00\nhttps://raw.githubusercontent.com/RaoFoundation/bittensor/master/SECURITY.md · получено 2026-11-03T21:07:13.332813+00:00\nhttps://www.bittensor.com/docs/internals/mainnet-clone · получено 2026-11-03T21:07:13.897255+00:00\nhttps://www.bittensor.com/docs/concepts/money · получено 2026-11-03T21:07:14.734498+00:00\nhttps://www.bittensor.com/llms.mdx/docs/internals/repo-layout/content.md · получено 2026-11-03T21:07:14.704547+00:00\nhttps://www.bittensor.com/docs/tx/swap-stake · получено 2026-11-03T21:07:14.709292+00:00\nhttps://www.bittensor.com/docs/query/burn · получено 2026-11-03T21:07:14.704296+00:00\nhttps://www.bittensor.com/llms.mdx/docs/guides/basket-trading/content.md · получено 2026-11-03T21:07:14.675582+00:00\nhttps://www.bittensor.com/docs/internals/wasm-contracts · получено 2026-11-03T21:07:14.675133+00:00\nhttps://www.bittensor.com/llms.mdx/docs/guides/subnets/content.md · получено 2026-11-03T21:07:15.351051+00:00\nhttps://www.bittensor.com/docs/tx/stake-burn · получено 2026-11-03T21:07:15.567530+00:00\nhttps://www.bittensor.com/docs/guides/mining/burn · получено 2026-11-03T21:07:15.494999+00:00\nhttps://www.bittensor.com/llms.mdx/docs/guides/basket-trading-governance/content.md · получено 2026-11-03T21:07:15.262106+00:00\nhttps://www.bittensor.com/docs/tx/register-leased-network · получено 2026-11-03T21:07:15.558857+00:00\nНе удалось прочитать: https://taostats.io/ · Источник превышает лимит размера.\nНе удалось прочитать: https://docs.bittensor.com/sitemap.xml · Карта сайта: not well-formed (invalid token): line 1, column 1\nНе удалось прочитать: https://docs.astral.sh/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\nНе удалось прочитать: https://www.bittensor.com/docs/guides/governance · Источник недоступен: HTTP 404.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nCoinCarp: CoinCarp: недостаточно валидных адресов и балансов.\nCoinGecko Treasuries: Источник недоступен: HTTP 429.\nDatawallet Treasuries: Источник недоступен: HTTP 404.\nЦелевой поиск по 10 пробелам: найдено документов 25, ссылок в индексах 1738.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Bittensor EVM; TVL=26,465.65 USD. Идентификатор gecko_id=bittensor. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «EXPLORE\nBittensor — decentralized machine intelligence network\nBittensor is an open network where independent subnets produce digital commodities and the chain pays contributors in TAO.». Сведения источника требуют проверки.",
+      "source": "https://www.bittensor.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «## The Bittensor SDK\nThe Opentensor Foundation (OTF) provides all the open source tools, including this Bittensor SDK, the codebase and the documentation, with step-by-step tutorials and guides, to enable you to participate in the Bittensor ecosystem.\nThe Opentensor Foundation (OTF) provides all the open source tools, including this Bittensor SDK, the codebase and the documentation, with step-by-step tutorials and guides, to enable you to participate in the Bittensor ecosystem.\nThis Bittensor SD».",
+      "source": "https://github.com/RaoFoundation/bittensor/blob/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Bittensor EVM; TVL=26,465.65 USD. Идентификатор gecko_id=bittensor. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «| `network_pow_registration_allowed` | false            | Enables fee-free proof-of-work registration on non-root subnets, independently of burn.                                                                                                                                                            |». Сведения источника требуют проверки.",
+      "source": "https://www.bittensor.com/llms.mdx/docs/guides/subnets/content.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Bittensor: капитализация=2647286818, FDV=4755870000.0, база=max supply. Bitcoin: капитализация=1564110844321, FDV источника=1564110844321, обновление=2026-11-03T21:06:59.000Z. Ethereum: капитализация=279701799696, FDV источника=279701799696, обновление=2026-11-03T21:06:59.000Z. BNB: капитализация=91946134983, FDV источника=91946134983, обновление=2026-11-03T21:06:59.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «EXPLORE\nBittensor Paradigm\nWritten by Const, core dev @ Rao Foundation\nBittensor Paradigm\nWritten by Const, core dev @ Rao Foundation\nBittensor Paradigm\nWritten by Const, core dev @ Rao Foundation\nIntroduction\nWritten by Const, core dev @ Rao Foundation».",
+      "source": "https://www.bittensor.com/about",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "В репозитории опубликован релиз v10.5.0 от 2026-06-25T22:35:49Z. Это подтверждение поставки ПО, а не всего roadmap; архивированность репозитория: True.",
+      "source": "https://github.com/RaoFoundation/bittensor/releases/tag/v10.5.0",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив TAO.",
+      "source": "https://www.coingecko.com/en/coins/bittensor",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Explore the documentation for the Bittensor Python SDK and btcli command line: create a wallet, stake TAO, mine, validate, and run subnets.». Сведения источника требуют проверки.",
+      "source": "https://www.bittensor.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Explore the documentation for the Bittensor Python SDK and btcli command line: create a wallet, stake TAO, mine, validate, and run subnets.». Сведения источника требуют проверки.",
+      "source": "https://www.bittensor.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «The subnet's share of network TAO\nemissions follows the exponential moving average of that price — stakers vote». Сведения источника требуют проверки.",
+      "source": "https://www.bittensor.com/llms.mdx/docs/guides/subnets/content.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=11689207.113878595; total_supply=11689207.113878595; max_supply=21000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/bittensor",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «## TAO emission and halvings [#tao-emission-and-halvings]». Сведения источника требуют проверки.",
+      "source": "https://www.bittensor.com/llms.mdx/docs/concepts/emissions/content.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:44:00+00:00. Распределение: «The Bittensor allocation includes TAO mining rewards at 100.00%.». Описание vesting: «Bittensor follows a vesting schedule with allocations to the TAO mining rewards. Most allocations are released through a  mechanism. The full unlock schedule extends into 2041.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/bittensor",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:44:00+00:00. Статус планового vesting, цитата: «Bittensor is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/bittensor",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Концентрация владения разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «## Install on Windows\nTo install and run Bittensor SDK on Windows you must install [**WSL 2** (Windows Subsystem for Linux)](https://learn.microsoft.com/en-us/windows/wsl/about) on Windows and select [Ubuntu Linux distribution](https://github.com/ubuntu/WSL/blob/main/docs/guides/install-ubuntu-wsl2.md).\nTo install and run Bittensor SDK on Windows you must install [**WSL 2** (Windows Subsystem for Linux)](https://learn.microsoft.com/en-us/windows/wsl/about) on Windows and select [Ubuntu Linux dis».",
+      "source": "https://github.com/RaoFoundation/bittensor/blob/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase TAO-USD, время 2026-11-03T21:07:06.347711723Z: bid=226.68 USD, ask=226.76 USD; спред=0.0353%; глубина ±2% от средней цены: bids=656,916.23 USD, asks=284,046.10 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/TAO-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Bittensor: капитализация=2647286818, FDV=4755870000.0, база=max supply. Bitcoin: капитализация=1564110844321, FDV источника=1564110844321, обновление=2026-11-03T21:06:59.000Z. Ethereum: капитализация=279701799696, FDV источника=279701799696, обновление=2026-11-03T21:06:59.000Z. BNB: капитализация=91946134983, FDV источника=91946134983, обновление=2026-11-03T21:06:59.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Проверен публичный репозиторий RaoFoundation/bittensor; лицензия: MIT; архивирован: True. Соответствие кода развёрнутой версии не установлено.",
+      "source": "https://api.github.com/repos/RaoFoundation/bittensor",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «# Extrinsic coverage (/docs/guides/evm/precompiles/extrinsic-coverage)\nThis audit covers the runtime's `SubtensorModule`, `AdminUtils`, `Balances`,\n# Extrinsic coverage (/docs/guides/evm/precompiles/extrinsic-coverage)\nThis audit covers the runtime's `SubtensorModule`, `AdminUtils`, `Balances`,\n`Proxy`, `Scheduler`, `Drand`, `Crowdloan`, `Timestamp`, and `Swap` pallets.\nThis audit covers the runtime's `SubtensorModule`, `AdminUtils`, `Balances`,\nThis audit covers the runtime's `SubtensorModule`,».",
+      "source": "https://www.bittensor.com/llms.mdx/docs/guides/evm/precompiles/extrinsic-coverage/content.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «# Basket trading for governance (/docs/guides/basket-trading-governance)\nThis guide is for whoever holds the chain's root (sudo) key or sits on its\nmultisig.\n# Basket trading for governance (/docs/guides/basket-trading-governance)\n# Basket trading for governance (/docs/guides/basket-trading-governance)\nThis guide is for whoever holds the chain's root (sudo) key or sits on its\nThis guide is for whoever holds the chain's root (sudo) key or sits on its\nmultisig.».",
+      "source": "https://www.bittensor.com/docs/guides/basket-trading-governance",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (41). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «## Reporting a Vulnerability\nIf you discover a security vulnerability in the Bittensor protocol, SDK, or any of its components, we strongly encourage you to report it responsibly.\nIf you discover a security vulnerability in the Bittensor protocol, SDK, or any of its components, we strongly encourage you to report it responsibly.\nPlease **do not publicly disclose** the vulnerability until we have had a reasonable chance to address it.\n### 🔐 Confidential Reporting\nTo report a vulnerability, you ca».",
+      "source": "https://raw.githubusercontent.com/RaoFoundation/bittensor/master/SECURITY.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «## TAO and alpha [#tao-and-alpha]\nTAO is the chain's native token (1 TAO = 10⁹ rao).». Сведения источника требуют проверки.",
+      "source": "https://www.bittensor.com/docs/concepts/network",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:07:06.127361+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/bittensor",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:05:48+00:00.",
+      "source": "https://www.coingecko.com/en/coins/bittensor",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "TAO",
+  "network": "Bittensor",
+  "contract": "Нативный актив; адрес контракта не применяется",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 226.47,
+    "circulating_supply": 11689207.113878595,
+    "total_supply": 11689207.113878595,
+    "max_supply": 21000000,
+    "market_cap_usd": 2647286818,
+    "fdv_usd": null,
+    "volume_24h_usd": 69536847,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/bittensor; last_updated=2026-11-03T21:05:48+00:00; vesting: https://tokenomist.ai/bittensor"
+  }
+}

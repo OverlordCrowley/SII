@@ -1,0 +1,19 @@
+{
+  "base_commit": "a26a72a8489993f4be7655bc65e44166cddcb4e5",
+  "python": "3.14.0",
+  "note": "Working tree includes the UI changes from this chat; this is not a committed release.",
+  "sha256": {
+    "web/index.html": "1ae577c71ba93ecfaf98ae7fa79f827e24f8af64ac22d78b9de86879749ef054",
+    "project_assistant/server.py": "2f44f824680b0452074a72e0f1a94dfeff900f7ef5e390797d786ef837344033",
+    "project_assistant/research.py": "6424171641d492606039abfdcc00f20e7cc916c6ee7d605fc47a322b90ae3310",
+    "project_assistant/open_research.py": "98b71977096bc7ad45f33d0685451b743ef8f0358d8f11e55ec4447912a535ea",
+    "project_assistant/public_sources.py": "0e4b2c5ca4a09acf1de2a6c80b0ca85f0323ac6b2c1cfad9cb5f8673d72ad7a0",
+    "project_assistant/assistant.py": "ad92fa81393096b6709e8bb54c4809e4b2e039342b06410910aa11f018a64045",
+    "data/knowledge.json": "066789c2416bd1fa1931892504db0befa9b22ca95f193088de761867dfa7bb12"
+  },
+  "post_qa_change": {
+    "file": "web/index.html",
+    "description": "Keep the metric unit on one line; verified by importing the saved Figure Heloc profile in the browser.",
+    "sha256": "1064ab9a89b064efeff5b92933e7a6bbddd7d6979b0130f4a2d104f0c3fa3d91"
+  }
+}

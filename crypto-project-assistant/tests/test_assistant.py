@@ -6,6 +6,7 @@ import sys
 import tempfile
 import threading
 import unittest
+from unittest.mock import Mock
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
@@ -251,6 +252,18 @@ class ServerTests(unittest.TestCase):
         with urlopen(Request(self.url+'/api/analyze',data=payload,headers={'Content-Type':'application/json'}),timeout=5) as response:result=json.load(response)
         self.assertEqual(result['status'],'blocked')
         self.assertIn('Сеть и актив не сверены',result['markdown'])
+
+    def test_cancelled_connections_do_not_trigger_a_second_error_response(self):
+        for error in [BrokenPipeError, ConnectionResetError]:
+            for phase in ['headers', 'body']:
+                with self.subTest(error=error.__name__, phase=phase):
+                    handler = object.__new__(self.server.RequestHandlerClass)
+                    handler.request_version = 'HTTP/1.1'
+                    handler.requestline = 'POST /api/research HTTP/1.1'
+                    handler.wfile = Mock()
+                    handler.wfile.write.side_effect = error() if phase == 'headers' else [None, error()]
+                    handler.respond(200, {'ok': True})
+                    self.assertEqual(handler.wfile.write.call_count, 1 if phase == 'headers' else 2)
 
     def test_aliases_are_resolved_by_the_analysis_api(self):
         for profile in ({'name': 'btc'}, {'name': 'Биткоин'}, {'symbol': 'Bitcoin'}):

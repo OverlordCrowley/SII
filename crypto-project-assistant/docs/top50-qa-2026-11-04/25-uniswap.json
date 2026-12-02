@@ -1,0 +1,207 @@
+{
+  "name": "Uniswap",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/uniswap\nРыночное обновление: 2026-11-03T20:49:55+00:00\nОфициальный сайт по данным агрегатора: https://uniswap.org/\n\nОписание источника (требует проверки):\nUNI is the governance token for Uniswap, an Automated Market Marker DEX on the Ethereum blockchain. The UNI token allows token holders to participate in the governance of the protocol. Key decisions such as usage of the treasury or future upgrades can be decided through a governance vote.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 26; локальных выписок с проверенными цитатами: 2.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://github.com/Uniswap/v3-core · получено 2026-11-03T20:50:27.596117+00:00\nhttps://api.exchange.coinbase.com/products/UNI-USD/book?level=2 · получено 2026-11-03T20:50:26.527101+00:00\nhttps://api.llama.fi/protocols · получено 2026-11-03T20:50:26.523706+00:00\nhttps://api.llama.fi/summary/fees/uniswap-v3?dataType=dailyRevenue · получено 2026-11-03T20:50:27.024382+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=exchange-based-tokens&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:50:25.939858+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984/holders · получено 2026-11-03T20:50:26.630603+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 · получено 2026-11-03T20:50:26.630603+00:00\nhttps://tokenomist.ai/uniswap · получено 2026-11-03T20:50:27.138504+00:00\nhttps://blog.uniswap.org/uni · получено 2026-11-03T20:50:26.205348+00:00\nhttps://etherscan.io/token/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 · получено 2026-11-03T20:50:26.149125+00:00\nhttps://developers.uniswap.org/docs · получено 2026-11-03T20:50:33.932123+00:00\nhttps://blog.uniswap.org/tjar-onchain-fee-conversion-for-any-app · получено 2026-11-03T20:50:31.283966+00:00\nhttps://blog.uniswap.org/aggregator-hooks-are-now-live · получено 2026-11-03T20:50:31.483022+00:00\nhttps://blog.uniswap.org/uniswap-developer-analytics-are-live · получено 2026-11-03T20:50:36.507958+00:00\nhttps://gov.uniswap.org/ · получено 2026-11-03T20:50:37.551927+00:00\nhttps://blog.uniswap.org/warden-case-study · получено 2026-11-03T20:50:44.663249+00:00\nhttps://about.uniswap.org/ · получено 2026-11-03T20:50:44.407492+00:00\nhttps://blog.uniswap.org/ledger-case-study · получено 2026-11-03T20:50:45.534778+00:00\nhttps://gov.uniswap.org/t/uniswap-foundation-security-fund-ufsf-announcement-thread/24878 · получено 2026-11-03T20:50:46.499390+00:00\nhttps://blog.uniswap.org/porto-by-anchorage-digital-case-study · получено 2026-11-03T20:50:47.437701+00:00\nhttps://gov.uniswap.org/t/uniswap-foundation-security-fund-launch/24754 · получено 2026-11-03T20:50:48.033101+00:00\nhttps://blog.uniswap.org/uniswap-history · получено 2026-11-03T20:50:47.418683+00:00\nhttps://gov.uniswap.org/t/rfc-tokenomics-overhaul-hard-capping-supply-via-auto-burn-pivoting-unification-to-staking-distribution-and-staking-dao-treasury-reserves/26132 · получено 2026-11-03T20:50:48.034251+00:00\nhttps://github.com/Uniswap/v3-core/tree/main/audits · получено 2026-11-03T20:50:47.636742+00:00\nhttps://blog.uniswap.org/guidestar-joins-uniswap-labs · получено 2026-11-03T20:50:49.054708+00:00\nhttps://github.com/Uniswap/v3-core/commits/main/audits · получено 2026-11-03T20:50:49.427893+00:00\nНе удалось прочитать: https://uniswap.org/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://app.uniswap.org/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://developers.uniswap.org/docs/liquidity/overview · Источник перенаправляет на незащищённый адрес.\nНе удалось прочитать: https://uniswap.org/blog/uniswap-history/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://uniswap.org/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://developers.uniswap.org/docs/changelog/completed-notifications/critical-upgrade-for-unichain-sepolia-nodes · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/ecosystem/governance/guide-to-voting · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/protocols/v4/guides/managing-liquidity/burn-liquidity · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/protocols/v3/audits · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/ecosystem/governance/uni · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/protocols/v4/security · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/changelog/completed-notifications/upgrade-13-opcm-and-incident-response-improvements · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/ecosystem/governance/faqs · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/liquidity/liquidity-launchpad/guides/buyback-and-burn · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/protocols/v2/audits · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/ecosystem/governance/overview · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/ecosystem/builder-support/security-resources · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/ecosystem/governance/glossary · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/ecosystem/governance/governance-process · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://developers.uniswap.org/docs/protocols/uniswap-labs-hooks/stable-pair/security · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://hub.uniswap.org/?utm_medium=blog&utm_source=blog&utm_campaign=ledger-case-study&utm_content=trading-api-home · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://uniswap.org/blog/uniswap-history/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://developers.uniswap.org/docs/ecosystem/governance/technical-reference · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://app.uniswap.org/ · Не удалось прочитать публичный источник по HTTP(S).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nGitHub API недоступен: доступность кода проверена через публичную страницу репозитория.\nЦелевой поиск по 8 пробелам: найдено документов 11, ссылок в индексах 928.\nЛокальная Qwen: принято 2 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Uniswap V3; TVL=1,542,440,676.05 USD. Совпали parentProtocol, тикер и официальный домен; метрика относится к указанной версии протокола, не сумме всех версий. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/protocols",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «To start, UNI is available through four liquidity mining pools: UNI holders may vote to add more pools after an initial 30-day governance grace period\nCommunity-led Growth\nSince its inception, the Uniswap Protocol (Uniswap) has served as trustless and highly decentralized financial infrastructure.». Сведения источника требуют проверки.",
+      "source": "https://blog.uniswap.org/uni",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «#Products\nLedger, the global leader in digital asset security for consumers and enterprises, integrated the Uniswap API to offer decentralized, permissionless swaps directly inside Ledger Wallet.». Сведения источника требуют проверки.",
+      "source": "https://blog.uniswap.org/ledger-case-study",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Uniswap V3; TVL=1,542,440,676.05 USD. Совпали parentProtocol, тикер и официальный домен; метрика относится к указанной версии протокола, не сумме всех версий. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/protocols",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "DefiLlama dailyRevenue за последние 24 часа: 158,509.00 USD. Доход протокола в определении агрегатора; это не автоматические выплаты владельцам токена. Методика: {\"UserFees\": \"User pays fees on each swap.\", \"Fees\": \"Swap fees from paid by users.\", \"Revenue\": \"From 28 Dec 2025, a portion of fees a collected to buy back and burn UNI on Ethereum, From 8 Mar 2026, on Optimism, Arbitrum, Base, WC, Zora, XLayer, From 2 Jun 2026, on Polygon, BSC, Celo, From 27 Jul 2026, on Robinhood\", \"ProtocolRevenue\": \"Protocol make no revenue.\", \"HoldersRevenue\": \"From 28 Dec 2025, a portion of fees a collected to buy back and burn UNI on Ethereum, From 8 Mar 2026, on Optimism, Arbitrum, Base, WC, Zora, XLayer, From 2 Jun 2026, on Polygon, BSC, Celo, From 27 Jul 2026, on Robinhood\", \"SupplySideRevenue\": \"Fees distributed to LPs post protocol fee collection\", \"Volume\": \"Swap volume, excluding wash trading: pools whose daily trades come from too few distinct addresses to be organic, unless every pool token is a core asset or CoinGecko-listed.\"}",
+      "source": "https://api.llama.fi/summary/fees/uniswap-v3?dataType=dailyRevenue",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Exchange-based Tokens; дата 2026-11-03; все денежные значения в USD. Uniswap: капитализация=4395191444, FDV=7250000000.0, база=max supply. BNB: капитализация=91925514624, FDV источника=91925514624, обновление=2026-11-03T20:49:55.000Z. Hyperliquid: капитализация=20512895030, FDV источника=81529862718, обновление=2026-11-03T20:49:55.000Z. WhiteBIT Coin: капитализация=8871379856, FDV источника=21919609492, обновление=2026-11-03T20:49:55.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=exchange-based-tokens&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «— David Pinger, CEO & Co-Founder, Warden Labs\nBy the Numbers\nA quick snapshot of scale, speed, and reliability Warden unlocked with the Uniswap API:». Сведения источника требуют проверки.",
+      "source": "https://blog.uniswap.org/warden-case-study",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «A Short History of Uniswap\nFebruary 11, 2019\nA Short History of Uniswap». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://blog.uniswap.org/uniswap-history",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив UNI.",
+      "source": "https://www.coingecko.com/en/coins/uniswap",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «UNI tokens can be delegated and used to vote through the governance portal.». Сведения источника требуют проверки.",
+      "source": "https://blog.uniswap.org/uni",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Outside sources become v4 pools, and swaps routed through them pay protocol fees, contributing to UNI burn.». Сведения источника требуют проверки.",
+      "source": "https://blog.uniswap.org/aggregator-hooks-are-now-live",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Pivoting UNIfication to Real Yield: Keep the highly effective UNIfication programmatic market-buyback mechanism exactly as it is, but change the final destination: instead of burning the bought-back UNI tokens, route 100% of them directly to the Uniswap Staking Contract as rewards for stakers.». Сведения источника требуют проверки.",
+      "source": "https://gov.uniswap.org/t/rfc-tokenomics-overhaul-hard-capping-supply-via-auto-burn-pivoting-unification-to-staking-distribution-and-staking-dao-treasury-reserves/26132",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=606539895.880229; total_supply=886300418.7861971; max_supply=1000000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/uniswap",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Pivoting UNIfication to Real Yield: Keep the highly effective UNIfication programmatic market-buyback mechanism exactly as it is, but change the final destination: instead of burning the bought-back UNI tokens, route 100% of them directly to the Uniswap Staking Contract as rewards for stakers.». Сведения источника требуют проверки.",
+      "source": "https://gov.uniswap.org/t/rfc-tokenomics-overhaul-hard-capping-supply-via-auto-burn-pivoting-unification-to-staking-distribution-and-staking-dao-treasury-reserves/26132",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:38:00+00:00. Распределение: «The Uniswap allocation includes Community Treasury at 43.00%, Team / Investors / Advisors at 40.00%, Early Airdrop at 15.00% and LP Staking Reward at 2.00%.». Описание vesting: «Uniswap followed a vesting schedule with allocations to the Community Treasury, Team / Investors / Advisors, Early Airdrop and LP Staking Reward. Most allocations were released through a cliff mechanism. The unlock schedule ended in 2024.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/uniswap",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:38:00+00:00. Статус планового vesting, цитата: «Uniswap is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/uniswap",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T20:50:26.630603+00:00: рассмотрено 50 крупных адресов Uniswap. 0x1a9C8182C09F50C8318d769245beA52c32BE35BC — Uniswap V2: UNI Timelock (контракт): 26.2248%; 0x000000000000000000000000000000000000dEaD — Null: 0x00...dEaD (адрес): 11.3704%; 0x5a52E96BAcdaBb82fd05763E25335261B270Efcb — Binance: Hot Wallet (адрес): 3.4506%; 0xF977814e90dA44bFA03b6295A0616a897441aceC — Binance: Hot Wallet 20 (адрес): 2.3976%; 0x61CB39BecE033c5bdA281747db1c15CceD2096eB — Без публичной метки (адрес): 2.3047%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase UNI-USD, время 2026-11-03T20:50:25.915292579Z: bid=7.2326 USD, ask=7.2345 USD; спред=0.0263%; глубина ±2% от средней цены: bids=707,933.96 USD, asks=400,102.31 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/UNI-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Exchange-based Tokens; дата 2026-11-03; все денежные значения в USD. Uniswap: капитализация=4395191444, FDV=7250000000.0, база=max supply. BNB: капитализация=91925514624, FDV источника=91925514624, обновление=2026-11-03T20:49:55.000Z. Hyperliquid: капитализация=20512895030, FDV источника=81529862718, обновление=2026-11-03T20:49:55.000Z. WhiteBIT Coin: капитализация=8871379856, FDV источника=21919609492, обновление=2026-11-03T20:49:55.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=exchange-based-tokens&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Без авторизации прочитана публичная страница репозитория Uniswap/v3-core со ссылками на исходники, например https://github.com/Uniswap/v3-core/tree/main/contracts. GitHub API недоступен; лицензия, даты релизов и соответствие кода развёрнутой версии этой проверкой не установлены.",
+      "source": "https://github.com/Uniswap/v3-core",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «v3-core/audits at main · Uniswap/v3-core · GitHub\nv3-core/audits at main · Uniswap/v3-core · GitHub\nSkip to content\nv3-core/audits at main · Uniswap/v3-core · GitHub\nSkip to content\nYou signed in with another tab or window.\n/\naudits/Copy path\nDirectory actions».",
+      "source": "https://github.com/Uniswap/v3-core/tree/main/audits",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": true,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «This proposal aims to upgrade Uniswap’s tokenomics by transforming the existing UNIfication mechanism into a direct reward engine for active participants and turning the DAO Treasury into a self-sustaining operation:». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://gov.uniswap.org/t/rfc-tokenomics-overhaul-hard-capping-supply-via-auto-burn-pivoting-unification-to-staking-distribution-and-staking-dao-treasury-reserves/26132",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (26). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Response Rules:\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for thorough code review, security audits, or professional advice.\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for t».",
+      "source": "https://etherscan.io/token/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 в сети ethereum, тип ERC-20 и тикер uni совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:50:25.492942+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/uniswap",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:49:55+00:00.",
+      "source": "https://www.coingecko.com/en/coins/uniswap",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "UNI",
+  "network": "ethereum, huobi-token, unichain, near-protocol, harmony-shard-0, energi, sora, polygon-pos, binance-smart-chain, arbitrum-one, optimistic-ethereum, avalanche, xdai",
+  "contract": "ethereum: 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984; huobi-token: 0x22c54ce8321a4015740ee1109d9cbc25815c46e6; unichain: 0x8f187aa05619a017077f5308904739877ce9ea21; near-protocol: 1f9840a85d5af5bf1d1762f925bdaddc4201f984.factory.bridge.near; harmony-",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 7.25,
+    "circulating_supply": 606539895.880229,
+    "total_supply": 886300418.7861971,
+    "max_supply": 1000000000,
+    "market_cap_usd": 4395191444,
+    "fdv_usd": null,
+    "volume_24h_usd": 456109625,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/uniswap; last_updated=2026-11-03T20:49:55+00:00; vesting: https://tokenomist.ai/uniswap"
+  }
+}

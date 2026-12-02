@@ -1,0 +1,207 @@
+{
+  "name": "Circle USYC",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/hashnote-usyc\nРыночное обновление: 2026-11-03T21:13:51+00:00\nОфициальный сайт по данным агрегатора: https://usyc.hashnote.com/\n\nОписание источника (требует проверки):\nUSYC: Tokenized Money Market Fund\n\nHashnote International Short Duration Yield Fund Ltd. invests in short-term U.S. Treasury Bills and performs repo/reverse repo activities as the underlying asset of the USYC token.\n\nUSYC earns short-term Fed rate returns. Tokenization enables the fund to deliver rapid transactions, onchain transparency, and seamless composability—while maintaining strong controls across regulatory and credit dimensions.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 27; локальных выписок с проверенными цитатами: 1.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-products&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:14:24.362145+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x136471a34f6ef19fe571effc1ca711fdb8e49f2b/holders · получено 2026-11-03T21:14:24.558761+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x136471a34f6ef19fe571effc1ca711fdb8e49f2b · получено 2026-11-03T21:14:24.558761+00:00\nhttps://developers.circle.com/tokenized/usyc/overview?_gl=1*1tinvsh*_gcl_au*MTc2OTc4MTMzNC4xNzcxOTYwMzk0*_ga*MTA4NzQzMjI0MS4xNzcxOTYwMzk0*_ga_GJDVPCQNRV*czE3NzE5NjAzOTIkbzEkZzEkdDE3NzE5NjA0NDkkajQ2JGwwJGgw · получено 2026-11-03T21:14:24.515627+00:00\nhttps://etherscan.io/token/0x136471a34f6ef19fe571effc1ca711fdb8e49f2b · получено 2026-11-03T21:14:24.368991+00:00\nhttps://developers.circle.com/assets/what-is-cirbtc · получено 2026-11-03T21:14:29.293034+00:00\nhttps://developers.circle.com/liquidity-services · получено 2026-11-03T21:14:29.199231+00:00\nhttps://developers.circle.com/assets/cirbtc-contract-addresses · получено 2026-11-03T21:14:29.322346+00:00\nhttps://developers.circle.com/stablecoins/what-is-usdc · получено 2026-11-03T21:14:29.207905+00:00\nhttps://developers.circle.com/stablecoins/what-is-eurc · получено 2026-11-03T21:14:29.803085+00:00\nhttps://developers.circle.com/ · получено 2026-11-03T21:14:29.756355+00:00\nhttps://developers.circle.com/cpn · получено 2026-11-03T21:14:29.816734+00:00\nhttps://developers.circle.com/xreserve · получено 2026-11-03T21:14:39.640130+00:00\nhttps://developers.circle.com/cpn/managed-payments · получено 2026-11-03T21:14:39.623104+00:00\nhttps://developers.circle.com/cpn/stablecoin-payments · получено 2026-11-03T21:14:39.783592+00:00\nhttps://developers.circle.com/stablefx · получено 2026-11-03T21:14:44.475221+00:00\nhttps://developers.circle.com/cpn/managed-payments/howtos/refund-payin · получено 2026-11-03T21:14:44.697392+00:00\nhttps://developers.circle.com/cpn/managed-payments/end-user-onboarding · получено 2026-11-03T21:14:44.642310+00:00\nhttps://developers.circle.com/cpn/guides/transactions/migrate-from-txn-v1-to-v2 · получено 2026-11-03T21:14:44.683500+00:00\nhttps://developers.circle.com/circle-mint · получено 2026-11-03T21:14:45.250158+00:00\nhttps://developers.circle.com/cpn/managed-payments/references/reporting · получено 2026-11-03T21:14:45.187188+00:00\nhttps://developers.circle.com/cpn/managed-payments/references/error-codes · получено 2026-11-03T21:14:45.381278+00:00\nhttps://developers.circle.com/cpn/guides/transactions/create-an-onchain-txn · получено 2026-11-03T21:14:45.406834+00:00\nhttps://developers.circle.com/circle-match · получено 2026-11-03T21:14:46.215903+00:00\nhttps://developers.circle.com/cpn/guides/payments/encrypt-files · получено 2026-11-03T21:14:46.581461+00:00\nhttps://developers.circle.com/api-reference/cpn/cpn-platform/create-transaction-v2 · получено 2026-11-03T21:14:46.236546+00:00\nhttps://developers.circle.com/cpn/concepts/transactions/transactions-v2 · получено 2026-11-03T21:14:46.249346+00:00\nНе удалось прочитать: https://usyc.hashnote.com/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://www.circle.com/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://circle.com/transparency · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://usyc.hashnote.com/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\nНе удалось прочитать: https://www.circle.com/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://circle.com/transparency · Не удалось прочитать публичный источник по HTTP(S).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 18 пробелам: найдено документов 15, ссылок в индексах 0.\nЛокальная Qwen: принято 1 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «StableFX - Circle Docs\nDocumentation Index\nStableFX - Circle Docs\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\nPair any skill with the Circle MCP server for live SDK signatures, contract addresses, and chain IDs: {\\\"mcpServers\\\":{\\\"circle\\\":{\\\"url\\\":\\\"https://api.circle.com/v1/codegen/mcp\\\"}}}.\",\"Read the product overview first.\nEach product has an overview explaining when and why to use it.».",
+      "source": "https://developers.circle.com/stablefx",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Описана решаемая проблема» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Managed Payments - Circle Docs\nManaged Payments - Circle Docs\nDocumentation Index\nManaged Payments - Circle Docs\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\nCPN Managed Payments gives partners stablecoin settlement without needing».",
+      "source": "https://developers.circle.com/cpn/managed-payments",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Webhooks: Subscribe to intent, payment, recipient, and payout events to\ntrack activity.\nGas Station sponsors gas for Circle Wallet transactions.\nPaymaster lets users pay gas in USDC.».",
+      "source": "https://developers.circle.com/cpn/stablecoin-payments",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «How-to: Migrate from transactions V1 to V2 - Circle Docs\nHow-to: Migrate from transactions V1 to V2 - Circle Docs\nDocumentation Index\nHow-to: Migrate from transactions V1 to V2 - Circle Docs\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\nTransactions V2 allows for a more straightforward integration with CPN compared».",
+      "source": "https://developers.circle.com/cpn/guides/transactions/migrate-from-txn-v1-to-v2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «Gas fees are not charged in native tokens, but in USDC.». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://developers.circle.com/cpn/guides/transactions/migrate-from-txn-v1-to-v2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Tokenized Assets; дата 2026-11-03; все денежные значения в USD. Circle USYC: капитализация=2241762364, FDV=2236773639.8243394, база=total supply. Figure Heloc: капитализация=27050761910, FDV источника=27050761910, обновление=2026-11-03T21:13:51.000Z. Tether Gold: капитализация=3167128908, FDV источника=3239253015, обновление=2026-11-03T21:13:51.000Z. Ondo US Dollar Yield: капитализация=2394991074, FDV источника=2394991074, обновление=2026-11-03T21:13:51.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-products&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Команда и её история разобраны» недостаточно подтверждений.",
+      "source": "https://developers.circle.com/assets/cirbtc-contract-addresses",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений.",
+      "source": "https://developers.circle.com/tokenized/usyc/overview?_gl=1*1tinvsh*_gcl_au*MTc2OTc4MTMzNC4xNzcxOTYwMzk0*_ga*MTA4NzQzMjI0MS4xNzcxOTYwMzk0*_ga_GJDVPCQNRV*czE3NzE5NjAzOTIkbzEkZzEkdDE3NzE5NjA0NDkkajQ2JGwwJGgw",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив USYC.",
+      "source": "https://www.coingecko.com/en/coins/hashnote-usyc",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Transparency: The token price and fund holdings are published through an\nTransparency: The token price and fund holdings are published through an\nonchain Oracle.\nThe token contract is audited and verified on Etherscan.\nComposability: USYC integrates with the existing DeFi ecosystem as a\nstandard ERC-20 token.».",
+      "source": "https://developers.circle.com/tokenized/usyc/overview?_gl=1*1tinvsh*_gcl_au*MTc2OTc4MTMzNC4xNzcxOTYwMzk0*_ga*MTA4NzQzMjI0MS4xNzcxOTYwMzk0*_ga_GJDVPCQNRV*czE3NzE5NjAzOTIkbzEkZzEkdDE3NzE5NjA0NDkkajQ2JGwwJGgw",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Mainnet\nMainnet tokens have financial valueThe blockchains listed below store and transfer tokens that have real financial\nvalue.\nMainnet tokens have financial valueThe blockchains listed below store and transfer tokens that have real financial\nvalue.\nTestnet\nTestnet tokens have no financial valueBecause the testnets listed below are used only for testing, the cirBTC tokens\nin circulation on these networks have no financial value, and are not backed\nTestnet tokens have no financial valueBecause ».",
+      "source": "https://developers.circle.com/assets/cirbtc-contract-addresses",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Stake\n200% Bonus, Instant Withdrawals, 100K Daily Giveaways, BEST VIP Club Claim Bonus!\nMax Total Supply\n30,959,815.767323 USYC\nHolders\n30,959,815.767323 USYC\nHolders\n30,959,815.767323 USYC\nHolders\n25  (0.00%)».",
+      "source": "https://etherscan.io/token/0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=1962082140.196789; total_supply=1962082140.196789; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/hashnote-usyc",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «CCTP natively transfers USDC and EURC via burn-and-mint, and supports permissionless wrapping of third-party assets via lock-and-mint.».",
+      "source": "https://developers.circle.com/tokenized/usyc/overview?_gl=1*1tinvsh*_gcl_au*MTc2OTc4MTMzNC4xNzcxOTYwMzk0*_ga*MTA4NzQzMjI0MS4xNzcxOTYwMzk0*_ga_GJDVPCQNRV*czE3NzE5NjAzOTIkbzEkZzEkdDE3NzE5NjA0NDkkajQ2JGwwJGgw",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Set up programmatic rebalancing rules and execute trades 24/7 to\nmaintain optimal currency allocations across your organization.\nmaintain optimal currency allocations across your organization.\nSet up programmatic rebalancing rules and execute trades 24/7 to\\nmaintain optimal currency allocations across your organization.`})}),_jsx(Accordion,{title:`Embedded FX liquidity services`,icon:`arrows-rotate`,id:`embedded-fx-liquidity-services`,children:_jsx(_components.p,{children:`Offer FX liquidity di».",
+      "source": "https://developers.circle.com/stablefx",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «График разблокировок известен» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/hashnote-usyc",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T21:14:24.558761+00:00: рассмотрено 25 крупных адресов Circle USYC. 0xB1a6ac52a21435C744b5B4129b07E6c44bCd629b — SafeProxy (контракт): 44.7256%; 0xdd82875f0840AAD58a455A70B88eEd9F59ceC7c7 — GnosisSafeProxy (контракт): 30.3141%; 0x866c9a77d8Ab71d2874703e80cb7aD809b301e8e — Deribit: Deposit Address (адрес): 10.8156%; 0x4e67722883AD992182e83b79Bf06A93972963caC — Без публичной метки (адрес): 8.8728%; 0xc7125DA07a7110049eCC68F43BF10DE4d45CA84e — Без публичной метки (адрес): 2.2448%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x136471a34f6ef19fe571effc1ca711fdb8e49f2b/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Ликвидность исследована» недостаточно подтверждений.",
+      "source": "https://developers.circle.com/tokenized/usyc/overview?_gl=1*1tinvsh*_gcl_au*MTc2OTc4MTMzNC4xNzcxOTYwMzk0*_ga*MTA4NzQzMjI0MS4xNzcxOTYwMzk0*_ga_GJDVPCQNRV*czE3NzE5NjAzOTIkbzEkZzEkdDE3NzE5NjA0NDkkajQ2JGwwJGgw",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Tokenized Assets; дата 2026-11-03; все денежные значения в USD. Circle USYC: капитализация=2241762364, FDV=2236773639.8243394, база=total supply. Figure Heloc: капитализация=27050761910, FDV источника=27050761910, обновление=2026-11-03T21:13:51.000Z. Tether Gold: капитализация=3167128908, FDV источника=3239253015, обновление=2026-11-03T21:13:51.000Z. Ondo US Dollar Yield: капитализация=2394991074, FDV источника=2394991074, обновление=2026-11-03T21:13:51.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-products&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Код доступен для изучения» недостаточно подтверждений.",
+      "source": "https://developers.circle.com/tokenized/usyc/overview?_gl=1*1tinvsh*_gcl_au*MTc2OTc4MTMzNC4xNzcxOTYwMzk0*_ga*MTA4NzQzMjI0MS4xNzcxOTYwMzk0*_ga_GJDVPCQNRV*czE3NzE5NjAzOTIkbzEkZzEkdDE3NzE5NjA0NDkkajQ2JGwwJGgw",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «More Options\nSol2Uml\nSubmit Audit\nSubmit Audit\nCompare\nBlockscan IDE\n🤖 Code Reader\nContract Source Code (Solidity Standard Json-Input format)\nContract Security Audit\nContract Source Code (Solidity Standard Json-Input format)\nContract Security Audit».",
+      "source": "https://etherscan.io/token/0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Loading\nLatest 9 proxy upgrades\nLoading\nLatest 9 proxy upgrades\nTransaction Hash\nLatest 9 proxy upgrades\nTransaction Hash\nLatest 9 proxy upgrades\nTransaction Hash\nBlock».",
+      "source": "https://etherscan.io/token/0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (27). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Response Rules:\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for thorough code review, security audits, or professional advice.\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for t».",
+      "source": "https://etherscan.io/token/0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x136471a34f6ef19fe571effc1ca711fdb8e49f2b в сети ethereum, тип ERC-20 и тикер usyc совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:14:23.745428+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/hashnote-usyc",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:13:51+00:00.",
+      "source": "https://www.coingecko.com/en/coins/hashnote-usyc",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "USYC",
+  "network": "ethereum, binance-smart-chain, solana",
+  "contract": "ethereum: 0x136471a34f6ef19fe571effc1ca711fdb8e49f2b; binance-smart-chain: 0x8d0fa28f221eb5735bc71d3a0da67ee5bc821311; solana: 7LWanZteUKtvFjv4MHYgKXXdAuCQYFPJysL9pxxdRQGn",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 1.14,
+    "circulating_supply": 1962082140.196789,
+    "total_supply": 1962082140.196789,
+    "max_supply": null,
+    "market_cap_usd": 2241762364,
+    "fdv_usd": null,
+    "volume_24h_usd": 0,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/hashnote-usyc; last_updated=2026-11-03T21:13:51+00:00"
+  }
+}

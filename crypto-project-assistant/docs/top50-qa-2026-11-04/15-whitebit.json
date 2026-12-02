@@ -1,0 +1,207 @@
+{
+  "name": "WhiteBIT Coin",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/whitebit\nРыночное обновление: 2026-11-03T20:37:54+00:00\nОфициальный сайт по данным агрегатора: https://whitebit.com/wbt\n\nОписание источника (требует проверки):\nWhiteBIT Coin is the native utility token of the WhiteBIT cryptocurrency exchange and the primary asset of the Whitechain blockchain.\n\nHolders can stake the token to access tiered benefits including trading fee discounts, increased referral rates, and free daily withdrawals.\nThe token employs a deflationary model through regular burning of a portion of exchange-generated fees.\nWhiteBIT Coin serves as the native gas token for transaction processing and smart contract execution on the Whitechain network.\n\nWhat Is WhiteBIT Coin\n\nWhiteBIT Coin (WBT) is an exchange-based tokens utility asset designed to integrate the services of the WhiteBIT ecosystem into a unified financial infrastructure. Launched by a major European centralized exchange, the token facilitates value transfer between the trading platform and its native Layer 2 blockchain, Whitechain. The ecosystem emphasizes the mass adoption of blockchain technology by providing tools for spot trading, margin trading, and decentralized identity through the WB Soul system.\n\nThe token acts as the central mechanism for rewarding community participation and platform loyalty. By locking WBT in a dedicated holding program, users gain access to a multi-level privilege system that scales with the amount of assets committed. This architecture is designed to align the interests of the exchange, the blockchain network, and the individual token holders as the ecosystem expands its product offerings.\n\nWhat Makes WhiteBIT Coin Unique\n\nDeflationary Burn Mechanism: The project commits to weekly token burns, utilizing 33% of trading fees and 5% of other exchange revenues to reduce the circulating supply until 50% of the total supply is destroyed.\nWB Soul Ecosystem: A unique identity system on Whitechain that allows users to create digital representations of their identities, enabling participation in specific ecosystem activities and potential future governance.\nTiered Privilege Infrastructure: Unlike many exchange tokens that offer flat discounts, WBT provides a granular 12-level system affecting everything from Maker fees to the number of free Anti-Money Laundering (AML) checks.\nHybrid Network Utility: WBT functions simultaneously as a centralized exchange loyalty token and a decentralized network gas asset, bridging the gap between centralized and decentralized environments.\n\nWhat Can You Use WhiteBIT Coin for?\n\nTrading Fee Reductions: Users who hold WBT on the platform can receive up to a 100% discount on Maker fees depending on their holding level.\nStaking and Yield: Through the exchange's holding program, users can lock their tokens to earn passive benefits and increased interest rates on other digital assets through crypto lending programs.\nNetwork Transaction Fees: As the native coin of Whitechain, WBT is used to pay for gas fees required to process transactions and execute smart contracts on the blockchain.\nLaunchpad Access: Holding WBT is a primary requirement for participating in the WhiteBIT Launchpad, which provides early access to new blockchain projects.\nEcosystem Services: The token facilitates free daily ERC-20 and ETH withdrawals, as well as complimentary AML checks for platform users.\n\nHow Does WhiteBIT Coin Work?\n\nWhiteBIT Coin operates as a multi-chain asset, existing as an ERC-20 token on Ethereum and a TRC-20 token on the Tron network, while also serving as the native gas token of Whitechain. Whitechain is an Ethereum Virtual Machine (EVM) compatible network that is moving from a Proof of Authority Layer 1 to a Layer 2 built on the OP Stack. The legacy L1, operated by WhiteBIT under a single-validator Proof of Authority model, is live and producing blocks today, while the L2 is live on testnet as Whitechain Sepolia (chain ID 1874). At L2 Mainnet launch the full L1 state becomes the L2 genesis, so balances and contracts carry over at the same addresses. As an OP Stack L2, Whitechain settles on Ethereum through blob data availability, produces blocks every second, and inherits Ethereum's security guarantees instead of carrying its own.\n\nNative WBT on Whitechain is issued through direct WhiteBIT deposits and withdrawals and through the Portal, Whitechain's centralized bridge, which moves WBT between Ethereum, Tron, and Whitechain. Native WBT does not pass through the OP Stack canonical bridge, because Whitechain runs in custom gas token mode; that bridge carries ERC-20 tokens only. The total supply remains capped at 400 million tokens across all supported chains. The network also supports the deployment of decentralized applications (dApps) and smart contracts, with WBT serving as the gas required to power these operations.\n\nTeam Info and Investors\n\nWhiteBIT Coin was developed and launched by the WhiteBIT exchange, a centralized cryptocurrency trading platform established in 2018. One of the largest centralized exchanges in Europe, it serves more than 10 million active users. While the project does not publicly list individual venture capital investors in its primary documentation, it is backed by the operational revenue and infrastructure of the WhiteBIT exchange entity. Block production is currently centralized: WhiteBIT operates the legacy L1 validator and, at L2 launch, the single OP Stack sequencer. On the L2, all transaction data is published to Ethereum, and the OP Stack gives Whitechain a path toward decentralized sequencing.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 5; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=exchange-based-tokens&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:38:15.882975+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x925206b8a707096ed26ae47c84747fe0bb734f59/holders · получено 2026-11-03T20:38:16.001684+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x925206b8a707096ed26ae47c84747fe0bb734f59 · получено 2026-11-03T20:38:16.001684+00:00\nhttps://tokenomist.ai/whitebit · получено 2026-11-03T20:38:16.815128+00:00\nhttps://etherscan.io/token/0x925206b8a707096ed26ae47c84747fe0bb734f59 · получено 2026-11-03T20:38:15.531877+00:00\nНе удалось прочитать: https://whitebit.com/wbt · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://blog.whitebit.com/ · Источник недоступен: HTTP 403.\nНе удалось прочитать: https://cdn.whitebit.com/wbt/whitepaper-en.pdf · Источник превышает лимит размера.\nНе удалось прочитать: https://whitebit.com/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://blog.whitebit.com/sitemap.xml · Карта сайта: Источник недоступен: HTTP 403.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\nЦелевой поиск по 16 пробелам: найдено документов 0, ссылок в индексах 0.\nНедостаточно открытого текста для локальных выписок.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Auto (System)\nSite Settings\nEthereum Mainnet\nSite Settings\nEthereum Mainnet\nSite Settings\nEthereum Mainnet\nSepolia Testnet\nEthereum Mainnet\nSepolia Testnet».",
+      "source": "https://etherscan.io/token/0x925206b8a707096ed26ae47c84747fe0bb734f59",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Описана решаемая проблема» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/whitebit",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «It offers bonuses, discounts and special benefits for the users of WhiteBIT ecosystem.\nSource Code Interactor:\nThe Source Code Interactor is an AI-powered feature specifically designed to guide users in utilizing contract functions effectively.\nThe Source Code Interactor is an AI-powered feature specifically designed to guide users in utilizing contract functions effectively.\nView All Transactions Private Notes».",
+      "source": "https://etherscan.io/token/0x925206b8a707096ed26ae47c84747fe0bb734f59",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «View All Transactions Private Notes\nView All Transactions Private Notes\nCancel\nView All Transactions Private Notes\nCancel\nSave changes».",
+      "source": "https://etherscan.io/token/0x925206b8a707096ed26ae47c84747fe0bb734f59",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/whitebit",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Exchange-based Tokens; дата 2026-11-03; все денежные значения в USD. WhiteBIT Coin: капитализация=8863709957, FDV=29872000000.000004, база=max supply. BNB: капитализация=91817879586, FDV источника=91817879586, обновление=2026-11-03T20:37:54.000Z. Hyperliquid: капитализация=20408645100, FDV источника=81115514452, обновление=2026-11-03T20:37:54.000Z. LEO Token: капитализация=8526877678, FDV источника=9132951049, обновление=2026-11-03T20:37:54.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=exchange-based-tokens&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Команда и её история разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/whitebit",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «contracts/IERC20.sol\nPrompt\nSave History».",
+      "source": "https://etherscan.io/token/0x925206b8a707096ed26ae47c84747fe0bb734f59",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив WBT.",
+      "source": "https://www.coingecko.com/en/coins/whitebit",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Группа сравнения: Exchange-based Tokens; дата 2026-11-03; все денежные значения в USD.\nLEO Token: капитализация=8526877678, FDV источника=9132951049, обновление=2026-11-03T20:37:54.000Z.».",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=exchange-based-tokens&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «It assists you in understanding the parameters required for each function, provides sample values for those parameters, and demonstrates the function's behavior through interactive examples.».",
+      "source": "https://etherscan.io/token/0x925206b8a707096ed26ae47c84747fe0bb734f59",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Stake\n200% Bonus, Instant Withdrawals, 100K Daily Giveaways, BEST VIP Club Claim Bonus!\nMax Total Supply\n165,257,809 WBT\nHolders\n165,257,809 WBT\nHolders\n877  ( 0.228%)\nHolders\n877  ( 0.228%)\nTransfers».",
+      "source": "https://etherscan.io/token/0x925206b8a707096ed26ae47c84747fe0bb734f59",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=118688311.0; total_supply=293257810.0; max_supply=400000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/whitebit",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Update Token Info\nUpdate Name Tag or Label\nSubmit Burn Details\nUpdate Name Tag or Label\nSubmit Burn Details\nUpdate Name Tag or Label\nSubmit Burn Details\nReport/Flag Address\nSubmit Burn Details\nReport/Flag Address».",
+      "source": "https://etherscan.io/token/0x925206b8a707096ed26ae47c84747fe0bb734f59",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:28:00+00:00. Распределение: «The WhiteBIT Coin allocation includes Funds 2 at 53.33%, Funds 1 at 32.00%, Private Sale at 14.40% and Launchpad at 0.27%.». Описание vesting: «WhiteBIT Coin followed a vesting schedule with allocations to the Funds 2, Funds 1, Private Sale and Launchpad. Most allocations were released through a cliff mechanism. The unlock schedule ended in 2026.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/whitebit",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:28:00+00:00. Статус планового vesting, цитата: «WhiteBIT Coin is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/whitebit",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T20:38:16.001684+00:00: рассмотрено 50 крупных адресов WhiteBIT Coin. 0x7f881c8aA7f992d6a02C28e65459A88770A66610 — Без публичной метки (адрес): 36.3069%; 0xA028ad90f7bD93fFBbFf590C7E05fEE9032C545d — Без публичной метки (адрес): 18.1535%; 0x0000000000000000000000000000000000000001 — Null: 0x000...001 (адрес): 15.1279%; 0x597DF1181b24502B2B8D8C5cAb3dC3f469dFeF85 — Без публичной метки (адрес): 7.2605%; 0x0A65d6c14aE35b912fA1f5017A7aF70866C3ff2f — Без публичной метки (адрес): 6.9461%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x925206b8a707096ed26ae47c84747fe0bb734f59/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Ликвидность исследована» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/whitebit",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Exchange-based Tokens; дата 2026-11-03; все денежные значения в USD. WhiteBIT Coin: капитализация=8863709957, FDV=29872000000.000004, база=max supply. BNB: капитализация=91817879586, FDV источника=91817879586, обновление=2026-11-03T20:37:54.000Z. Hyperliquid: капитализация=20408645100, FDV источника=81115514452, обновление=2026-11-03T20:37:54.000Z. LEO Token: капитализация=8526877678, FDV источника=9132951049, обновление=2026-11-03T20:37:54.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=exchange-based-tokens&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Weekly and monthly VIP rewards. $40,000 weekly slots and live-casino tournament\nERC-20\nSource Code\nSource Code\nInvestment\nExchange\nRead Custom\nWrite Custom\nSource Code Verified Exact Match\nWrite Custom\nSource Code Verified Exact Match».",
+      "source": "https://etherscan.io/token/0x925206b8a707096ed26ae47c84747fe0bb734f59",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «More Options\nSol2Uml\nSubmit Audit\nSubmit Audit\nCompare\nBlockscan IDE\n🤖 Code Reader\nContract Source Code (Solidity Standard Json-Input format)\nContract Security Audit\nContract Source Code (Solidity Standard Json-Input format)\nContract Security Audit».",
+      "source": "https://etherscan.io/token/0x925206b8a707096ed26ae47c84747fe0bb734f59",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «Права администраторов разобраны» недостаточно подтверждений.",
+      "source": "https://etherscan.io/token/0x925206b8a707096ed26ae47c84747fe0bb734f59",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (5). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Response Rules:\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for thorough code review, security audits, or professional advice.\nIf questions is on code review, vulnerability, security audit or issues, end answer with this sentence '''It's important to note that while this answer may provide valuable insights, it is not a substitute for t».",
+      "source": "https://etherscan.io/token/0x925206b8a707096ed26ae47c84747fe0bb734f59",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x925206b8a707096ed26ae47c84747fe0bb734f59 в сети ethereum, тип ERC-20 и тикер wbt совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x925206b8a707096ed26ae47c84747fe0bb734f59",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:38:15.074418+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/whitebit",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:37:54+00:00.",
+      "source": "https://www.coingecko.com/en/coins/whitebit",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "WBT",
+  "network": "ethereum, tron",
+  "contract": "ethereum: 0x925206b8a707096ed26ae47c84747fe0bb734f59; tron: TFptbWaARrWTX5Yvy3gNG5Lm8BmhPx82Bt",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 74.68,
+    "circulating_supply": 118688311,
+    "total_supply": 293257810,
+    "max_supply": 400000000,
+    "market_cap_usd": 8863709957,
+    "fdv_usd": null,
+    "volume_24h_usd": 89060594,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/whitebit; last_updated=2026-11-03T20:37:54+00:00; vesting: https://tokenomist.ai/whitebit"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "name": "Gram (prev. Toncoin)",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/the-open-network\nРыночное обновление: 2026-11-03T20:57:47+00:00\nОфициальный сайт по данным агрегатора: https://ton.org/\n\nОписание источника (требует проверки):\nTON (The Open Network) is a general-purpose blockchain that allows developers to build decentralized apps and tokens.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 40; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://github.com/ton-blockchain/ton · получено 2026-11-03T20:58:29.585605+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:58:28.192340+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:58:28.794462+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x582d872a1b094fc48f5de31d3b73f2d9be47def1/holders · получено 2026-11-03T20:58:29.107565+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x582d872a1b094fc48f5de31d3b73f2d9be47def1 · получено 2026-11-03T20:58:29.107565+00:00\nhttps://ton.org/ · получено 2026-11-03T20:58:28.510197+00:00\nhttps://t.me/gram · получено 2026-11-03T20:58:28.627692+00:00\nhttps://docs.ton.org/ton.pdf · получено 2026-11-03T20:58:28.694123+00:00\nhttps://docs.ton.org/contracts/standard/wallets/gasless · получено 2026-11-03T20:58:30.763344+00:00\nhttps://docs.ton.org/contracts/standard/tokens/jettons/mintless/overview · получено 2026-11-03T20:58:30.818916+00:00\nhttps://docs.ton.org/foundations/web3/ton-storage · получено 2026-11-03T20:58:30.681679+00:00\nhttps://docs.ton.org/nodes/staking/overview · получено 2026-11-03T20:58:30.871428+00:00\nhttps://docs.ton.org/foundations/fees · получено 2026-11-03T20:58:33.358790+00:00\nhttps://docs.ton.org/foundations/traces · получено 2026-11-03T20:58:33.440852+00:00\nhttps://docs.ton.org/contracts/techniques/upgrades · получено 2026-11-03T20:58:33.325808+00:00\nhttps://docs.ton.org/api/v3/jettons/get-jetton-burns · получено 2026-11-03T20:58:33.402773+00:00\nhttps://docs.ton.org/contracts/standard/vesting · получено 2026-11-03T20:58:33.540737+00:00\nhttps://docs.ton.org/api/v3/vesting/get-vesting-contracts · получено 2026-11-03T20:58:33.376970+00:00\nhttps://docs.ton.org/audits · получено 2026-11-03T20:58:34.139416+00:00\nhttps://docs.ton.org/llms/nodes/cpp/mytonctrl/validator/content.md · получено 2026-11-03T20:58:33.613114+00:00\nhttps://github.com/ton-blockchain/ton/security · получено 2026-11-03T20:58:34.383448+00:00\nhttps://docs.ton.org/applications/payments/gram · получено 2026-11-03T20:58:34.861305+00:00\nhttps://docs.ton.org/llms/foundations/fees/content.md · получено 2026-11-03T20:58:34.836553+00:00\nhttps://docs.ton.org/foundations/system · получено 2026-11-03T20:58:34.917180+00:00\nhttps://raw.githubusercontent.com/ton-community/ton-docs/refs/heads/main/static/audits/TVM_Upgrade_ToB_2023.pdf · получено 2026-11-03T20:58:35.691152+00:00\nhttps://docs.ton.org/llms/api/v3/jettons/get-jetton-burns/content.md · получено 2026-11-03T20:58:34.828463+00:00\nhttps://vesting.ton.org/ · получено 2026-11-03T20:58:35.352481+00:00\nhttps://docs.ton.org/llms/contracts/standard/vesting/content.md · получено 2026-11-03T20:58:35.060516+00:00\nhttps://raw.githubusercontent.com/ton-community/ton-docs/refs/heads/main/static/audits/TON_Blockchain_tonlib_Zellic.pdf · получено 2026-11-03T20:58:35.824464+00:00\nhttps://docs.ton.org/llms/nodes/cpp/mytonctrl/utilities/content.md · получено 2026-11-03T20:58:35.074167+00:00\nhttps://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fton-blockchain%2Fton%2Fsecurity%2Fadvisories%2Fnew · получено 2026-11-03T20:58:36.189171+00:00\nhttps://docs.ton.org/applications/payments/setup · получено 2026-11-03T20:58:36.672147+00:00\nhttps://docs.ton.org/foundations/status · получено 2026-11-03T20:58:36.702428+00:00\nhttps://docs.ton.org/contracts/standard/wallets/history · получено 2026-11-03T20:58:36.638474+00:00\nhttps://docs.ton.org/llms/api/v3/vesting/get-vesting-contracts/content.md · получено 2026-11-03T20:58:36.660629+00:00\nhttps://raw.githubusercontent.com/ton-community/ton-docs/refs/heads/main/static/audits/TVM_and_Fift_ToB.pdf · получено 2026-11-03T20:58:37.423997+00:00\nhttps://docs.ton.org/api/v2/blocks/get-consensus-block · получено 2026-11-03T20:58:36.737932+00:00\nhttps://docs.ton.org/contracts/techniques/security · получено 2026-11-03T20:58:37.017609+00:00\nhttps://docs.ton.org/applications/payments/jettons · получено 2026-11-03T20:58:38.404027+00:00\nhttps://docs.ton.org/foundations/shards · получено 2026-11-03T20:58:38.340277+00:00\nНе удалось прочитать: https://tonviewer.com/EQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAM9c · Источник превышает лимит размера.\nНе удалось прочитать: https://ton.org/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\nНе удалось прочитать: https://blog.ton.org/sitemap.xml · Карта сайта: Неподдерживаемый XML карты сайта.\nНе удалось прочитать: https://t.me/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nGitHub API недоступен: доступность кода проверена через публичную страницу репозитория.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 11 пробелам: найдено документов 28, ссылок в индексах 904.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: TON; TVL=44,567,308.93 USD. Идентификатор gecko_id=the-open-network. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «GRAM\nGram is the native coin\nof the TON blockchain». Сведения источника требуют проверки.",
+      "source": "https://ton.org/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (40). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Sharding behaviorAll activity hits one shard; throughput limited by that shardWallets are distributed across shards; helps spread load\nInvoice-based deposits\nInvoice-based processing uses one wallet address to receive payments from all users.\nSerialization\nAddresses\nMessages and transactions\nAddresses\nMessages and transactions\nAddresses\nMessages and transactions\nActions».",
+      "source": "https://docs.ton.org/applications/payments/gram",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: TON; TVL=44,567,308.93 USD. Идентификатор gecko_id=the-open-network. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Validators set fee levels through voting:». Сведения источника требуют проверки.",
+      "source": "https://docs.ton.org/foundations/fees",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Gram (prev. Toncoin): капитализация=3339976043, FDV=6174791323.349162, база=total supply. Bitcoin: капитализация=1564214948716, FDV источника=1564214948716, обновление=2026-11-03T20:57:47.000Z. Ethereum: капитализация=279746389928, FDV источника=279746389928, обновление=2026-11-03T20:57:47.000Z. BNB: капитализация=91940982761, FDV источника=91940982761, обновление=2026-11-03T20:57:47.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (40). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Components and snippets\nDocs for agents: llms.txt\nOnboardingNodesApplicationsAPIsContractsSmart contractsTolkTolk languageTVMTON Virtual MachineFoundationsBlockchain foundations\nDocs for agents: llms.txt\nOnboardingNodesApplicationsAPIsContractsSmart contractsTolkTolk languageTVMTON Virtual MachineFoundationsBlockchain foundations\nDocs for agents: llms.txt\nOnboardingNodesApplicationsAPIsContractsSmart contractsTolkTolk languageTVMTON Virtual MachineFoundationsBlockchain foundations\nTraces\nOnboard».",
+      "source": "https://docs.ton.org/foundations/traces",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (40). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «However, with upgrades it is possible to change the code of a contract while keeping its initial address.\nWith upgrades the collection contract address stays the same, so all item contracts continue to reference it without any changes.\nA collection admin can then upgrade the collection contract code to fix bugs or add features without affecting the item contracts.\nThe upgrade pattern is also required for vanity contracts and protocols such as distributed exchanges (DEXs) that are referenced by m».",
+      "source": "https://docs.ton.org/contracts/techniques/upgrades",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив GRAM.",
+      "source": "https://www.coingecko.com/en/coins/the-open-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Gram is the native coin\nof the TON blockchain\nGram used to pay fees, participate in validation, voting, and more.». Сведения источника требуют проверки.",
+      "source": "https://ton.org/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Gram is the native coin\nof the TON blockchain\nGram used to pay fees, participate in validation, voting, and more.». Сведения источника требуют проверки.",
+      "source": "https://ton.org/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Staking overview\nCopy pageOpen\nStaking in TON enables earning rewards by locking Gram to support network security and validation.». Сведения источника требуют проверки.",
+      "source": "https://docs.ton.org/nodes/staking/overview",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=2850529268.5928917; total_supply=5277599421.665951; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/the-open-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (40). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «DNS\nJettons\nGet jetton burns GETGet jetton masters GETGet jetton transfers GETGet jetton wallets GET\nJettons\nGet jetton burns GETGet jetton masters GETGet jetton transfers GETGet jetton wallets GET\nJettons\nGet jetton burns GETGet jetton masters GETGet jetton transfers GETGet jetton wallets GET\nMultisig\nGet jetton burns GETGet jetton masters GETGet jetton transfers GETGet jetton wallets GET».",
+      "source": "https://docs.ton.org/api/v3/jettons/get-jetton-burns",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (40). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений. Найдены исторические материалы; они не подтверждают текущие оставшиеся обязательства и будущие разблокировки. Связанный фрагмент, который ещё не доказывает ответ: «On TON, vesting contracts enable secure, scheduled distribution of Gram assets with built-in staking capabilities.\nVesting\nTechniques\nBlueprint legacy\nDocs for agents: llms.txt\nOnboardingNodesApplicationsAPIsContractsSmart contractsTolkTolk languageTVMTON Virtual MachineFoundationsBlockchain foundations\nVesting contracts\nOnboardingNodesApplicationsAPIsContractsSmart contractsTolkTolk languageTVMTON Virtual MachineFoundationsBlockchain foundations\nVesting contracts».",
+      "source": "https://docs.ton.org/contracts/standard/vesting",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (40). Для критерия «График разблокировок известен» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Traditional vesting includes a cliff period where no rights are granted initially, followed by gradual vesting over time.\n## Unlock mechanism [#unlock-mechanism]\nThe vesting contract uses a time-based unlock schedule with these parameters:\nThe vesting contract uses a time-based unlock schedule with these parameters:\n* **Cliff duration**: Initial lock period before the first release (e.g., 5,184,000 for two months)\nBefore the vesting start time, all funds are locked.».",
+      "source": "https://docs.ton.org/llms/contracts/standard/vesting/content.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T20:58:29.107565+00:00: рассмотрено 50 крупных адресов Gram (prev. Toncoin). 0x5897045cffB2D1253e8a78A85DFecee95437421C — Без публичной метки (адрес): 4.4093%; 0xedA440497C1c846AaDe75FB012915A6AeAf5a494 — Без публичной метки (адрес): 4.1324%; 0xB2DBf8bd5d66154EB92f94d9e2CAcAD9166aF1E7 — Без публичной метки (адрес): 3.8372%; 0x2c3BbA10d66235A3F3028371677A027c30cBcabd — Без публичной метки (адрес): 3.4816%; 0x4b62Fa30Fea125e43780DC425C2BE5acb4BA743b — UniswapV3Pool (контракт): 3.3112%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x582d872a1b094fc48f5de31d3b73f2d9be47def1/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (40). Для критерия «Ликвидность исследована» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The following smart contracts are commonly used in the TON ecosystem:\nOptionIntentionFeatures\nLiquid stakingStaking providers servicing retail users.Liquidity and DeFi integration via wrapped staking tokens.\nOptionIntentionFeatures\nLiquid stakingStaking providers servicing retail users.Liquidity and DeFi integration via wrapped staking tokens.\nLiquid stakingStaking providers servicing retail users.Liquidity and DeFi integration via wrapped staking tokens.\nLiquidity remains accessible even when u».",
+      "source": "https://docs.ton.org/nodes/staking/overview",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Gram (prev. Toncoin): капитализация=3339976043, FDV=6174791323.349162, база=total supply. Bitcoin: капитализация=1564214948716, FDV источника=1564214948716, обновление=2026-11-03T20:57:47.000Z. Ethereum: капитализация=279746389928, FDV источника=279746389928, обновление=2026-11-03T20:57:47.000Z. BNB: капитализация=91940982761, FDV источника=91940982761, обновление=2026-11-03T20:57:47.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Без авторизации прочитана публичная страница репозитория ton-blockchain/ton со ссылками на исходники, например https://github.com/ton-blockchain/ton/blob/master/lldb_addons.py. GitHub API недоступен; лицензия, даты релизов и соответствие кода развёрнутой версии этой проверкой не установлены.",
+      "source": "https://github.com/ton-blockchain/ton",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (40). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Security audits\nCopy pageOpen\nThe reports below document external security assessments of TON blockchain components.\nZellic security assessment\nTVM\nTrail of Bits: TVM and Fift audit report\nDocs for agents: llms.txt\nOnboardingNodesApplicationsAPIsContractsSmart contractsTolkTolk languageTVMTON Virtual MachineFoundationsBlockchain foundations\nSecurity audits\nOnboardingNodesApplicationsAPIsContractsSmart contractsTolkTolk languageTVMTON Virtual MachineFoundationsBlockchain foundations\nSecurity audi».",
+      "source": "https://docs.ton.org/audits",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (40). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «* Offer hashes, complaint hashes, and election identifiers come from `status`, lite-client, or governance dashboards.\n## Governance and elections [#governance-and-elections]\n### `vo` [#vo]\n**Purpose:** Vote for one or more governance offers (configuration proposals) using the validator wallet.\n**Purpose:** Vote for one or more governance offers (configuration proposals) using the validator wallet.».",
+      "source": "https://docs.ton.org/llms/nodes/cpp/mytonctrl/validator/content.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (40). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Report a vulnerability\nThere aren't any published security advisories\nReport a vulnerability\nThere aren't any published security advisories\nYou can’t perform that action at this time.\nDismiss alert\n{{ message }}\nSecurity: ton-blockchain/ton\n{{ message }}\nSecurity: ton-blockchain/ton».",
+      "source": "https://github.com/ton-blockchain/ton/security",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x582d872a1b094fc48f5de31d3b73f2d9be47def1 в сети ethereum, тип ERC-20 и тикер gram совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x582d872a1b094fc48f5de31d3b73f2d9be47def1",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:58:28.090426+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/the-open-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:57:47+00:00.",
+      "source": "https://www.coingecko.com/en/coins/the-open-network",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "GRAM",
+  "network": "the-open-network, ethereum, binance-smart-chain",
+  "contract": "the-open-network: EQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAM9c; ethereum: 0x582d872a1b094fc48f5de31d3b73f2d9be47def1; binance-smart-chain: 0x76a797a59ba2c17726896976b7b3747bfd1d220f",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 1.17,
+    "circulating_supply": 2850529268.5928917,
+    "total_supply": 5277599421.665951,
+    "max_supply": null,
+    "market_cap_usd": 3339976043,
+    "fdv_usd": null,
+    "volume_24h_usd": 30533589,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/the-open-network; last_updated=2026-11-03T20:57:47+00:00"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "name": "Solana",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/solana\nРыночное обновление: 2026-11-03T20:15:53+00:00\nОфициальный сайт по данным агрегатора: https://solana.com/\n\nОписание источника (требует проверки):\nSolana is a high-performance Layer 1 blockchain designed for mass adoption by providing a fast, secure, and low-cost environment for decentralized applications. It distinguishes itself by scaling globally without the use of complex sharding or multiple layers, instead maintaining a single, unified ledger to avoid liquidity fragmentation. This architecture allows it to process thousands of transactions per second with sub-second finality, often at a cost of less than a penny per transaction.\n\nThe network operates on a unique hybrid model that combines Proof of Stake with an innovation called Proof of History, which functions as a decentralized clock to timestamp transactions. This system reduces the need for constant node communication, allowing the Sealevel engine to run non-conflicting smart contracts in parallel across multiple CPU cores. Further efficiency is gained through the Gulf Stream protocol, which reduces confirmation times by forwarding transactions to validators before the current block is finished.\n\nFounded in 2017 by Anatoly Yakovenko, Solana is now supported by the Switzerland-based Solana Foundation and significant institutional investors like Andreessen Horowitz and Polychain Capital. The platform’s native token, SOL, serves as the primary currency for paying transaction fees, participating in network governance, and securing the system through staking. \n\nSolana has also seen significant institutional adoption ranging from spot Solana ETFs to major partnerships including Visa's 2025 launch of USDC settlement on the network and the tokenization of public equity by firms like Galaxy Digital.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 25; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.github.com/repos/solana-labs/solana · получено 2026-11-03T20:17:49.593155+00:00\nhttps://github.com/solana-labs/solana/blob/master/README.md · получено 2026-11-03T20:17:50.130602+00:00\nhttps://github.com/solana-labs/solana/releases/tag/v1.18.26 · получено 2026-11-03T20:17:50.796993+00:00\nhttps://api.github.com/repos/solana-labs/solana/git/trees/master?recursive=1 · получено 2026-11-03T20:17:51.806139+00:00\nhttps://api.exchange.coinbase.com/products/SOL-USD/book?level=2 · получено 2026-11-03T20:17:49.657056+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:17:49.099744+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:17:49.363536+00:00\nhttps://www.coincarp.com/currencies/solana/richlist/ · получено 2026-11-03T20:17:49.429166+00:00\nhttps://api.coingecko.com/api/v3/companies/public_treasury/solana · получено 2026-11-03T20:17:49.806735+00:00\nhttps://tokenomist.ai/solana · получено 2026-11-03T20:17:50.680477+00:00\nhttps://github.com/anza-xyz/security-audits · получено 2026-11-03T20:17:52.995607+00:00\nhttps://raw.githubusercontent.com/solana-foundation/solana-improvement-documents/main/proposals/0001-simd-process.md · получено 2026-11-03T20:17:52.343464+00:00\nhttps://github.com/anza-xyz/security-audits/activity · получено 2026-11-03T20:17:55.107261+00:00\nhttps://github.com/solana-foundation/solana-improvement-documents/discussions/categories/ideas · получено 2026-11-03T20:17:54.000786+00:00\nhttps://raw.githubusercontent.com/anza-xyz/security-audits/master/spl/OtterSecZkTokenSdkAudit-2023-11-04.pdf · получено 2026-11-03T20:17:53.923385+00:00\nhttps://raw.githubusercontent.com/anza-xyz/security-audits/master/spl/CertoraPAtaFV-2026-10-14.pdf · получено 2026-11-03T20:17:54.404821+00:00\nhttps://raw.githubusercontent.com/anza-xyz/security-audits/master/spl/CertoraPTokenFV-2026-05-11.pdf · получено 2026-11-03T20:17:54.092414+00:00\nhttps://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fanza-xyz%2Fsecurity-audits%2Factivity · получено 2026-11-03T20:17:56.031459+00:00\nhttps://github.com/solana-foundation/solana-improvement-documents · получено 2026-11-03T20:17:56.429875+00:00\nhttps://raw.githubusercontent.com/anza-xyz/security-audits/master/agave/Agave_v4.3_Neodyme_Audit.pdf · получено 2026-11-03T20:17:56.010094+00:00\nhttps://raw.githubusercontent.com/anza-xyz/security-audits/master/agave/Agave_v4.2_Neodyme_Audit.pdf · получено 2026-11-03T20:17:55.947547+00:00\nhttps://github.com/solana-foundation/solana-improvement-documents/activity · получено 2026-11-03T20:17:58.248227+00:00\nhttps://github.com/solana-foundation/solana-improvement-documents/wiki · получено 2026-11-03T20:17:57.501798+00:00\nhttps://raw.githubusercontent.com/anza-xyz/security-audits/master/agave/Agave_v4.3_Ottersec_Audit.pdf · получено 2026-11-03T20:17:57.883136+00:00\nhttps://raw.githubusercontent.com/anza-xyz/security-audits/master/agave/Agave_v4.2_Ottersec_Audit.pdf · получено 2026-11-03T20:17:57.839310+00:00\nНе удалось прочитать: https://solana.com/ · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://solana.com/solana-whitepaper.pdf · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://solscan.io/ · Источник недоступен: HTTP 403.\nНе удалось прочитать: https://solana.com/sitemap.xml · Карта сайта: Источник недоступен: HTTP 429.\nНе удалось прочитать: https://solana.com/solutions/institutional-payments · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://solana.com/news/ai-solana-anatoly-yakovenko · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://governance.solana.com/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://solana.com/news/02-06-24-solana-mainnet-beta-outage-report · Источник недоступен: HTTP 429.\nНе удалось прочитать: https://solana.com/news/solana-foundation-transparency-reports · Источник недоступен: HTTP 429.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nЦелевой поиск по 12 пробелам: найдено документов 15, ссылок в индексах 0.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Solana; TVL=5,459,279,633.73 USD. Идентификатор gecko_id=solana. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (25). Для критерия «Описана решаемая проблема» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Certora\nTechnology\nWhitepaper.».",
+      "source": "https://raw.githubusercontent.com/anza-xyz/security-audits/master/spl/CertoraPAtaFV-2026-10-14.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (25). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Activity · anza-xyz/security-audits · GitHub\nActivity · anza-xyz/security-audits · GitHub\nSkip to content\nActivity · anza-xyz/security-audits · GitHub\nSkip to content\nYou signed in with another tab or window.».",
+      "source": "https://github.com/anza-xyz/security-audits/activity",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Solana; TVL=5,459,279,633.73 USD. Идентификатор gecko_id=solana. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (25). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «For transfers that involve extremely sensitive\ndata, additional↪→\n// care should be put into how the fees are calculated.\ndata, additional↪→\n// care should be put into how the fees are calculated.\n// care should be put into how the fees are calculated.».",
+      "source": "https://raw.githubusercontent.com/anza-xyz/security-audits/master/spl/OtterSecZkTokenSdkAudit-2023-11-04.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Solana: капитализация=54933220464, FDV=59280431979.89183, база=total supply. Bitcoin: капитализация=1559788522619, FDV источника=1559788522619, обновление=2026-11-03T20:16:45.000Z. Ethereum: капитализация=278766755930, FDV источника=278766755930, обновление=2026-11-03T20:16:45.000Z. BNB: капитализация=91625404252, FDV источника=91625404252, обновление=2026-11-03T20:16:45.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (25). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «GitHub - solana-foundation/solana-improvement-documents: Solana IMprovement Documents (SIMDs) describe proposed and accepted changes to the Solana protocol. · GitHub\nGitHub - solana-foundation/solana-improvement-documents: Solana IMprovement Documents (SIMDs) describe proposed and accepted changes to the Solana protocol. · GitHub\nSkip to content\nGitHub - solana-foundation/solana-improvement-documents: Solana IMprovement Documents (SIMDs) describe proposed and accepted changes to the Solana proto».",
+      "source": "https://github.com/solana-foundation/solana-improvement-documents",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "В репозитории опубликован релиз v1.18.26 от 2024-10-12T16:56:55Z. Это подтверждение поставки ПО, а не всего roadmap; архивированность репозитория: True.",
+      "source": "https://github.com/solana-labs/solana/releases/tag/v1.18.26",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив SOL.",
+      "source": "https://www.coingecko.com/en/coins/solana",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (25). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Audit\nzk-token-sdk\nPresentedby:\nzk-token-sdk\nPresentedby:\nOtterSec contact@osec.io\n01| ExecutiveSummary\nOverview\nSolanaFoundationengagedOtterSectoperformanassessmentofthe zk-token-sdkprogram.\nOverview\nSolanaFoundationengagedOtterSectoperformanassessmentofthe zk-token-sdkprogram.».",
+      "source": "https://raw.githubusercontent.com/anza-xyz/security-audits/master/spl/OtterSecZkTokenSdkAudit-2023-11-04.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (25). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «For transfers that involve extremely sensitive\ndata, additional↪→\n// care should be put into how the fees are calculated.\ndata, additional↪→\n// care should be put into how the fees are calculated.\n// care should be put into how the fees are calculated.\nThis allows users to set any value for».",
+      "source": "https://raw.githubusercontent.com/anza-xyz/security-audits/master/spl/OtterSecZkTokenSdkAudit-2023-11-04.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (25). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Token\nKudelski Audit (2020-09-21).pdf\nStake Pool\nKudelski Audit (2020-09-21).pdf\nStake Pool\nKudelski Audit (2020-09-21).pdf\nStake Pool\nKudelski Audit (2021-07-07).pdf\nStake Pool\nKudelski Audit (2021-07-07).pdf».",
+      "source": "https://github.com/anza-xyz/security-audits",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=590265901.3950946; total_supply=636944579.132823; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/solana",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (25). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Solana follows a vesting schedule with allocations to the Inflation, Community, Seed Round, Founding Round, Team, Foundation, Validator Round, Grant Pool, Strategic Round and Coinlist Auction.\nThe Solana allocation includes Grant Pool at 2.56%, Strategic Round at 1.28%, Coinlist Auction at 1.02%, Community at 21.69%, Foundation at 8.00%, Inflation at 36.03%, Seed Round at 10.04%, Founding Round at 8.12%, Team at 8.00% and Validator Round at 3.26%.».",
+      "source": "https://tokenomist.ai/solana",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:15:00+00:00. Распределение: «The Solana allocation includes Grant Pool at 2.56%, Strategic Round at 1.28%, Coinlist Auction at 1.02%, Community at 21.69%, Foundation at 8.00%, Inflation at 36.03%, Seed Round at 10.04%, Founding Round at 8.12%, Team at 8.00% and Validator Round at 3.26%.». Описание vesting: «Solana follows a vesting schedule with allocations to the Inflation, Community, Seed Round, Founding Round, Team, Foundation, Validator Round, Grant Pool, Strategic Round and Coinlist Auction. Most allocations are released through a cliff mechanism. The full unlock schedule extends infinitely as the token has infinite supply.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/solana",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:15:00+00:00. Статус планового vesting, цитата: «Solana is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/solana",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "CoinGecko Public Treasuries, получено 2026-11-03T20:17:49.806735+00:00: 22 именованных корпоративных держателей Solana. Forward Industries: 7550000.0 SOL (1.279% в поле percentage_of_total_supply источника); DeFi Development Corp.: 2595612.0 SOL (0.44% в поле percentage_of_total_supply источника); Upexi: 2173204.0 SOL (0.368% в поле percentage_of_total_supply источника); Solana Company: 2064717.0 SOL (0.35% в поле percentage_of_total_supply источника); Galaxy Digital Holdings Ltd: 760835.0 SOL (0.129% в поле percentage_of_total_supply источника). Разобран только раскрытый корпоративный сегмент, не все крупные владельцы. Данные основаны на отчётности и заявлениях; адреса компаний API не раскрыл, поэтому им не приписываются адреса из rich list. Даты индивидуальной отчётности и единая высота цепи не указаны; получение сегодня не доказывает свежесть каждого остатка. Доли использованы в определении агрегатора; это не полная доля китов, анонимных адресов, стейкинга или бирж. Дополнительно прочитана таблица крупных адресов; её анонимные адреса не сопоставлены с компаниями.",
+      "source": "https://api.coingecko.com/api/v3/companies/public_treasury/solana",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase SOL-USD, время 2026-11-03T20:17:49.132030634Z: bid=93.06 USD, ask=93.07 USD; спред=0.0107%; глубина ±2% от средней цены: bids=6,854,346.42 USD, asks=3,283,219.81 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/SOL-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Solana: капитализация=54933220464, FDV=59280431979.89183, база=total supply. Bitcoin: капитализация=1559788522619, FDV источника=1559788522619, обновление=2026-11-03T20:16:45.000Z. Ethereum: капитализация=278766755930, FDV источника=278766755930, обновление=2026-11-03T20:16:45.000Z. BNB: капитализация=91625404252, FDV источника=91625404252, обновление=2026-11-03T20:16:45.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Проверен публичный репозиторий solana-labs/solana; лицензия: Apache-2.0; архивирован: True. Соответствие кода развёрнутой версии не установлено.",
+      "source": "https://api.github.com/repos/solana-labs/solana",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": true,
+      "evidence": "Прочитан PDF-аудит. Аудитор: OtterSec; год в отчёте: 2023. Область проверки, цитата: «©2023OtterAuditsLLC.AllRightsReserved. 2/23\n02| Scope\nThesourcecodewasdeliveredtousinagitrepositoryat github.com/solana-labs/solana/tree/master/zk-». Проверка относится только к области и версии, указанным в этом отчёте; не подтверждает аудит всей сети или текущего кода. Статус исправлений следует сверять с разделом findings/remediation отчёта.",
+      "source": "https://raw.githubusercontent.com/anza-xyz/security-audits/master/spl/OtterSecZkTokenSdkAudit-2023-11-04.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": true,
+      "evidence": "Действующий документ процесса (status: Living). Кто согласует изменения: «Once consensus is met by the core contributors, the proposal can either be accepted or withdrawn.». Описан процесс принятия изменений протокола; это не доказательство отсутствия административных ключей у всех программ экосистемы. Полномочия отдельного приложения следует проверять отдельно.",
+      "source": "https://raw.githubusercontent.com/solana-foundation/solana-improvement-documents/main/proposals/0001-simd-process.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (25). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Security\nOverview\n......................................................................................................................................».",
+      "source": "https://raw.githubusercontent.com/anza-xyz/security-audits/master/spl/CertoraPTokenFV-2026-05-11.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (25). Для критерия «Сеть и актив однозначно определены» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «- A **Standard** Proposal describes any change that affects most or all Solana\nimplementations, such as a change to the network protocol, consensus, proposed\n- A **Standard** Proposal describes any change that affects most or all Solana\nimplementations, such as a change to the network protocol, consensus, proposed\napplication standards/conventions, block or transaction validity, or any change\nimplementations, such as a change to the network protocol, consensus, proposed\nimplementations, such as ».",
+      "source": "https://raw.githubusercontent.com/solana-foundation/solana-improvement-documents/main/proposals/0001-simd-process.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:17:49.004927+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/solana",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:15:53+00:00.",
+      "source": "https://www.coingecko.com/en/coins/solana",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "SOL",
+  "network": "Solana",
+  "contract": "Нативный актив; адрес контракта не применяется",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 93.07,
+    "circulating_supply": 590265901.3950946,
+    "total_supply": 636944579.132823,
+    "max_supply": null,
+    "market_cap_usd": 54933220464,
+    "fdv_usd": null,
+    "volume_24h_usd": 2035093863,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/solana; last_updated=2026-11-03T20:15:53+00:00; vesting: https://tokenomist.ai/solana"
+  }
+}

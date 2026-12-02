@@ -1,0 +1,207 @@
+{
+  "name": "Pump.fun",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/pump-fun\nРыночное обновление: 2026-11-03T21:19:37+00:00\nОфициальный сайт по данным агрегатора: https://pump.fun/board\n\nОписание источника (требует проверки):\n\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 2; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.exchange.coinbase.com/products/PUMP-USD/book?level=2 · получено 2026-11-03T21:20:27.009940+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:20:26.627726+00:00\nНе удалось прочитать: https://pump.fun/board · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://solscan.io/token/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn · Источник недоступен: HTTP 403.\nНе удалось прочитать: https://pump.fun/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\nCoinCarp: CoinCarp: недостаточно валидных адресов и балансов.\nCoinGecko Treasuries: CoinGecko Treasuries: недостаточно атрибутированных держателей.\nDatawallet Treasuries: Источник недоступен: HTTP 404.\ntokenomist_unlocks: Не удалось прочитать публичный источник по HTTP(S).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 19 пробелам: найдено документов 0, ссылок в индексах 0.\nНедостаточно открытого текста для локальных выписок.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Есть работающий продукт» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Описана решаемая проблема» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Есть реальные пользователи» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Meme; дата 2026-11-03; все денежные значения в USD. Pump.fun: капитализация=1998886945, FDV=4349060000.0, база=max supply. Dogecoin: капитализация=11819030879, FDV источника=11823223388, обновление=2026-11-03T21:19:37.000Z. Shiba Inu: капитализация=2733067188, FDV источника=2734261507, обновление=2026-11-03T21:19:37.000Z. Pepe: капитализация=2053292454, FDV источника=2053292454, обновление=2026-11-03T21:19:37.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Команда и её история разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив PUMP.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Роль токена описана» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Права держателя описаны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=459613239363.5464; total_supply=824500061892.5172; max_supply=1000000000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «График разблокировок известен» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Концентрация владения разобрана» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase PUMP-USD, время 2026-11-03T21:20:26.559446711Z: bid=0.004348 USD, ask=0.004352 USD; спред=0.0920%; глубина ±2% от средней цены: bids=369,899.84 USD, asks=100,902.58 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/PUMP-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Meme; дата 2026-11-03; все денежные значения в USD. Pump.fun: капитализация=1998886945, FDV=4349060000.0, база=max supply. Dogecoin: капитализация=11819030879, FDV источника=11823223388, обновление=2026-11-03T21:19:37.000Z. Shiba Inu: капитализация=2733067188, FDV источника=2734261507, обновление=2026-11-03T21:19:37.000Z. Pepe: капитализация=2053292454, FDV источника=2053292454, обновление=2026-11-03T21:19:37.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Код доступен для изучения» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Аудит доступен для изучения» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Права администраторов разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «История инцидентов проверена» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (2). Для критерия «Сеть и актив однозначно определены» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:20:25.873867+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:19:37+00:00.",
+      "source": "https://www.coingecko.com/en/coins/pump-fun",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "PUMP",
+  "network": "solana",
+  "contract": "solana: pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 0.00434906,
+    "circulating_supply": 459613239363.5464,
+    "total_supply": 824500061892.5172,
+    "max_supply": 1000000000000,
+    "market_cap_usd": 1998886945,
+    "fdv_usd": null,
+    "volume_24h_usd": 134063027,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/pump-fun; last_updated=2026-11-03T21:19:37+00:00"
+  }
+}

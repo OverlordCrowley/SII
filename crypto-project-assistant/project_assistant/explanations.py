@@ -13,16 +13,16 @@ FACT_TERMS = {
     "usage_evidence": r"спрос|использован|активност|метрик\w* продукт|продукт\w* метрик",
     "revenue_disclosed": r"доход|выруч|fees|субсид|экономик",
     "competition_analyzed": r"конкурент",
-    "team_identified": r"команд|разработчик|основател",
+    "team_identified": r"команд|разработчик|основател|создател|кто.{0,30}(?:создал|основал|придумал|разработал)|кем.{0,30}(?:создан|основан)|автор.{0,25}(?:монет|проект|криптовалют|актив)|кто.{0,20}стоит.{0,15}за\s+(?:проект|монет)",
     "roadmap_delivery": r"roadmap|дорожн\w* карт|этап|релиз|обещан",
-    "has_token": r"(?:есть|нет|отсутств\w*|собственн\w*|планиру\w*)\s+(?:\w+\s+){0,2}токен|токен\w*\s+(?:нет|есть)|без токен",
-    "token_role_defined": r"роль.{0,25}токен|назначен.{0,25}токен|зачем.{0,25}токен|для чего.{0,25}токен|токен.{0,25}нуж",
+    "has_token": r"(?:есть|нет|отсутств\w*|собственн\w*|планиру\w*)\s+(?:\w+\s+){0,2}токен|токен\w*\s+(?:нет|есть)|без токен|что\s+(?:там\s+)?с\s+токен\w*",
+    "token_role_defined": r"\bрол(?:ь|и|ью)\b.{0,25}(?:токен|монет)|назначен.{0,25}(?:токен|монет)|зачем.{0,25}(?:токен|монет)|для чего.{0,25}(?:токен|монет)|(?:токен|монет).{0,25}нуж",
     "token_value_link": r"связ.{0,80}токен|ценност.{0,25}токен|спрос\w* на токен|продукт.{0,60}стоимост",
     "holder_rights_clear": r"держател|голосован|права.{0,25}токен|выплат",
     "supply_disclosed": r"предложен\w* токен|\bsupply\b|circulating|total supply|max supply",
-    "emission_disclosed": r"эмисси|сжиган|burn|mint|выпуск\w* новых токен",
+    "emission_disclosed": r"эмисси|х[аэ]лвинг|halving|сжиган|burn|mint|выпуск\w* новых токен|наград.{0,20}блок",
     "vesting_disclosed": r"vesting|вестинг|cliff|клифф|распредел",
-    "unlock_schedule_known": r"график.{0,25}(?:разблок|unlock)|календар.{0,25}(?:разблок|unlock)|дат.{0,25}(?:разблок|unlock)",
+    "unlock_schedule_known": r"график.{0,25}(?:разблок|unlock|анлок)|календар.{0,25}(?:разблок|unlock|анлок)|дат.{0,25}(?:разблок|unlock|анлок)",
     "concentration_known": r"концентрац|крупн\w* (?:держател|адрес)|кит\w*|whale",
     "liquidity_known": r"ликвид|liquidity|спред|глубин\w* (?:рынк|стакан)|площадк",
     "valuation_comparable": r"аналог|сопостав|сравн.{0,30}(?:капитал|fdv|оценк)",
@@ -35,27 +35,29 @@ FACT_TERMS = {
     "metrics_dated": r"датирован|давност|дата.{0,20}(?:снимк|метрик|числ|данн)|на какую дату",
 }
 METRICS = {
-    "price_usd": ("Цена, USD", "input", r"\bцен(?:а|ы|е|у|ой|ам|ах)\b|price", None),
+    "price_usd": ("Цена, USD", "input", r"\bцен(?:а|ы|е|у|ой|ам|ах)\b|price|сколько.{0,20}\b(?:она|он|оно|монета|токен)\b.{0,15}стоит|сколько(?:\s+сейчас)?\s+стоит(?:\s+(?:эта\s+)?(?:монета|токен|он[ао]?))?\s*[?!.]*\s*$", None),
     "market_cap_usd": ("Капитализация, USD", "values", r"капитализац|market.?cap", None),
     "fdv_usd": ("FDV, USD", "values", r"\bfdv\b|полностью разводнен", None),
-    "circulating_supply": ("Circulating supply", "input", r"circulating|количеств\w* токен\w* в обращении", None),
-    "total_supply": ("Total supply", "input", r"total supply|общее предложен", None),
-    "max_supply": ("Max supply", "input", r"max supply|максимальн\w* предложен", None),
+    "circulating_supply": ("Circulating supply", "input", r"circulating|количеств\w* (?:токен|монет)\w* в обращении|сколько.{0,25}в обращении", None),
+    "total_supply": ("Total supply", "input", r"total supply|общее предложен|общее количеств\w* монет|всего.{0,15}(?:уже\s+)?выпущен", None),
+    "max_supply": ("Max supply", "input", r"max supply|максимальн\w*.{0,25}(?:предложен|эмисси|количеств|монет|токен)|(?:лимит|предел).{0,35}(?:монет|токен|предложен|миллион|млн)|сколько.{0,20}максим|сколько.{0,35}может.{0,20}выпущен", None),
     "volume_24h_usd": ("Объём 24ч, USD", "input", r"объем.{0,20}(?:торг|24)|volume|24h", None),
-    "next_unlock_tokens": ("Объём ближайшей разблокировки, токены", "input", r"количеств\w* токен.{0,30}(?:unlock|разблок)|next_unlock_tokens", None),
+    "next_unlock_tokens": ("Объём ближайшей разблокировки, токены", "input", r"количеств\w* токен.{0,30}(?:unlock|разблок|анлок)|(?:сколько|объем).{0,40}(?:разблок|анлок)|next_unlock_tokens", None),
     "volume_to_cap_pct": ("Объём / капитализация", "values", r"объем.{0,30}капитал|volume.{0,30}cap", None),
     "fdv_to_cap": ("FDV / капитализация", "values", r"fdv.{0,40}капитал|отношен.{0,30}fdv|коэффициент.{0,30}fdv", "R22"),
     "circulating_share_pct": ("Доля обращения", "values", r"дол\w* обращени|float|процент.{0,30}обращени", "R23"),
-    "unlock_share_pct": ("Unlock / обращение", "values", r"разблок|unlock", "R24"),
+    "unlock_share_pct": ("Unlock / обращение", "values", r"разблок|unlock|анлок", "R24"),
     "market_source": ("Источник чисел", "input", r"источник.{0,30}(?:числ|рыноч|цен|данн)|откуда.{0,30}(?:числ|данн)", None),
     "as_of": ("Дата снимка", "input", r"дат\w* снимк|на какую дату.{0,30}(?:числ|цен|данн)", None),
-    "unlock_date": ("Дата разблокировки", "input", r"когда.{0,30}(?:разблок|unlock)|дат\w* (?:unlock|разблок)", None),
+    "unlock_date": ("Дата разблокировки", "input", r"когда.{0,30}(?:разблок|unlock|анлок)|дат\w* (?:unlock|разблок|анлок)", None),
 }
 FIELD_TERMS = {"name": r"назван|как называется", "symbol": r"тикер|\bsymbol\b", "network": r"сеть|сет[ьи]",
                "contract": r"контракт|адрес|нативн\w* актив", "description": r"описани"}
 
 
 def criterion_value(item):
+    if item.get("unverified") and item["value"] is True:
+        return "Неизвестно (требует проверки)"
     return "Не применяется" if not item["applicable"] else {True: "Да", False: "Нет", None: "Неизвестно"}[item["value"]]
 
 
@@ -96,10 +98,10 @@ def question_focus(question, result):
         criteria = [key for key in criteria if key != "supply_disclosed"]
     fields = [key for key, pattern in FIELD_TERMS.items() if re.search(pattern, text)]
     topics = [key for key, pattern in {
-        "score": r"балл|оценк\w* анализа|проработан|как счита|вес\w* критери",
-        "coverage": r"полнот|покрыти|coverage",
-        "status": r"статус|критич|blocked|revise|clarify|research",
-        "limits": r"доходност|прогноз|купить|покупать|продать|продавать|безопас|будущ\w* цен|цен\w* (?:завтра|выраст|упад)",
+        "score": r"балл|оценк\w* анализа|проработан|как счита|вес\w* критери|\bscor(?:e|ing)\b|\brating\b",
+        "coverage": r"полнот|покрыти|coverage|completeness",
+        "status": r"статус|критич|blocked|revise|clarify|research|\bstatus\b",
+        "limits": r"доходност|прогноз|купить|покупать|продать|продавать|безопас|безрисков|будущ\w* цен|цен\w* (?:завтра|выраст|упад)",
     }.items() if re.search(pattern, text)]
     if "limits" in topics and "revenue_disclosed" in criteria and "доходност" in text and not re.search(r"протокол|выруч|fees", text):
         criteria.remove("revenue_disclosed")
@@ -113,7 +115,7 @@ def question_focus(question, result):
         for pattern, keys in groups.items():
             if re.search(pattern, text):
                 criteria.extend(keys)
-    general = bool(re.search(r"результат анализа|результат разбора|объясни (?:результат|разбор)|кратк\w* разбор|в первую очередь|следующ\w* шаг|главн\w* риск|какие.{0,25}(?:риски|правила)|что.{0,20}(?:выяснить|проверить|уточнить|доработать)|что еще неизвестно", text))
+    general = bool(re.search(r"результат анализа|результат разбора|объясни (?:результат|разбор)|кратк\w* разбор|в первую очередь|следующ\w* шаг|главн\w* риск|какие.{0,25}(?:риски|правила)|что.{0,20}(?:выяснить|проверить|уточнить|доработать)|что еще неизвестно|что.{0,15}не хватает|чего.{0,15}не хватает|недостающ|отсутствующ|какие.{0,25}(?:данные|сведения|факты|критерии).{0,25}(?:отсутств|не хватает|неизвестн|не извест)|\bmissing (?:data|info|information|facts)|what(?:'s| is) (?:still )?(?:missing|unknown)|\b(?:main|key|biggest) risks?\b|\brisks?\b.{0,20}\b(?:of|in|for)\b.{0,20}(?:project|result|analysis)", text))
     mode = "general" if general and not (criteria or rules or metrics or fields) else "focused"
     if not (criteria or rules or metrics or fields or topics or general) or set(rules) - known_rules:
         mode = "clarify"

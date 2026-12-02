@@ -1,0 +1,207 @@
+{
+  "name": "Bitcoin",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/bitcoin\nРыночное обновление: 2026-11-03T20:11:55+00:00\nОфициальный сайт по данным агрегатора: http://www.bitcoin.org\n\nОписание источника (требует проверки):\nBitcoin is the world's first decentralized cryptocurrency, created in 2009 by the pseudonymous Satoshi Nakamoto. It enables peer-to-peer electronic cash transactions without intermediaries like banks or governments, operating on a blockchain secured by Proof of Work mining and the SHA-256 cryptographic algorithm. \n\nWith a fixed supply cap of 21 million coins and programmatic halvings every four years that reduce miner rewards, Bitcoin is designed as a deflationary digital asset often called \"digital gold.\" Its value stems from solving the double-spending problem without trusted intermediaries, creating the first truly scarce digital asset with censorship resistance and permissionless access that no government, corporation, or individual can control.\n\nBitcoin operates as a decentralized peer-to-peer network where transactions are recorded on a public ledger called the blockchain, distributed across thousands of computers globally. Transactions are grouped into blocks added approximately every 10 minutes through mining, where specialized computers compete to solve complex mathematical puzzles. \n\nBitcoin has achieved mainstream adoption through multiple vectors. The January 2024 SEC approval of 11 spot Bitcoin ETFs opened Bitcoin investment to traditional finance participants, and corporations like Strategy (formerly MicroStrategy) are using Bitcoin as a treasury reserve asset to protect against currency debasement, offering MSTR holders amplified exposure to Bitcoin. \n\nThe Bitcoin ecosystem continues to evolve with innovations like Ordinals, which emerged in January 2023 to enable NFT-like functionality directly on Bitcoin, and BRC-20 tokens, an experimental standard for creating fungible tokens using Ordinal inscriptions. BTCFi (Bitcoin Finance) represents emerging financial applications extending beyond Bitcoin's traditional role, with protocols like Babylon allowing Bitcoin holders to stake BTC to secure Proof of Stake chains.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 10; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.github.com/repos/bitcoin/bitcoin · получено 2026-11-03T20:12:50.140059+00:00\nhttps://github.com/bitcoin/bitcoin/blob/master/README.md · получено 2026-11-03T20:12:50.671860+00:00\nhttps://github.com/bitcoin/bitcoin/releases/tag/v32.1 · получено 2026-11-03T20:12:51.190228+00:00\nhttps://api.github.com/repos/bitcoin/bitcoin/git/trees/master?recursive=1 · получено 2026-11-03T20:12:52.285757+00:00\nhttps://api.exchange.coinbase.com/products/BTC-USD/book?level=2 · получено 2026-11-03T20:12:50.137179+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:12:49.631799+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:12:50.236386+00:00\nhttps://www.coincarp.com/currencies/bitcoin/richlist/ · получено 2026-11-03T20:12:51.220203+00:00\nhttps://tokenomist.ai/bitcoin · получено 2026-11-03T20:12:51.299667+00:00\nhttps://ostif.org/wp-content/uploads/2025/11/25-05-2133-REP-bitcoincore-security-assessment-V1.3.pdf · получено 2026-11-03T20:13:05.429702+00:00\nНе удалось прочитать: http://www.bitcoin.org/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://bitcoin.org/bitcoin.pdf · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://mempool.space/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: http://www.bitcoin.org/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://bitcoin.org/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nЦелевой поиск по 1 пробелам: найдено документов 1, ссылок в индексах 0.\nТекстовые критерии уже заполнены по источникам; дополнительные выписки Qwen не понадобились.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Работает публичная платёжная сеть Bitcoin и доступен клиент Bitcoin Core. Проверен каталог выпущенных версий; версия узла конкретного пользователя не проверялась.",
+      "source": "https://bitcoincore.org/en/releases/",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Передача электронных денег между участниками без доверенного центрального посредника; предотвращение двойного расходования через общую историю транзакций и Proof of Work.",
+      "source": "https://bitcoin.org/bitcoin.pdf",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": true,
+      "evidence": "Bitcoin.org описывает использование сети частными лицами и организациями. Это качественное подтверждение; точное число уникальных людей по адресам установить нельзя.",
+      "source": "https://bitcoin.org/en/faq#is-bitcoin-really-used-by-people",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Bitcoin; TVL=4,126,531,014.69 USD. Идентификатор gecko_id=bitcoin. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": true,
+      "evidence": "Майнер получает субсидию блока и комиссии включённых транзакций. Это доход майнеров; у держателя BTC нет автоматически начисляемой доли этих комиссий.",
+      "source": "https://developer.bitcoin.org/devguide/block_chain.html",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Bitcoin: капитализация=1561049671528, FDV=1630503000000.0, база=max supply. Ethereum: капитализация=279665441434, FDV источника=279665441434, обновление=2026-11-03T20:11:55.000Z. BNB: капитализация=91687051938, FDV источника=91687051938, обновление=2026-11-03T20:11:55.000Z. XRP: капитализация=80771110535, FDV источника=127478996389, обновление=2026-11-03T20:11:55.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": true,
+      "evidence": "Создатель известен под псевдонимом Satoshi Nakamoto; личность не установлена. Развитие продолжают независимые участники. История проекта разобрана в объёме открытых источников, персональная проверка всех участников не проводилась.",
+      "source": "https://bitcoin.org/en/faq#who-created-bitcoin",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "В каталоге Bitcoin Core опубликованы выпущенные версии, включая ветки 30.x и 31.x. У Bitcoin нет единого корпоративного roadmap; здесь проверена поставка ПО, а не исполнение обещаний компании.",
+      "source": "https://bitcoincore.org/en/releases/",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "BTC — собственный нативный актив Bitcoin. Поле «токен» в этой универсальной анкете трактуется как наличие собственного актива, а не ERC-20 контракта.",
+      "source": "https://bitcoin.org/en/faq#what-is-bitcoin",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "BTC используется как единица перевода стоимости и для уплаты комиссий транзакций в сети Bitcoin.",
+      "source": "https://bitcoin.org/bitcoin.pdf",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Полезность расчётов и готовность участников принимать BTC создают спрос на актив при ограниченном предложении. Это описание механизма, а не доказательство справедливой цены или обещание роста.",
+      "source": "https://bitcoin.org/en/faq#why-do-bitcoins-have-value",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Ключи позволяют авторизовать расходование соответствующих UTXO. Владение BTC само по себе не означает долю в Bitcoin Core, обязательные дивиденды или корпоративное голосование; это вывод из устройства протокола.",
+      "source": "https://bitcoin.org/bitcoin.pdf ; https://developer.bitcoin.org/devguide/block_chain.html",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=20105365.0; total_supply=20105365.0; max_supply=21000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/bitcoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": true,
+      "evidence": "Субсидия составляет 3.125 BTC за блок после халвинга на высоте 840000. Она уменьшается вдвое каждые 210000 блоков; следующий порог — 1050000. Календарная дата зависит от скорости нахождения блоков. Плановый предел — 21 млн BTC.",
+      "source": "https://bitcoin.org/en/halving",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Разобран механизм первичного распределения: награда добытого блока поступает майнеру. Протокольный механизм отличается от командного/венчурного vesting; новые coinbase-выходы имеют срок созревания. Это не оценка текущей концентрации владельцев.",
+      "source": "https://developer.bitcoin.org/devguide/block_chain.html",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Coinbase-выход можно потратить после созревания в 100 блоков. Это правило высоты цепи, а не календарный cliff инвесторов. Ближайшие объём и дата unlock оставлены пустыми: актуальная очередь coinbase отдельно не рассчитана.",
+      "source": "https://developer.bitcoin.org/devguide/block_chain.html",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "CoinCarp, получено 2026-11-03T20:12:51.220203+00:00: прочитано 100 крупных адресов Bitcoin. 34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo — Binance: 248598 BTC, доля источника 1.18%; 3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6 — Binance: 177342 BTC, доля источника 0.84%; bc1ql49ydapnjafl5t2cp9zqpjwe6pdgmxy98859v2 — Без публичной метки: 140850 BTC, доля источника 0.67%; bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97 — Bitfinex: 130010 BTC, доля источника 0.62%; bc1qjasf9z3h7w3jspkhtgatgpyvvzgpa2wwd2lr0eh5tx44reyn2k7sfc27a4 — Без публичной метки: 96932 BTC, доля источника 0.46%. Это адреса, не независимые владельцы. Биржевые метки относятся к кастодиальному адресу, средства могут принадлежать множеству клиентов. Без публичной метки владелец не установлен. Проценты приведены по базе CoinCarp, не пересчитаны по текущему circulating supply; источник не раскрыл время снимка и общий блок. Точность и актуальность меток независимо не подтверждены.",
+      "source": "https://www.coincarp.com/currencies/bitcoin/richlist/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase BTC-USD, время 2026-11-03T20:12:47.407269533Z: bid=77600.7 USD, ask=77600.7 USD; спред=0.0000%; глубина ±2% от средней цены: bids=24,004,590.28 USD, asks=17,167,590.05 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/BTC-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Bitcoin: капитализация=1561049671528, FDV=1630503000000.0, база=max supply. Ethereum: капитализация=279665441434, FDV источника=279665441434, обновление=2026-11-03T20:11:55.000Z. BNB: капитализация=91687051938, FDV источника=91687051938, обновление=2026-11-03T20:11:55.000Z. XRP: капитализация=80771110535, FDV источника=127478996389, обновление=2026-11-03T20:11:55.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Исходный код Bitcoin Core открыт по лицензии MIT; проект описывает тестирование и review. Не утверждается, что все действующие узлы используют одну версию или что данный профиль выполнил независимый аудит кода.",
+      "source": "https://github.com/bitcoin/bitcoin",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": true,
+      "evidence": "Прочитан PDF-аудит. Аудитор: Quarkslab; год в отчёте: 2025. Область проверки, цитата: «The security assessment focused on a specific scope, the P2P part and on most impactful». Проверка относится только к области и версии, указанным в этом отчёте; не подтверждает аудит всей сети или текущего кода. Статус исправлений следует сверять с разделом findings/remediation отчёта.",
+      "source": "https://ostif.org/wp-content/uploads/2025/11/25-05-2133-REP-bitcoincore-security-assessment-V1.3.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": true,
+      "evidence": "Центрального владельца сети нет; разработчики предлагают изменения, а пользователи выбирают ПО и правила. Это не исключает рисков концентрации майнинга, кастодианов и влияния крупных участников.",
+      "source": "https://bitcoin.org/en/faq#who-controls-the-bitcoin-network",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": true,
+      "evidence": "Проверен официальный реестр уязвимостей Bitcoin Core: в нём разобраны CVE-2018-17144 и сетевой раскол BIP50. История содержит серьёзные ошибки; наличие исправлений не гарантирует отсутствия новых. Полный аудит всех инцидентов не проводился.",
+      "source": "https://bitcoincore.org/en/security-advisories/",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Идентифицирован нативный BTC основной сети Bitcoin. Адрес контракта ERC-20 не применяется. Wrapped BTC и другие активы с названием Bitcoin в профиль не включены.",
+      "source": "https://bitcoin.org/en/faq#what-is-bitcoin",
+      "date": "2026-10-18",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:12:49.490934+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/bitcoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:11:55+00:00.",
+      "source": "https://www.coingecko.com/en/coins/bitcoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "BTC",
+  "network": "Bitcoin mainnet",
+  "contract": "Нативный BTC; адрес контракта не применяется",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 77643,
+    "circulating_supply": 20105365,
+    "total_supply": 20105365,
+    "max_supply": 21000000,
+    "market_cap_usd": 1561049671528,
+    "fdv_usd": null,
+    "volume_24h_usd": 25676752195,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/bitcoin; last_updated=2026-11-03T20:11:55+00:00; vesting: https://tokenomist.ai/bitcoin"
+  }
+}

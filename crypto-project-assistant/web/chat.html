@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Криптоскоп — чат о монете</title>
+  <link rel="stylesheet" href="/chat.css">
+  <script src="/chat.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#message">Перейти к сообщению</a>
+  <div class="chat-app">
+    <aside class="sidebar" id="sidebar" aria-label="Диалоги">
+      <a class="brand" href="/" aria-label="Криптоскоп — основной экран"><span class="brand-mark" aria-hidden="true">к</span>Криптоскоп</a>
+      <button class="new-chat" id="new-chat" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Новый чат<span class="shortcut" aria-hidden="true">＋</span></button>
+      <a class="sidebar-link" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m6 10V5m6 14v-7m4 7H2"/></svg>Анализ проекта<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      <div class="history-label">Ваши диалоги</div>
+      <nav class="history" id="history" aria-label="История чатов"></nav>
+      <p class="history-note" id="history-note">История хранится в этом браузере.</p>
+      <div class="sidebar-footer"><span class="local-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><div><strong>Локальное пространство</strong><span>Модель работает на компьютере</span></div></div>
+    </aside>
+    <button class="sidebar-scrim" id="sidebar-scrim" type="button" aria-label="Закрыть историю" hidden></button>
+    <main class="chat-main" id="chat-main">
+      <header class="topbar">
+        <div class="topbar-brand"><button class="icon-button menu-button" id="menu-button" type="button" aria-label="Открыть историю" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg></button><span>Криптоскоп <span class="topbar-divider">/</span> <span class="topbar-subtitle">Чат</span></span><span class="model-badge">Qwen <span>· локально</span></span></div>
+        <div class="topbar-actions"><a class="back-link" href="/">К анализу <span aria-hidden="true">↗</span></a><button class="icon-button" id="settings-button" type="button" aria-label="Настройки модели"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9m4 0h3M4 17h3m4 0h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button></div>
+      </header>
+      <section class="coin-panel" aria-label="Монета для разговора">
+        <form class="coin-form" id="coin-form"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="coin-query">Название или тикер монеты</label><input id="coin-query" maxlength="200" required placeholder="Выберите монету: Bitcoin, BTC, Ethereum…" autocomplete="off"><button id="coin-submit" type="submit">Загрузить <span aria-hidden="true">↵</span></button></form>
+        <div class="coin-status-row"><p id="coin-status" role="status">Выберите монету, чтобы начать разговор.</p><button class="text-button" id="coin-cancel" type="button" hidden>Отменить</button></div>
+        <div class="coin-choices" id="coin-choices"></div>
+      </section>
+      <div class="conversation-scroll" id="conversation-scroll">
+        <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+          <div class="welcome-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 6v36M6 24h36M11 11l26 26M11 37l26-26"/><circle cx="24" cy="24" r="10"/></svg></div>
+          <div class="welcome-eyebrow">Монета. Факты. Понятный ответ.</div>
+          <h1 id="welcome-title">О какой монете поговорим?</h1>
+          <p id="welcome-copy">Разберём проект, токеномику и риски.<br>Выберите монету — и задавайте вопросы своими словами.</p>
+          <div class="quick-coins" aria-label="Быстрый выбор монеты"><button type="button" data-coin="BTC"><span class="coin-token bitcoin" aria-hidden="true">₿</span>Bitcoin<span>BTC</span></button><button type="button" data-coin="ETH"><span class="coin-token ethereum" aria-hidden="true">Ξ</span>Ethereum<span>ETH</span></button><button type="button" data-coin="SOL"><span class="coin-token solana" aria-hidden="true">≋</span>Solana<span>SOL</span></button></div>
+          <div class="suggestions" aria-label="Примеры вопросов">
+            <button type="button" data-question="Расскажи, что это за проект и зачем нужна эта монета."><span aria-hidden="true">◈</span><strong>Что это за проект?</strong><small>Идея, продукт и роль монеты</small></button>
+            <button type="button" data-question="Объясни токеномику: предложение, эмиссию и разблокировки."><span aria-hidden="true">◎</span><strong>Как устроена токеномика?</strong><small>Предложение и разблокировки</small></button>
+            <button type="button" data-question="Какие риски и вопросы безопасности нужно проверить?"><span aria-hidden="true">◇</span><strong>На что обратить внимание?</strong><small>Риски, аудит и неизвестные факты</small></button>
+            <button type="button" data-question="Какая цена, капитализация и объём торгов? Укажи дату данных."><span aria-hidden="true">↗</span><strong>Что известно о рынке?</strong><small>Цена, капитализация и объём</small></button>
+          </div>
+        </section>
+        <div class="messages" id="messages" role="log" aria-label="Сообщения чата" aria-live="polite" aria-relevant="additions text"></div>
+      </div>
+      <div class="composer-area">
+        <div class="chat-error" id="chat-error" role="alert" hidden></div>
+        <form class="composer" id="message-form">
+          <label class="sr-only" for="message">Сообщение Криптоскопу</label><textarea id="message" rows="1" maxlength="1200" placeholder="Спросите о монете…" aria-describedby="composer-note"></textarea>
+          <div class="composer-toolbar"><button class="context-button" id="context-button" type="button" aria-haspopup="dialog" aria-controls="coin-picker"><span aria-hidden="true">◉</span><span id="context-label">Выбрать монету</span></button><div class="composer-actions"><span class="key-hint">Shift + Enter — новая строка</span><button class="send-button" id="send-button" type="submit" aria-label="Отправить сообщение" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-5 5 5-5 5 5"/></svg></button><button class="send-button stop-button" id="stop-button" type="button" aria-label="Остановить ответ" hidden><span aria-hidden="true"></span></button></div></div>
+        </form>
+        <p class="composer-note" id="composer-note">Ответы Qwen могут содержать ошибки. Проверяйте источники и дату рыночного снимка.</p>
+      </div>
+    </main>
+  </div>
+  <dialog class="settings-dialog coin-picker" id="coin-picker" aria-labelledby="coin-picker-title" aria-describedby="coin-picker-help">
+    <form id="coin-picker-form">
+      <div class="settings-heading"><h2 id="coin-picker-title">Выберите монету</h2><button class="icon-button" id="coin-picker-close" type="button" aria-label="Закрыть выбор монеты">×</button></div>
+      <p id="coin-picker-help">Найдите монету по названию или тикеру. На сбор её данных и источников нужно время.</p>
+      <label for="coin-picker-query">Название или тикер</label><input id="coin-picker-query" required maxlength="200" placeholder="Например, Bitcoin или BTC" autocomplete="off" autofocus>
+      <div class="quick-coins" aria-label="Популярные монеты"><button type="button" data-coin="BTC"><span class="coin-token bitcoin" aria-hidden="true">₿</span>Bitcoin<span>BTC</span></button><button type="button" data-coin="ETH"><span class="coin-token ethereum" aria-hidden="true">Ξ</span>Ethereum<span>ETH</span></button><button type="button" data-coin="SOL"><span class="coin-token solana" aria-hidden="true">≋</span>Solana<span>SOL</span></button></div>
+      <div class="coin-picker-loading" id="coin-picker-loading" role="status" hidden><span class="coin-picker-spinner" aria-hidden="true"></span><div><strong>Загружаю данные о монете</strong><p>Собираю рыночный снимок и открытые источники. Это может занять до трёх минут. Пожалуйста, подождите.</p></div></div>
+      <p class="coin-picker-feedback" id="coin-picker-status" role="status" hidden></p>
+      <div class="coin-choices" id="coin-picker-choices"></div>
+      <div class="settings-actions"><button class="secondary-button" id="coin-picker-cancel" type="button" hidden>Отменить загрузку</button><button class="dark-button" id="coin-picker-submit" type="submit">Выбрать и загрузить</button></div>
+    </form>
+  </dialog>
+  <dialog class="settings-dialog" id="settings-dialog" aria-labelledby="settings-title">
+    <form id="settings-form"><div class="settings-heading"><h2 id="settings-title">Локальная модель</h2><button class="icon-button" id="settings-close" type="button" aria-label="Закрыть настройки">×</button></div><p>Настройки Qwen общие с экраном анализа.</p>
+      <label class="settings-switch"><input id="model-enabled" type="checkbox">Использовать локальную модель</label>
+      <label for="model-url">Адрес llama-server</label><input id="model-url" type="url" required maxlength="250" value="http://127.0.0.1:8081">
+      <label for="model-name">Имя модели</label><input id="model-name" maxlength="250" placeholder="Определяется автоматически">
+      <label for="model-timeout">Ожидание ответа, секунды</label><input id="model-timeout" type="number" min="5" max="300" required value="120">
+      <p class="settings-status" id="settings-status" role="status"></p><div class="settings-actions"><button class="secondary-button" id="model-check" type="button">Проверить соединение</button><button class="dark-button" id="model-save" type="submit">Сохранить</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

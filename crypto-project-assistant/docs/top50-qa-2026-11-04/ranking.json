@@ -1,0 +1,357 @@
+{
+  "checked_on": "2026-11-04",
+  "timezone": "Asia/Almaty",
+  "source": "https://www.coingecko.com/",
+  "coins": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "id": "bitcoin",
+      "market_cap_usd": "$1,562,119,555,421"
+    },
+    {
+      "rank": 2,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "id": "ethereum",
+      "market_cap_usd": "$279,005,001,030"
+    },
+    {
+      "rank": 3,
+      "name": "Tether",
+      "symbol": "USDT",
+      "id": "tether",
+      "market_cap_usd": "$178,955,940,327"
+    },
+    {
+      "rank": 4,
+      "name": "BNB",
+      "symbol": "BNB",
+      "id": "bnb",
+      "market_cap_usd": "$91,795,144,944"
+    },
+    {
+      "rank": 5,
+      "name": "XRP",
+      "symbol": "XRP",
+      "id": "xrp",
+      "market_cap_usd": "$80,759,727,644"
+    },
+    {
+      "rank": 6,
+      "name": "USDC",
+      "symbol": "USDC",
+      "id": "usdc",
+      "market_cap_usd": "$70,779,157,488"
+    },
+    {
+      "rank": 7,
+      "name": "Solana",
+      "symbol": "SOL",
+      "id": "solana",
+      "market_cap_usd": "$55,080,217,708"
+    },
+    {
+      "rank": 8,
+      "name": "TRON",
+      "symbol": "TRX",
+      "id": "tron",
+      "market_cap_usd": "$30,746,222,268"
+    },
+    {
+      "rank": 9,
+      "name": "Figure Heloc",
+      "symbol": "FIGR_HELOC",
+      "id": "figure-heloc",
+      "market_cap_usd": "$27,077,130,517"
+    },
+    {
+      "rank": 10,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "id": "zcash",
+      "market_cap_usd": "$20,580,169,391"
+    },
+    {
+      "rank": 11,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "id": "hyperliquid",
+      "market_cap_usd": "$20,382,295,707"
+    },
+    {
+      "rank": 12,
+      "name": "Monero",
+      "symbol": "XMR",
+      "id": "monero",
+      "market_cap_usd": "$11,872,531,038"
+    },
+    {
+      "rank": 13,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "id": "dogecoin",
+      "market_cap_usd": "$11,749,133,239"
+    },
+    {
+      "rank": 14,
+      "name": "USDS",
+      "symbol": "USDS",
+      "id": "usds",
+      "market_cap_usd": "$9,615,725,561"
+    },
+    {
+      "rank": 15,
+      "name": "WhiteBIT Coin",
+      "symbol": "WBT",
+      "id": "whitebit",
+      "market_cap_usd": "$8,861,213,620"
+    },
+    {
+      "rank": 16,
+      "name": "LEO Token",
+      "symbol": "LEO",
+      "id": "leo-token",
+      "market_cap_usd": "$8,525,476,751"
+    },
+    {
+      "rank": 17,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "id": "chainlink",
+      "market_cap_usd": "$8,484,369,149"
+    },
+    {
+      "rank": 18,
+      "name": "Cardano",
+      "symbol": "ADA",
+      "id": "cardano",
+      "market_cap_usd": "$7,139,543,180"
+    },
+    {
+      "rank": 19,
+      "name": "Stellar",
+      "symbol": "XLM",
+      "id": "stellar",
+      "market_cap_usd": "$5,745,382,827"
+    },
+    {
+      "rank": 20,
+      "name": "Bitcoin Cash",
+      "symbol": "BCH",
+      "id": "bitcoin-cash",
+      "market_cap_usd": "$5,533,002,829"
+    },
+    {
+      "rank": 21,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "id": "near",
+      "market_cap_usd": "$5,027,181,632"
+    },
+    {
+      "rank": 22,
+      "name": "Ethena USDe",
+      "symbol": "USDE",
+      "id": "ethena-usde",
+      "market_cap_usd": "$4,517,248,436"
+    },
+    {
+      "rank": 23,
+      "name": "Dai",
+      "symbol": "DAI",
+      "id": "dai",
+      "market_cap_usd": "$4,517,089,588"
+    },
+    {
+      "rank": 24,
+      "name": "Rain",
+      "symbol": "RAIN",
+      "id": "rain",
+      "market_cap_usd": "$4,376,321,565"
+    },
+    {
+      "rank": 25,
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "id": "uniswap",
+      "market_cap_usd": "$4,373,562,566"
+    },
+    {
+      "rank": 26,
+      "name": "Litecoin",
+      "symbol": "LTC",
+      "id": "litecoin",
+      "market_cap_usd": "$4,219,011,031"
+    },
+    {
+      "rank": 27,
+      "name": "Canton",
+      "symbol": "CC",
+      "id": "canton",
+      "market_cap_usd": "$3,830,248,773"
+    },
+    {
+      "rank": 28,
+      "name": "Avalanche",
+      "symbol": "AVAX",
+      "id": "avalanche",
+      "market_cap_usd": "$3,785,522,649"
+    },
+    {
+      "rank": 29,
+      "name": "USD1",
+      "symbol": "USD1",
+      "id": "usd1-wlfi",
+      "market_cap_usd": "$3,783,807,520"
+    },
+    {
+      "rank": 30,
+      "name": "Sui",
+      "symbol": "SUI",
+      "id": "sui",
+      "market_cap_usd": "$3,703,921,469"
+    },
+    {
+      "rank": 31,
+      "name": "Gram (prev. Toncoin)",
+      "symbol": "GRAM",
+      "id": "gram",
+      "market_cap_usd": "$3,329,783,815"
+    },
+    {
+      "rank": 32,
+      "name": "Tether Gold",
+      "symbol": "XAUT",
+      "id": "tether-gold",
+      "market_cap_usd": "$3,167,200,854"
+    },
+    {
+      "rank": 33,
+      "name": "Hedera",
+      "symbol": "HBAR",
+      "id": "hedera",
+      "market_cap_usd": "$3,073,057,016"
+    },
+    {
+      "rank": 34,
+      "name": "Global Dollar",
+      "symbol": "USDG",
+      "id": "global-dollar",
+      "market_cap_usd": "$2,860,842,624"
+    },
+    {
+      "rank": 35,
+      "name": "Quant",
+      "symbol": "QNT",
+      "id": "quant",
+      "market_cap_usd": "$2,785,234,589"
+    },
+    {
+      "rank": 36,
+      "name": "Shiba Inu",
+      "symbol": "SHIB",
+      "id": "shiba-inu",
+      "market_cap_usd": "$2,721,434,291"
+    },
+    {
+      "rank": 37,
+      "name": "PayPal USD",
+      "symbol": "PYUSD",
+      "id": "paypal-usd",
+      "market_cap_usd": "$2,698,155,647"
+    },
+    {
+      "rank": 38,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "id": "bittensor",
+      "market_cap_usd": "$2,641,041,758"
+    },
+    {
+      "rank": 39,
+      "name": "Ripple USD",
+      "symbol": "RLUSD",
+      "id": "ripple-usd",
+      "market_cap_usd": "$2,581,734,075"
+    },
+    {
+      "rank": 40,
+      "name": "Cronos",
+      "symbol": "CRO",
+      "id": "cronos",
+      "market_cap_usd": "$2,556,799,574"
+    },
+    {
+      "rank": 41,
+      "name": "Ondo US Dollar Yield",
+      "symbol": "USDY",
+      "id": "ondo-us-dollar-yield",
+      "market_cap_usd": "$2,392,337,524"
+    },
+    {
+      "rank": 42,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "id": "ethena",
+      "market_cap_usd": "$2,316,359,339"
+    },
+    {
+      "rank": 43,
+      "name": "OKB",
+      "symbol": "OKB",
+      "id": "okb",
+      "market_cap_usd": "$2,249,146,550"
+    },
+    {
+      "rank": 44,
+      "name": "Circle USYC",
+      "symbol": "USYC",
+      "id": "hashnote-usyc",
+      "market_cap_usd": "$2,241,762,364"
+    },
+    {
+      "rank": 45,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "id": "pepe",
+      "market_cap_usd": "$2,033,266,436"
+    },
+    {
+      "rank": 46,
+      "name": "BlackRock USD Institutional Digital Liquidity Fund",
+      "symbol": "BUIDL",
+      "id": "blackrock-usd-institutional-digital-liquidity-fund",
+      "market_cap_usd": "$2,017,456,774"
+    },
+    {
+      "rank": 47,
+      "name": "MemeCore",
+      "symbol": "M",
+      "id": "memecore",
+      "market_cap_usd": "$1,984,030,313"
+    },
+    {
+      "rank": 48,
+      "name": "Aave",
+      "symbol": "AAVE",
+      "id": "aave",
+      "market_cap_usd": "$1,967,450,595"
+    },
+    {
+      "rank": 49,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "id": "pump-fun",
+      "market_cap_usd": "$1,954,300,599"
+    },
+    {
+      "rank": 50,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "id": "ondo",
+      "market_cap_usd": "$1,894,740,941"
+    }
+  ]
+}

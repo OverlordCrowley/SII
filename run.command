@@ -10,7 +10,12 @@ else
     python_bin=python3
 fi
 
-"$python_bin" -m project_assistant "$@" || {
+# С аргументами это обычная команда: код возврата отдаём как есть, без ожидания Enter.
+if [ "$#" -gt 0 ]; then
+    exec "$python_bin" -m project_assistant "$@"
+fi
+
+"$python_bin" -m project_assistant || {
     status=$?
     printf '\nНе удалось запустить приложение. Проверьте сообщение выше.\nНажмите Enter, чтобы закрыть окно.'
     read -r answer || true

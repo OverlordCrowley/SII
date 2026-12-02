@@ -1,0 +1,207 @@
+{
+  "name": "LEO Token",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/leo-token\nРыночное обновление: 2026-11-03T20:38:50+00:00\nОфициальный сайт по данным агрегатора: https://www.bitfinex.com/\n\nОписание источника (требует проверки):\n\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 38; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=exchange-based-tokens&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:39:33.597288+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x2af5d2ad76741191d15dfe7bf6ac92d4bd912ca3/holders · получено 2026-11-03T20:39:33.947185+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0x2af5d2ad76741191d15dfe7bf6ac92d4bd912ca3 · получено 2026-11-03T20:39:33.947185+00:00\nhttps://tokenomist.ai/leo-token · получено 2026-11-03T20:39:34.941594+00:00\nhttps://www.bitfinex.com/ · получено 2026-11-03T20:39:33.444297+00:00\nhttps://www.bitfinex.com/wp-2019-05.pdf · получено 2026-11-03T20:39:34.020042+00:00\nhttps://docs.bitfinex.com/docs/introduction · получено 2026-11-03T20:39:35.479126+00:00\nhttps://www.bitfinex.com/fees/ · получено 2026-11-03T20:39:35.026262+00:00\nhttps://www.bitfinex.com/legal/token-terms/rrt/ · получено 2026-11-03T20:39:35.015375+00:00\nhttps://www.bitfinex.com/stats/ · получено 2026-11-03T20:39:35.034617+00:00\nhttps://docs.bitfinex.com/docs/open-source-libraries · получено 2026-11-03T20:39:36.775073+00:00\nhttps://docs.bitfinex.com/docs/flag-values · получено 2026-11-03T20:39:36.729997+00:00\nhttps://docs.bitfinex.com/recipes · получено 2026-11-03T20:39:36.331175+00:00\nhttps://docs.bitfinex.com/reference/rest-public-platform-status · получено 2026-11-03T20:39:39.158603+00:00\nhttps://docs.bitfinex.com/docs/ws-reading-the-documentation · получено 2026-11-03T20:39:46.749274+00:00\nhttps://docs.bitfinex.com/reference/lnx-invoice-payments · получено 2026-11-03T20:39:47.440511+00:00\nhttps://docs.bitfinex.com/reference/lnx-invoice-payments.md · получено 2026-11-03T20:39:46.375771+00:00\nhttps://docs.bitfinex.com/reference/rest-public-stats.md · получено 2026-11-03T20:39:46.313799+00:00\nhttps://www.bitfinex.com/zero-fee-trading/ · получено 2026-11-03T20:39:46.035937+00:00\nhttps://www.bitfinex.com/about/ · получено 2026-11-03T20:39:46.071754+00:00\nhttps://docs.bitfinex.com/reference/otc-orders-history · получено 2026-11-03T20:39:47.416715+00:00\nhttps://staking.bitfinex.com/ · получено 2026-11-03T20:39:46.403220+00:00\nhttps://www.bitfinex.com/securities/fees/ · получено 2026-11-03T20:39:46.566825+00:00\nhttps://www.bitfinex.com/post/alternative-tokenised-bond-issuances-recommence-on-bitfinex-securities/1172/ · получено 2026-11-03T20:39:46.620665+00:00\nhttps://docs.bitfinex.com/reference/rest-auth-audit-hist · получено 2026-11-03T20:39:47.830753+00:00\nhttps://www.bitfinex.com/security-policy/ · получено 2026-11-03T20:39:46.881423+00:00\nhttps://docs.bitfinex.com/docs/rest-reading-the-api-documentation · получено 2026-11-03T20:39:49.120097+00:00\nhttps://docs.bitfinex.com/reference/thalex-free-transfer-count.md · получено 2026-11-03T20:39:48.717351+00:00\nhttps://www.bitfinex.com/securities/about/ · получено 2026-11-03T20:39:48.500224+00:00\nhttps://docs.bitfinex.com/reference/rest-auth-logins-hist · получено 2026-11-03T20:39:49.159088+00:00\nhttps://docs.bitfinex.com/reference/rest-auth-alert-set.md · получено 2026-11-03T20:39:49.260369+00:00\nhttps://www.bitfinex.com/securities/post/bitfinex-securities-launches-in-el-salvador-with-healthy-issuance-pipeline/1003/ · получено 2026-11-03T20:39:48.882208+00:00\nhttps://www.bitfinex.com/bitcoin-halving/ · получено 2026-11-03T20:39:49.185675+00:00\nhttps://docs.bitfinex.com/reference/rest-auth-audit-hist.md · получено 2026-11-03T20:39:49.598449+00:00\nhttps://www.bitfinex.com/account-security/ · получено 2026-11-03T20:39:49.813185+00:00\nhttps://www.bitfinex.com/bitcoin.pdf · получено 2026-11-03T20:39:50.791831+00:00\nhttps://docs.bitfinex.com/reference/rest-public-funding-stats · получено 2026-11-03T20:39:51.081338+00:00\nhttps://www.bitfinex.com/securities/post/bitfinex-securities-announces-zero-fees-for-trading/1164/ · получено 2026-11-03T20:39:50.219831+00:00\nНе удалось прочитать: https://eosflare.io/account/bitfinexleo1 · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://docs.bitfinex.com/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\nНе удалось прочитать: https://www.bitfinex.com/halving/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://www.bitfinex.com/post/bitfinex-supports-the-zcash-(zec)-ironwood-network-upgrade/1190/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nliquidity: дополнительные данные недоступны (Не удалось прочитать публичный источник по HTTP(S).; Не удалось прочитать публичный источник по HTTP(S).).\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\nЦелевой поиск по 17 пробелам: найдено документов 24, ссылок в индексах 306.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Reading the Documentation (WS)\nFor AI agents: the docs index is at https://docs.bitfinex.com/llms.txt.\nReading the Documentation (WS)\nFor AI agents: the docs index is at https://docs.bitfinex.com/llms.txt.\nAppend .md to any documentation page URL to get its markdown version.».",
+      "source": "https://docs.bitfinex.com/docs/ws-reading-the-documentation",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Описана решаемая проблема» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «A purely peer-to-peer version of  electronic cash would allow online\npayments to be sent directly from one party to another without going through a\nA purely peer-to-peer version of  electronic cash would allow online\npayments to be sent directly from one party to another without going through a\nfinancial institution.\nWe propose a solution to the double-spending problem using a peer-to-peer network.\nIntroduction\nCommerce on the Internet has come to rely almost exclusively on financial institution».",
+      "source": "https://www.bitfinex.com/bitcoin.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Users are eligible for two free deposits every 24 hours.\nUsers are eligible for two free deposits every 24 hours.\",\nUsers are eligible for two free deposits every 24 hours.\",\n\"operationId\": \"thalex-free-transfer-count\",\nUsers are eligible for two free deposits every 24 hours.\",\n\"operationId\": \"thalex-free-transfer-count\",\n\"requestBody\": {».",
+      "source": "https://docs.bitfinex.com/reference/thalex-free-transfer-count.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «# Stats\nThe Stats endpoint provides various statistics on a specified trading pair or funding currency.\nThe Stats endpoint provides various statistics on a specified trading pair or funding currency.\n\"get\": {\n\"summary\": \"Stats\",\n\"description\": \"The Stats endpoint provides various statistics on a specified trading pair or funding currency.\n\"summary\": \"Stats\",\n\"description\": \"The Stats endpoint provides various statistics on a specified trading pair or funding currency.».",
+      "source": "https://docs.bitfinex.com/reference/rest-public-stats.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Bitfinex has a variety of alternative revenue streams beyond trading fees, and these will remain in place to keep the exchange sustainable.\nBitfinex | Zero Trading Fees for Every Customer\nBitfinex | Zero Trading Fees for Every Customer\nZero Trading Fees\nBitfinex | Zero Trading Fees for Every Customer\nZero Trading Fees\nBitfinex is the first major exchange to remove trading fees entirely on spot, margin, derivatives, securities, and OTC.».",
+      "source": "https://www.bitfinex.com/zero-fee-trading/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Exchange-based Tokens; дата 2026-11-03; все денежные значения в USD. LEO Token: капитализация=8526806434, FDV=9133170202.08, база=total supply. BNB: капитализация=91829597075, FDV источника=91829597075, обновление=2026-11-03T20:38:50.000Z. Hyperliquid: капитализация=20422707099, FDV источника=81171404800, обновление=2026-11-03T20:38:50.000Z. WhiteBIT Coin: капитализация=8865275818, FDV источника=21904527493, обновление=2026-11-03T20:38:50.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=exchange-based-tokens&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Trust\nTrust\nTo be fully in control you must have trust in your foundation.\nTrust\nTo be fully in control you must have trust in your foundation.\nTo be fully in control you must have trust in your foundation.».",
+      "source": "https://www.bitfinex.com/about/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «OTC Orders History\nFor AI agents: the docs index is at https://docs.bitfinex.com/llms.txt.».",
+      "source": "https://docs.bitfinex.com/reference/otc-orders-history",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив LEO.",
+      "source": "https://www.coingecko.com/en/coins/leo-token",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Staking rewards can be as high as 6%* per year for supported Digital Tokens.\n1\nPick a digital token to stake\nBrowse our list of staking supported digital tokens below and pick which ones best suit you.\nPick a digital token to stake\nBrowse our list of staking supported digital tokens below and pick which ones best suit you.\nBrowse our list of staking supported digital tokens below and pick which ones best suit you.».",
+      "source": "https://staking.bitfinex.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Bitfinex Securities | Fees Schedule\nBitfinex Securities | Fees Schedule\nFEES\nBitfinex Securities | Fees Schedule\nFEES\nORDER EXECUTION\nFEES\nORDER EXECUTION\nMAKER FEESTAKER FEES».",
+      "source": "https://www.bitfinex.com/securities/fees/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Права держателя описаны» недостаточно подтверждений.",
+      "source": "https://www.bitfinex.com/wp-2019-05.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Предложение токена раскрыто» недостаточно подтверждений.",
+      "source": "https://www.bitfinex.com/post/alternative-tokenised-bond-issuances-recommence-on-bitfinex-securities/1172/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Bitfinex Bitcoin Halving Page\nBitcoin halving countdown\nBitfinex Bitcoin Halving Page\nBitcoin halving countdown\n553\nBitcoin halving countdown\n553\nDays\n04\nSecs\nExpected halving date:».",
+      "source": "https://www.bitfinex.com/bitcoin-halving/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:28:00+00:00. Распределение: «The LEO Token allocation includes Private Sale at 100.00%.». Описание vesting: «LEO Token followed a vesting schedule with allocations to the Private Sale. Most allocations were released through a cliff mechanism. The unlock schedule ended in 2019.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/leo-token",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:28:00+00:00. Статус планового vesting, цитата: «LEO Token is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/leo-token",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T20:39:33.947185+00:00: рассмотрено 50 крупных адресов LEO Token. 0xC61b9BB3A7a0767E3179713f3A5c7a9aeDCE193C — Bitfinex: Cold Wallet (контракт): 98.1818%; 0x742d35Cc6634C0532925a3b844Bc454e4438f44e — Bitfinex: Hot Wallet (адрес): 1.4666%; 0xf9b35626AE6A1940F4310145B28b2F72e4098057 — Без публичной метки (адрес): 0.0856%; 0x77134cbC06cB00b66F4c7e623D5fdBF6777635EC — Bitfinex: Hot Wallet (адрес): 0.0804%; 0xE623A583888e9796eA0F3629dA15665CB1Cef0d2 — Без публичной метки (адрес): 0.0530%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x2af5d2ad76741191d15dfe7bf6ac92d4bd912ca3/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Ликвидность исследована» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Built for Liquidity and Performance\nBuilt for Liquidity and Performance\nLive market activity, precise execution and professional trading tools on Bitfinex.».",
+      "source": "https://www.bitfinex.com/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Exchange-based Tokens; дата 2026-11-03; все денежные значения в USD. LEO Token: капитализация=8526806434, FDV=9133170202.08, база=total supply. BNB: капитализация=91829597075, FDV источника=91829597075, обновление=2026-11-03T20:38:50.000Z. Hyperliquid: капитализация=20422707099, FDV источника=81171404800, обновление=2026-11-03T20:38:50.000Z. WhiteBIT Coin: капитализация=8865275818, FDV источника=21904527493, обновление=2026-11-03T20:38:50.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=exchange-based-tokens&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «original\nopen-source\nrepository\nopen-source\nrepository\nwith new code submissions.\nopen-source\ndevelopment\nwithin the cryptocurrency space.\nrepository\nwith new code submissions.».",
+      "source": "https://www.bitfinex.com/wp-2019-05.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «],\n\"paths\": {\n\"/auth/r/audit/hist\": {\n\"paths\": {\n\"/auth/r/audit/hist\": {\n\"paths\": {\n\"/auth/r/audit/hist\": {\n\"post\": {\n\"/auth/r/audit/hist\": {\n\"post\": {».",
+      "source": "https://docs.bitfinex.com/reference/rest-auth-audit-hist.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «Права администраторов разобраны» недостаточно подтверждений.",
+      "source": "https://www.bitfinex.com/wp-2019-05.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (38). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Bitfinex | Security\nTake control\nBitfinex | Security\nTake control\nTrade with confidence\nTake control\nTrade with confidence\nAt Bitfinex, your security is our priority-because true financial freedom starts with trust.\nTrade with confidence\nAt Bitfinex, your security is our priority-because true financial freedom starts with trust.».",
+      "source": "https://www.bitfinex.com/security-policy/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0x2af5d2ad76741191d15dfe7bf6ac92d4bd912ca3 в сети ethereum, тип ERC-20 и тикер leo совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0x2af5d2ad76741191d15dfe7bf6ac92d4bd912ca3",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:39:33.027495+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/leo-token",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:38:50+00:00.",
+      "source": "https://www.coingecko.com/en/coins/leo-token",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "LEO",
+  "network": "ethereum, sora",
+  "contract": "ethereum: 0x2af5d2ad76741191d15dfe7bf6ac92d4bd912ca3; sora: 0x009e199267a6a2c8ae075bb8d4c40ee8d05c1b769085ee59ce98e50c2b2d8756",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 9.27,
+    "circulating_supply": 919857851.9,
+    "total_supply": 985239504,
+    "max_supply": null,
+    "market_cap_usd": 8526806434,
+    "fdv_usd": null,
+    "volume_24h_usd": 237095,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/leo-token; last_updated=2026-11-03T20:38:50+00:00; vesting: https://tokenomist.ai/leo-token"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "name": "Ondo",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/ondo-finance\nРыночное обновление: 2026-11-03T21:20:56+00:00\nОфициальный сайт по данным агрегатора: https://ondo.foundation/\n\nОписание источника (требует проверки):\nThe Ondo Foundation was founded in 2022 as an independently governed and nonprofit Cayman Islands Foundation Company with no beneficial owners. The Ondo Foundation assisted in the launch of the Ondo DAO, which deployed and currently governs Flux Finance, the first lending protocol supporting tokenized securities as collateral.\n\nONDO token holders are entrusted with shaping the future of the Ondo DAO so that it continues to pursue its mission to democratize access to institutional-grade finance. The Ondo DAO gives ONDO holders specific rights pertaining to Flux Finance, which is currently governed by the Ondo DAO.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 48; локальных выписок с проверенными цитатами: 1.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.github.com/repos/ondoprotocol/ondo-v1 · получено 2026-11-03T21:21:33.648812+00:00\nhttps://github.com/ondoprotocol/ondo-v1/blob/main/README.md · получено 2026-11-03T21:21:34.270683+00:00\nhttps://api.github.com/repos/ondoprotocol/ondo-v1/git/trees/main?recursive=1 · получено 2026-11-03T21:21:35.541466+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=rwa-protocol&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T21:21:33.038258+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3/holders · получено 2026-11-03T21:21:33.650566+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3 · получено 2026-11-03T21:21:33.650566+00:00\nhttps://tokenomist.ai/ondo-finance · получено 2026-11-03T21:21:38.273937+00:00\nhttps://ondo.finance/ · получено 2026-11-03T21:21:33.698329+00:00\nhttps://blog.ondo.foundation/unlocking-ondo-a-proposal-from-the-ondo-foundation/ · получено 2026-11-03T21:21:33.224174+00:00\nhttps://etherscan.io/address/0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3 · получено 2026-11-03T21:21:33.933873+00:00\nhttps://docs.ondo.finance/trust-and-security · получено 2026-11-03T21:21:38.700370+00:00\nhttps://docs.fluxfinance.com/?ref=blog.ondo.foundation · получено 2026-11-03T21:21:38.523390+00:00\nhttps://docs.ondo.finance/ · получено 2026-11-03T21:21:38.729471+00:00\nhttps://docs.ondo.finance/legal/privacy-policy · получено 2026-11-03T21:21:38.821942+00:00\nhttps://docs.ondo.finance/ondo-stocks/fees-and-taxes · получено 2026-11-03T21:21:39.571225+00:00\nhttps://docs.fluxfinance.com/governance · получено 2026-11-03T21:21:39.337239+00:00\nhttps://docs.ondo.finance/intelligent-portfolios/comparison · получено 2026-11-03T21:21:39.478009+00:00\nhttps://docs.ondo.finance/ondo-stocks/trust-and-transparency · получено 2026-11-03T21:21:39.444907+00:00\nhttps://docs.ondo.finance/qualified-access-products/ousg/overview · получено 2026-11-03T21:21:50.419969+00:00\nhttps://docs.fluxfinance.com/ · получено 2026-11-03T21:21:50.195067+00:00\nhttps://ondo.finance/blog/case-study-bringing-utility-to-payments-with-usdy · получено 2026-11-03T21:21:50.307100+00:00\nhttps://ondo.finance/blog/ondo-tokenized-stocks-surpass-one-billion-tvl · получено 2026-11-03T21:21:50.309800+00:00\nhttps://docs.ondo.finance/ondo-stocks/fees-and-taxes.md · получено 2026-11-03T21:21:50.231815+00:00\nhttps://ondo.finance/team · получено 2026-11-03T21:21:50.495671+00:00\nhttps://ondo.finance/blog/tokenized-securities-roadmap · получено 2026-11-03T21:21:50.743493+00:00\nhttps://docs.ondo.finance/intelligent-portfolios/fees-taxes.md · получено 2026-11-03T21:21:50.637770+00:00\nhttps://docs.ondo.finance/intelligent-portfolios/fees-taxes · получено 2026-11-03T21:21:50.948729+00:00\nhttps://ondo.finance/blog/call-for-transparency-sec · получено 2026-11-03T21:21:51.105988+00:00\nhttps://ondo.finance/blog/the-limits-of-liquidity-mining · получено 2026-11-03T21:21:50.993789+00:00\nhttps://docs.ondo.finance/audits · получено 2026-11-03T21:21:51.173698+00:00\nhttps://ondo.finance/blog/ondo-finance-admin-actions · получено 2026-11-03T21:21:51.277106+00:00\nhttps://docs.ondo.finance/trust-and-security.md · получено 2026-11-03T21:21:51.200225+00:00\nhttps://docs-v2-git-prod-ondo-docs.vercel.app/pdf/GM-LimitOrder-Protocol-Cantina-12-02-2025.pdf · получено 2026-11-03T21:21:52.044592+00:00\nhttps://ondo.finance/blog/rwas-you-can-use-for-payments · получено 2026-11-03T21:21:51.985072+00:00\nhttps://ondo.finance/blog/defi-adoption-of-ondo-tokenized-stocks-live · получено 2026-11-03T21:21:52.155942+00:00\nhttps://ondo.finance/blog/aptos-hits-1b-stablecoin-tvl-next-stop-yieldcoins · получено 2026-11-03T21:21:52.139390+00:00\nhttps://docs.ondo.finance/qualified-access-products/ousg/fees-and-taxes · получено 2026-11-03T21:21:52.059627+00:00\nhttps://ondo.finance/blog/ondo-finance-expands-risk-and-compliance-team-adding-additional-goldman-alum · получено 2026-11-03T21:21:52.082131+00:00\nhttps://docs.ondo.finance/api-reference/assets/get-dividend-information-for-an-asset.md · получено 2026-11-03T21:21:52.439889+00:00\nhttps://docs.ondo.foundation/ondo-token · получено 2026-11-03T21:21:52.641171+00:00\nhttps://ondo.finance/blog/aggregation-theory-value-capture-in-defi · получено 2026-11-03T21:21:52.629839+00:00\nhttps://docs.ondo.finance/ondo-stocks/trust-and-transparency.md · получено 2026-11-03T21:21:52.593834+00:00\nhttps://docs.ondo.finance/private-markets/faq-note-redemption.md · получено 2026-11-03T21:21:52.640387+00:00\nhttps://docs-v2-git-prod-ondo-docs.vercel.app/pdf/GM-Solana-FYEO-11-05-2025.pdf · получено 2026-11-03T21:21:53.192513+00:00\nhttps://docs.ondo.finance/private-markets/faq-holding-control · получено 2026-11-03T21:21:53.041566+00:00\nhttps://docs.fluxfinance.com/trust-and-security · получено 2026-11-03T21:21:52.985783+00:00\nhttps://docs-v2-git-prod-ondo-docs.vercel.app/pdf/GM-LimitOrder-Protocol-Cantina-01-30-2026.pdf · получено 2026-11-03T21:21:54.337525+00:00\nhttps://docs.ondo.foundation/ · получено 2026-11-03T21:21:54.105138+00:00\nНе удалось прочитать: https://ondo.foundation/ · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://ondo.foundation/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://docs.fluxfinance.com/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nДополнительный материал GitHub недоступен: /releases/latest\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\nTokenomist, обновление 2026-11-03T21:21:00+00:00. The next unlock for Ondo is scheduled for January 18, 2027. Released to Ecosystem Growth. Объём ближайшего события в открытом тексте не раскрыт; ноль не подставлен. https://tokenomist.ai/ondo-finance\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 15 пробелам: найдено документов 30, ссылок в индексах 459.\nЛокальная Qwen: принято 1 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Overview - Ondo Finance\nDocumentation Index\nOverview - Ondo Finance\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\nUse this file to discover all available pages before exploring further.».",
+      "source": "https://docs.ondo.finance/qualified-access-products/ousg/overview",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Ondo Finance\nOndo is a financial technology company that bridges traditional finance and decentralized finance by creating, managing and/or administering tokenized versions of real-world assets (RWAs).». Сведения источника требуют проверки.",
+      "source": "https://ondo.finance/blog/call-for-transparency-sec",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Ondo Finance\nOfficial Blog\nIn December of 2023, Ondo launched USDY on the Solana blockchain, offering users access to native USDY through a growing array of dApps in the Solana ecosystem.\nOfficial Blog\nIn December of 2023, Ondo launched USDY on the Solana blockchain, offering users access to native USDY through a growing array of dApps in the Solana ecosystem.\nIn December of 2023, Ondo launched USDY on the Solana blockchain, offering users access to native USDY through a growing array of dApps i».",
+      "source": "https://ondo.finance/blog/case-study-bringing-utility-to-payments-with-usdy",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Today, Ondo Stocks, the leading platform for tokenized U.S. stocks and ETFs, has surpassed $1 billion in total value locked (TVL), a first for any tokenized stocks platform.\nThe milestone was reached less than eight months after launch, with TVL doubling since January 2026 and at a faster growth rate than stablecoins.».",
+      "source": "https://ondo.finance/blog/ondo-tokenized-stocks-surpass-one-billion-tvl",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «When [a quote is generated](https://docs.ondo.finance/ondo-stocks/token-and-quote-pricing.md#when-i-am-actually-buying-or-selling-an-ondo-tokenized-stock-the-price-seems-to-be-slightly-different-from-the-main-price-listed-why) for an investor to buy (or sell) a token, the price may be slightly more (or less) than the price at which Ondo Stocks buys (or sells) the underlying stock, with any difference and any fees being retained by Ondo Stocks.\n(Note that if Ondo tokenized stocks are acquired in ».",
+      "source": "https://docs.ondo.finance/ondo-stocks/fees-and-taxes.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: RWA Protocol; дата 2026-11-03; все денежные значения в USD. Ondo: капитализация=1913398181, FDV=3930880000.0, база=max supply. Chainlink: капитализация=8551820990, FDV источника=11151882793, обновление=2026-11-03T21:20:56.000Z. Collector Crypt: капитализация=213186802, FDV источника=475658855, обновление=2026-11-03T21:20:56.000Z. Zebec Network: капитализация=198670194, FDV источника=198670194, обновление=2026-11-03T21:20:56.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=rwa-protocol&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": true,
+      "evidence": "Именованный основатель в документе проекта: «I look forward to working closely with the entire Ondo Ecosystem to safely and securely grow this next generation of high-quality assets.” Since working with Allman and Schmidt at Goldman, Tyrrell served as Americas CCO at Blockchain.com and was most recently Chief Compliance Officer at the crypto exchange EDX Markets, which was founded by Citadel and Fidelity.». Это история основания; текущая должность и состав всей команды отдельно не подтверждены.",
+      "source": "https://ondo.finance/blog/ondo-finance-expands-risk-and-compliance-team-adding-additional-goldman-alum",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «A Letter to the SEC: Roadmap for Tokenized Securities | Ondo Finance\nA Letter to the SEC: Roadmap for Tokenized Securities | Ondo Finance\nSkip to main content\nA Letter to the SEC: Roadmap for Tokenized Securities | Ondo Finance\nSkip to main content\nProducts\nAbout\nAnnouncement • Dec 5, 2025 • 2 min\nA Letter to the SEC: Roadmap for Tokenized Securities».",
+      "source": "https://ondo.finance/blog/tokenized-securities-roadmap",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив ONDO.",
+      "source": "https://www.coingecko.com/en/coins/ondo-finance",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «💡\nSUMMARY\nONDO is the governance token for the Ondo DAO and Flux». Сведения источника требуют проверки.",
+      "source": "https://docs.ondo.foundation/ondo-token",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Aggregation Theory & Value Capture in DeFi | Ondo Finance\nAggregation Theory & Value Capture in DeFi | Ondo Finance\nSkip to main content\nAggregation Theory & Value Capture in DeFi | Ondo Finance\nSkip to main content\nProducts\nAbout\nAnnouncement • Nov 23, 2021 • 4 min\nAggregation Theory & Value Capture in DeFi».",
+      "source": "https://ondo.finance/blog/aggregation-theory-value-capture-in-defi",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «There have already been seven fully executed DAO proposals and the Ondo DAO has over 11k unique registered token holders and almost 2k active voters on Tally.». Сведения источника требуют проверки.",
+      "source": "https://blog.ondo.foundation/unlocking-ondo-a-proposal-from-the-ondo-foundation/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=4869330647.0; total_supply=10000000000.0; max_supply=10000000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/ondo-finance",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений.",
+      "source": "https://docs-v2-git-prod-ondo-docs.vercel.app/pdf/GM-Solana-FYEO-11-05-2025.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T21:21:00+00:00. Распределение: «The Ondo allocation includes Private Sales at 12.90%, Community Access Sale at 1.99%, Ecosystem Growth at 52.11% and Protocol Development at 33.00%.». Описание vesting: «Ondo follows a vesting schedule with allocations to the Ecosystem Growth, Protocol Development, Private Sales and Community Access Sale. Most allocations are released through a cliff mechanism. The full unlock schedule extends into 2029.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/ondo-finance",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «График разблокировок известен» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The next unlock for Ondo is scheduled for January 18, 2027.\nOndo follows a vesting schedule with allocations to the Ecosystem Growth, Protocol Development, Private Sales and Community Access Sale.\nMost allocations are released through a cliff mechanism.\nThe full unlock schedule extends into 2029.».",
+      "source": "https://tokenomist.ai/ondo-finance",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T21:21:33.650566+00:00: рассмотрено 50 крупных адресов Ondo. 0x677FD4Ed8aE623f2f625DEB2D64F2070E46cA1A1 — Ondo Finance: Multisig 2 (контракт): 51.7921%; 0x460aE5a6666fcB9635BA99b541b31279e5966537 — Без публичной метки (адрес): 7.2528%; 0xa63eaCe47618B9677261B09B32E3ca2B5C0A0182 — Bithumb 79 (адрес): 2.0830%; 0xF977814e90dA44bFA03b6295A0616a897441aceC — Binance: Hot Wallet 20 (адрес): 1.8028%; 0xD2e6E930E25456fFcD4Df0124563cC334F3284f4 — GnosisSafeProxy (контракт): 1.0018%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Ликвидность исследована» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The Limits of Liquidity Mining | Ondo Finance\nThe Limits of Liquidity Mining | Ondo Finance\nSkip to main content\nThe Limits of Liquidity Mining | Ondo Finance\nSkip to main content\nProducts\nAbout\nCase Study • Dec 21, 2021 • 3 min\nThe Limits of Liquidity Mining».",
+      "source": "https://ondo.finance/blog/the-limits-of-liquidity-mining",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: RWA Protocol; дата 2026-11-03; все денежные значения в USD. Ondo: капитализация=1913398181, FDV=3930880000.0, база=max supply. Chainlink: капитализация=8551820990, FDV источника=11151882793, обновление=2026-11-03T21:20:56.000Z. Collector Crypt: капитализация=213186802, FDV источника=475658855, обновление=2026-11-03T21:20:56.000Z. Zebec Network: капитализация=198670194, FDV источника=198670194, обновление=2026-11-03T21:20:56.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=rwa-protocol&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Проверен публичный репозиторий ondoprotocol/ondo-v1; лицензия: NOASSERTION; архивирован: False. Соответствие кода развёрнутой версии не установлено.",
+      "source": "https://api.github.com/repos/ondoprotocol/ondo-v1",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": true,
+      "evidence": "Прочитан PDF-аудит. Аудитор: OpenZeppelin; год в отчёте: 2026. Область проверки, цитата: «Theassessmentisconductedbasedon\nthe specific commit and version of the code provided.». Проверка относится только к области и версии, указанным в этом отчёте; не подтверждает аудит всей сети или текущего кода. Статус исправлений следует сверять с разделом findings/remediation отчёта.",
+      "source": "https://docs-v2-git-prod-ondo-docs.vercel.app/pdf/GM-LimitOrder-Protocol-Cantina-01-30-2026.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": true,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «Stakeholders in the DAO — ONDO token (opens in a new tab) holders — exercise control over the protocol, including economic parameters and smart contract upgrades, through onchain governance proposals.». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://docs.fluxfinance.com/governance",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «# Trust & Security\nWhen dealing with money, trust and security are always important.\nWhen dealing with money, trust and security are always important.\nWe therefore wanted to highlight a few of the many ways we are committed to maintaining your trust and the security of your funds.\nFinally, Ondo and its related entities regularly undergo financial and information security audits, which are shared with authorized requesting parties.».",
+      "source": "https://docs.ondo.finance/trust-and-security.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3 в сети ethereum, тип ERC-20 и тикер ondo совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T21:21:32.506094+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/ondo-finance",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T21:20:56+00:00.",
+      "source": "https://www.coingecko.com/en/coins/ondo-finance",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "ONDO",
+  "network": "ethereum",
+  "contract": "ethereum: 0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 0.393088,
+    "circulating_supply": 4869330647,
+    "total_supply": 10000000000,
+    "max_supply": 10000000000,
+    "market_cap_usd": 1913398181,
+    "fdv_usd": null,
+    "volume_24h_usd": 80759646,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "2027-01-18",
+    "source": "https://www.coingecko.com/en/coins/ondo-finance; last_updated=2026-11-03T21:20:56+00:00; vesting: https://tokenomist.ai/ondo-finance"
+  }
+}

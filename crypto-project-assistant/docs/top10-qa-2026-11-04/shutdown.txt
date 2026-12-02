@@ -1,0 +1,12 @@
+Сервер остановлен.
+Exception ignored while finalizing file <http.client.HTTPResponse object>:
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 432, in close
+    super().close() # set "closed" flag
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 445, in flush
+    self.fp.flush()
+ValueError: I/O operation on closed file.
+
+Process exit code: 0.
+Observed after Ctrl+C, after all ten browser scenarios and export checks had completed.
+The process-specific object address was omitted.

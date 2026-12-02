@@ -12,6 +12,11 @@ function source(name, next) {
   assert(start >= 0 && end > start);
   return html.slice(start, end).replace(/^function request/, 'async function request');
 }
+function captureReports(context) {
+  context.downloads = [];
+  context.download = (filename, body, type) => context.downloads.push({filename, body, type});
+  vm.runInContext(source('downloadReport', 'download'), context);
+}
 function storageContext() {
   const nodes = Object.fromEntries(['name', 'symbol', 'type', 'price_usd', 'fdv-basis', 'draft-status'].map(id => [id, { value: '', textContent: '' }]));
   nodes.name.value = 'Bitcoin'; nodes.symbol.value = 'BTC'; nodes.type.value = 'crypto_project';
@@ -35,7 +40,7 @@ test('draft round trip preserves zero, explicit unknown, evidence and inferred i
   context.saveDraft();
   nodes.name.value = ''; nodes.price_usd.value = ''; criterion.manual = false; criterion.note.value = '';
   context.inferredSymbol = false;
-  context.restoreDraft();
+  assert.equal(context.restoreDraft(), true);
   assert.equal(nodes.name.value, 'Bitcoin'); assert.equal(nodes.price_usd.value, '0');
   assert.equal(criterion.select.value, ''); assert.equal(criterion.manual, true);
   assert.equal(criterion.note.value, 'Сведения отсутствуют'); assert.equal(context.inferredSymbol, true);
@@ -69,6 +74,15 @@ test('typing before schema loading takes precedence over a saved draft', () => {
   const { context, nodes } = storageContext(); context.saveDraft();
   nodes.name.value = 'My new project'; context.formRevision = 1; context.restoreDraft();
   assert.equal(nodes.name.value, 'My new project'); assert.equal(context.scheduled, true);
+});
+
+test('an empty draft does not request an analysis of an unnamed project', () => {
+  const {context, nodes, criterion} = storageContext();
+  nodes.name.value = ''; nodes.symbol.value = ''; nodes.price_usd.value = '';
+  criterion.manual = false;
+  context.saveDraft();
+  assert.equal(context.restoreDraft(), false);
+  assert.match(nodes['draft-status'].textContent, /Добавьте сведения/);
 });
 
 function requestContext(fetch) {
@@ -127,6 +141,7 @@ function importContext(file, request) {
     },
     showError(message) { context.error = message; },
   });
+  captureReports(context);
   const start = html.indexOf("$('file-input').onchange=async()=>{");
   const end = html.indexOf("for(const button of document.querySelectorAll('[data-example]'))", start);
   assert(start >= 0 && end > start);
@@ -150,6 +165,7 @@ test('a rejected text import preserves the existing form and report', async () =
     await input.onchange();
     assert.equal(JSON.stringify(form) === before, true, 'Rejected import changed the existing form');
     assert.equal(context.rendered, report);
+    assert.equal(context.downloads.length, 0);
     assert.match(context.error, /40000/);
     assert.equal(input.value, '');
   }
@@ -167,6 +183,7 @@ test('a failed or superseded text import does not replace the form', async () =>
     await state.input.onchange();
     assert.equal(state.form.name, outcome === 'edited' ? 'New input' : 'Existing project');
     assert.equal(state.context.rendered, undefined);
+    assert.equal(state.context.downloads.length, 0);
   }
 });
 
@@ -184,6 +201,7 @@ test('JSON import uses normalized fields while retaining explicit fact ownership
   assert.deepEqual(Object.keys(form.facts), ['audit_available']);
   assert.equal(form.facts.audit_available.value, null);
   assert.equal(context.rendered.project, normalized);
+  assert.equal(context.downloads.length, 1);
   assert.equal(context.error, undefined);
 });
 
@@ -200,6 +218,7 @@ test('successful text import sends the new description and keeps its recognized 
   assert.equal(sent.description, 'Продукт работает');
   assert.deepEqual(Object.keys(form.facts), []);
   assert.equal(context.rendered.project, normalized);
+  assert.equal(context.downloads.length, 1);
   assert.equal(context.error, undefined);
 });
 
@@ -220,13 +239,14 @@ function lookupContext(request) {
     render(result) { context.rendered = result; }, showError(message) { context.error = message; },
     renderLookupSources() {},
   });
+  captureReports(context);
   const lookupSource = source('lookup', 'cancelLookup').split("$('lookup-form')")[0].replace(/^function lookup/, 'async function lookup');
   vm.runInContext(lookupSource + source('cancelLookup', 'download').split("$('lookup-cancel')")[0], context);
   return { context, nodes, operation };
 }
 
-test('name lookup fills the collected profile and displays the automatic analysis', async () => {
-  const result = { project: { name: 'Bitcoin', symbol: 'BTC', market: { as_of: '2026-10-18' } }, score: { known: 20, total: 26 }, lookup: { notices: [] } };
+test('name lookup fills the collected profile and downloads the completed report', async () => {
+  const result = { markdown: '# Анализ Bitcoin', project: { name: 'Bitcoin', symbol: 'BTC', market: { as_of: '2026-10-18' } }, score: { known: 20, total: 26 }, lookup: { notices: [] } };
   const { context, nodes } = lookupContext(async (path, options) => {
     assert.equal(path, '/api/research');
     assert.deepEqual(JSON.parse(options.body), { query: 'BTC', coin_id: '' });
@@ -235,6 +255,8 @@ test('name lookup fills the collected profile and displays the automatic analysi
   await context.lookup();
   assert.equal(context.profile, result.project);
   assert.equal(context.rendered, result);
+  assert.equal(context.downloads.length, 1);
+  assert.equal(context.downloads[0].body, result.markdown);
   assert.match(nodes['lookup-status'].textContent, /Готово: Bitcoin/);
 });
 
@@ -246,6 +268,7 @@ test('ambiguous coin lookup offers choices without replacing the existing profil
   });
   await context.lookup();
   assert.equal(context.profile, undefined);
+  assert.equal(context.downloads.length, 0);
   assert.equal(nodes['lookup-choices'].children[0].textContent, 'Example / XYZ · chosen-id');
   await nodes['lookup-choices'].children[0].onclick();
   assert.equal(sent.coin_id, 'chosen-id');
@@ -264,6 +287,7 @@ test('failed, cancelled and superseded coin lookups preserve the existing profil
     await state.context.lookup();
     assert.equal(state.context.profile.name, 'Existing');
     assert.equal(state.context.rendered, undefined);
+    assert.equal(state.context.downloads.length, 0);
     if (outcome === 'error') assert.match(state.nodes['lookup-status'].textContent, /лимит/);
   }
 });
@@ -293,4 +317,171 @@ test('research outcomes preserve the difference between missing and negative evi
   context.renderLookupSources({notices:[],research:{}});
   assert.equal(nodes['lookup-unlocks'].hidden, true);
   assert.equal(nodes['lookup-unlocks'].children.length, 0);
+});
+
+test('switching profiles removes sources, choices and vesting belonging to the previous coin', () => {
+  const nodes = new Map();
+  const get = id => {
+    if (!nodes.has(id)) nodes.set(id, {value: 'BTC', textContent: 'Готово: Bitcoin', hidden: false, open: true, children: ['old'], replaceChildren(...children) { this.children = children; }});
+    return nodes.get(id);
+  };
+  const context = vm.createContext({
+    $: get, schema: {frames: {defi: {}}}, controls: new Map(), numberFields: ['price_usd'],
+    markStale() {}, clearControls() {}, updateCount() {},
+  });
+  vm.runInContext(source('clearLookup', 'clearControls') + source('populate', 'labels'), context);
+  context.populate({name: 'New project', type: 'defi', market: {price_usd: 0}});
+  assert.equal(get('name').value, 'New project');
+  assert.equal(get('price_usd').value, 0);
+  assert.equal(get('coin-query').value, '');
+  assert.doesNotMatch(get('lookup-status').textContent, /Bitcoin/);
+  for (const id of ['lookup-choices', 'lookup-outcomes', 'lookup-sources', 'lookup-notices', 'lookup-unlocks']) assert.equal(get(id).children.length, 0);
+  for (const id of ['lookup-materials', 'lookup-unlocks']) {
+    assert.equal(get(id).hidden, true);
+    assert.equal(get(id).open, false);
+  }
+});
+
+function operationContext() {
+  const nodes = new Map();
+  const get = id => {
+    if (!nodes.has(id)) nodes.set(id, {attributes: {}, handlers: {}, setAttribute(name, value) {this.attributes[name] = value;}, addEventListener(name, handler) {this.handlers[name] = handler;}});
+    return nodes.get(id);
+  };
+  const previous = new AbortController();
+  const context = vm.createContext({
+    $: get, schema: {}, activeOperation: previous, lookupOperation: previous, AbortController,
+    document: {querySelectorAll: () => []}, updateAIButtons() {}, cancelAI() {}, showError() {},
+    markStale() {context.revision = (context.revision || 0) + 1;}, clearLookup() {},
+  });
+  vm.runInContext(source('updateButtons', 'beginOperation') + source('beginOperation', 'finishOperation') + source('finishOperation', 'acceptResponse') + source('cancelLookup', 'download').split("$('lookup-cancel')")[0], context);
+  return {context, get, previous};
+}
+
+test('starting another action cancels research and releases its progress state', () => {
+  const {context, get, previous} = operationContext();
+  context.updateButtons();
+  assert.equal(get('lookup-progress').hidden, false);
+  const next = context.beginOperation();
+  assert.equal(previous.signal.aborted, true);
+  assert.equal(context.lookupOperation, null);
+  assert.equal(context.activeOperation, next);
+  assert.equal(get('lookup-progress').hidden, true);
+  assert.equal(get('lookup-form').attributes['aria-busy'], 'false');
+  assert.equal(get('project-form').attributes['aria-busy'], 'true');
+});
+
+test('editing the profile cancels research immediately instead of waiting for an obsolete response', () => {
+  const {context, get, previous} = operationContext();
+  const start = html.indexOf("for(const event of ['input','change'])$('project-form')");
+  const end = html.indexOf("$('project-form').addEventListener('submit'", start);
+  vm.runInContext(html.slice(start, end), context);
+  get('project-form').handlers.input({target: {id: 'description', removeAttribute() {}}});
+  assert.equal(previous.signal.aborted, true);
+  assert.equal(context.activeOperation, null);
+  assert.equal(context.lookupOperation, null);
+  assert.equal(get('lookup-progress').hidden, true);
+  assert.equal(context.revision, 1);
+});
+
+test('opening a restored draft updates its report without scrolling away from the current view', async () => {
+  const nodes = new Map();
+  const context = vm.createContext({
+    $: id => {if (!nodes.has(id)) nodes.set(id, {options: []}); return nodes.get(id);},
+    schemaLoading: false, draftChecked: false, controls: new Map([['existing', {}]]),
+    request: async () => ({frames: {}, criteria: {}, rules: [], computed: {}}),
+    updateCount() {}, restoreDraft: () => true, showError() {}, updateButtons() {},
+    async analyze(operation, scroll, autoDownload) {context.analyzed = true; context.scrolled = scroll; context.autoDownload = autoDownload;},
+  });
+  const start = html.indexOf('async function loadSchema(');
+  const end = html.indexOf("$('retry-load').onclick", start);
+  vm.runInContext(html.slice(start, end), context);
+  await context.loadSchema();
+  assert.equal(context.analyzed, true);
+  assert.equal(context.scrolled, false);
+  assert.equal(context.autoDownload, false);
+});
+
+function analysisContext(request) {
+  const operation = new AbortController();
+  const context = vm.createContext({
+    schema: {}, formRevision: 0, analyzedRevision: -1, current: null, activeOperation: null,
+    innerWidth: 1280, document: {documentElement: {dataset: {ui: 'dossier'}}},
+    beginOperation() {context.activeOperation = operation; return operation;},
+    finishOperation(op) {if (context.activeOperation === op) context.activeOperation = null;},
+    collect: () => ({name: 'Bitcoin'}), profileBody: JSON.stringify, requests: 0,
+    request(...args) {context.requests++; return request(...args);},
+    render(result, revision) {context.current = result; context.analyzedRevision = revision;},
+    showError(message) {context.error = message;},
+  });
+  captureReports(context);
+  vm.runInContext(source('acceptResponse', 'buildCriteria'), context);
+  vm.runInContext(html.slice(html.indexOf('async function analyze('), html.indexOf('async function lookup(')), context);
+  vm.runInContext(source('save', 'updateAIButtons').split("$('download-report')")[0].replace(/^function save/, 'async function save'), context);
+  return {context, operation};
+}
+
+test('manual analysis automatically downloads the exact report with a safe project name and timestamp', async () => {
+  const result = {project: {name: ' Тест / монета:*? '}, markdown: '# Отчёт\n\nИсточники и выводы.'};
+  const {context} = analysisContext(async () => result);
+  const analyzed = await context.analyze();
+  assert.equal(context.error, undefined);
+  assert.equal(analyzed, result);
+  assert.equal(context.downloads.length, 1);
+  assert.match(context.downloads[0].filename, /^crypto-report-Тест-монета-\d{4}-\d{2}-\d{2}T\d{2}-\d{2}-\d{2}-\d{3}Z\.md$/);
+  assert.equal(context.downloads[0].body, result.markdown);
+  assert.equal(context.downloads[0].type, 'text/markdown;charset=utf-8');
+});
+
+test('failed, cancelled and superseded manual analyses never download a report', async () => {
+  for (const outcome of ['error', 'cancelled', 'edited', 'superseded']) {
+    let state;
+    state = analysisContext(async () => {
+      if (outcome === 'error') throw Error('Нет соединения');
+      if (outcome === 'cancelled') state.operation.abort();
+      if (outcome === 'edited') state.context.formRevision++;
+      if (outcome === 'superseded') state.context.activeOperation = new AbortController();
+      return {project: {name: 'Old project'}, markdown: '# Old report'};
+    });
+    assert.equal(await state.context.analyze(), null);
+    assert.equal(state.context.requests, 1);
+    assert.equal(state.context.downloads.length, 0);
+  }
+});
+
+test('manual exports download once even when the edited profile must be analyzed first', async () => {
+  const result = {project: {name: 'Bitcoin'}, markdown: '# Report'};
+  for (const kind of ['report', 'profile']) for (const fresh of [true, false]) {
+    const {context} = analysisContext(async () => result);
+    if (fresh) {context.current = result; context.analyzedRevision = context.formRevision;}
+    await context.save(kind);
+    assert.equal(context.downloads.length, 1, kind + ', current analysis: ' + fresh);
+    assert.equal(context.downloads[0].body, kind === 'report' ? result.markdown : JSON.stringify(result.project, null, 2));
+  }
+});
+
+test('only completed Qwen answers download the updated report', async () => {
+  const result = {project: {name: 'Bitcoin'}, markdown: '# Report\n\nОтвет Qwen'};
+  for (const outcome of ['ask', 'save', 'check', 'error', 'edited', 'cancelled']) {
+    const nodes = new Map();
+    const context = vm.createContext({
+      AbortController, formRevision: 0, activeAI: null,
+      $: id => {if (!nodes.has(id)) nodes.set(id, {value: 'Что проверить?'}); return nodes.get(id);},
+      aiConfig: () => ({timeout: 30}), collect: () => result.project,
+      profileBody: JSON.stringify, updateAIButtons() {}, setAIConfig() {}, selectTab() {},
+      render(answer) {context.current = answer;},
+      async request(path) {
+        if (path.endsWith('/config')) return {config: {}};
+        if (outcome === 'error') throw Error('Модель недоступна');
+        if (outcome === 'edited') context.formRevision++;
+        if (outcome === 'cancelled') context.activeAI.abort();
+        return result;
+      },
+    });
+    captureReports(context);
+    vm.runInContext(source('runAI', 'loadSchema').split('for(const [id,action]')[0].replace(/^function runAI/, 'async function runAI'), context);
+    await context.runAI(['save', 'check'].includes(outcome) ? outcome : 'ask');
+    assert.equal(context.downloads.length, outcome === 'ask' ? 1 : 0, outcome);
+    if (outcome === 'ask') assert.equal(context.downloads[0].body, result.markdown);
+  }
 });

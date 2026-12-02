@@ -1,0 +1,48 @@
+{
+  "source": "CoinGecko, retrieved through Context.dev",
+  "checked_on": "2026-11-04",
+  "redirects": [
+    {
+      "api_id": "avalanche-2",
+      "url": "https://www.coingecko.com/en/coins/avalanche",
+      "title": "Avalanche Price: AVAX/USD Live Price Chart, Market Cap & News Today | CoinGecko",
+      "canonical": "https://www.coingecko.com/en/coins/avalanche"
+    },
+    {
+      "api_id": "hedera-hashgraph",
+      "url": "https://www.coingecko.com/en/coins/hedera",
+      "title": "Hedera Price: HBAR/USD Live Price Chart, Market Cap & News Today | CoinGecko",
+      "canonical": "https://www.coingecko.com/en/coins/hedera"
+    },
+    {
+      "api_id": "crypto-com-chain",
+      "url": "https://www.coingecko.com/en/coins/cronos",
+      "title": "Cronos Price: CRO/USD Live Price Chart, Market Cap & News Today | CoinGecko",
+      "canonical": "https://www.coingecko.com/en/coins/cronos"
+    },
+    {
+      "api_id": "the-open-network",
+      "url": "https://www.coingecko.com/en/coins/gram",
+      "title": "Gram (prev. Toncoin) Price: GRAM/USD Live Price Chart, Market Cap & News Today | CoinGecko",
+      "canonical": "https://www.coingecko.com/en/coins/gram"
+    },
+    {
+      "api_id": "canton-network",
+      "url": "https://www.coingecko.com/en/coins/canton",
+      "title": "Canton Price: CC/USD Live Price Chart, Market Cap & News Today | CoinGecko",
+      "canonical": "https://www.coingecko.com/en/coins/canton"
+    },
+    {
+      "api_id": "quant-network",
+      "url": "https://www.coingecko.com/en/coins/quant",
+      "title": "Quant Price: QNT/USD Live Price Chart, Market Cap & News Today | CoinGecko",
+      "canonical": "https://www.coingecko.com/en/coins/quant"
+    },
+    {
+      "api_id": "ondo-finance",
+      "url": "https://www.coingecko.com/en/coins/ondo",
+      "title": "Ondo Price: ONDO/USD Live Price Chart, Market Cap & News Today | CoinGecko",
+      "canonical": "https://www.coingecko.com/en/coins/ondo"
+    }
+  ]
+}

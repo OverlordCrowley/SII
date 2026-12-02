@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-11-04T03:59:03.975Z",
+  "timezone": "Asia/Almaty",
+  "url": "http://127.0.0.1:8765/",
+  "full_example": {
+    "score": "100",
+    "coverage": "100%",
+    "findings": 0
+  },
+  "incomplete_example": {
+    "score": "0–100",
+    "coverage": "0%"
+  },
+  "risky_example": {
+    "score": "7–48",
+    "coverage": "54%",
+    "findings": "11"
+  },
+  "ai_status": "Ответ получен. Его можно сохранить в отчёте.",
+  "ai_error": false,
+  "answer_chars": 478,
+  "python_tests": 182,
+  "frontend_checks": 23,
+  "week415_exit_code": 0,
+  "export_contains_project": true,
+  "export_contains_ai_question": true,
+  "console": []
+}

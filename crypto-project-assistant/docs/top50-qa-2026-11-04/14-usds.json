@@ -1,0 +1,207 @@
+{
+  "name": "USDS",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/usds\nРыночное обновление: 2026-11-03T20:35:47+00:00\nОфициальный сайт по данным агрегатора: https://sky.money/\n\nОписание источника (требует проверки):\nUSDS is the stablecoin of the decentralized Sky ecosystem, designed to maintain a soft peg (a value intended to stay close) to the U.S. dollar. It functions as a versatile tool for decentralized finance (DeFi), allowing value to move through the system via peer-to-peer lending and saving without a middleman. The token is 'put to work' by being supplied to various protocol modules; for example, users can convert USDS into sUSDS to earn interest from protocol revenue or lock it to receive SKY governance tokens. As the ecosystem grows, this scales through \"Sky Stars,\" which are semi-autonomous projects that expand the stablecoin’s utility into specialized areas like institutional credit and advanced lending.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 37; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.exchange.coinbase.com/products/USDS-USD/book?level=2 · получено 2026-11-03T20:36:51.775623+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:36:51.729081+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0xdc035d45d973e3ec169d2276ddab16f1e407384f/holders · получено 2026-11-03T20:36:52.585741+00:00\nhttps://eth.blockscout.com/api/v2/tokens/0xdc035d45d973e3ec169d2276ddab16f1e407384f · получено 2026-11-03T20:36:52.585741+00:00\nhttps://sky.money/ · получено 2026-11-03T20:36:52.432337+00:00\nhttps://developers.skyeco.com/ · получено 2026-11-03T20:36:51.891151+00:00\nhttps://etherscan.io/token/0xdc035d45d973e3ec169d2276ddab16f1e407384f · получено 2026-11-03T20:36:52.318391+00:00\nhttps://docs.sky.money/legal/skybase-international/user-risks?_gl=1*11yc52c*_ga*MjA2OTE4NTI3LjE3NzI2NDg5NTM.*_ga_C8YNFB15QL*czE3NzM0NDgxNzIkbzMkZzAkdDE3NzM0NDgxNzYkajU2JGwwJGgw · получено 2026-11-03T20:36:52.802989+00:00\nhttps://docs.sky.money/legal/skybase-international/terms-of-use?_gl=1*101p8jx*_ga*MjA2OTE4NTI3LjE3NzI2NDg5NTM.*_ga_C8YNFB15QL*czE3NzM0NDgxNzIkbzMkZzAkdDE3NzM0NDgxNzYkajU2JGwwJGgw · получено 2026-11-03T20:36:52.855214+00:00\nhttps://docs.sky.money/legal/skybase-international/privacy-policy?_gl=1*101p8jx*_ga*MjA2OTE4NTI3LjE3NzI2NDg5NTM.*_ga_C8YNFB15QL*czE3NzM0NDgxNzIkbzMkZzAkdDE3NzM0NDgxNzYkajU2JGwwJGgw · получено 2026-11-03T20:36:53.192539+00:00\nhttps://docs.sky.money/legal · получено 2026-11-03T20:36:53.546511+00:00\nhttps://docs.sky.money/legal/llms.txt · получено 2026-11-03T20:36:53.667203+00:00\nhttps://docs.sky.money/legal/skybase-international/user-risks · получено 2026-11-03T20:36:53.639427+00:00\nhttps://developers.skyeco.com/protocol/rates/ovreview/ · получено 2026-11-03T20:36:55.841421+00:00\nhttps://sky.money/blog/what-is-usds · получено 2026-11-03T20:36:56.069522+00:00\nhttps://sky.money/sky-ecosystem-rewards · получено 2026-11-03T20:36:56.724096+00:00\nhttps://developers.skyeco.com/guides/upgrades/migrate-old-mkr-to-mkr/ · получено 2026-11-03T20:36:55.862008+00:00\nhttps://developers.skyeco.com/protocol/governance/smart-burn-engine/ · получено 2026-11-03T20:36:55.872282+00:00\nhttps://sky.money/blog/what-staking-sky-unlocks · получено 2026-11-03T20:36:56.178110+00:00\nhttps://developers.skyeco.com/guides/sky/token-governance-upgrade/timeline/ · получено 2026-11-03T20:36:56.106393+00:00\nhttps://developers.skyeco.com/protocol/core/osm/ · получено 2026-11-03T20:36:56.094653+00:00\nhttps://developers.skyeco.com/protocol/governance/ovreview/ · получено 2026-11-03T20:36:57.037911+00:00\nhttps://sky.money/blog/what-is-susds · получено 2026-11-03T20:36:57.225780+00:00\nhttps://sky.money/blog/grove-sky-ecosystem-rewards · получено 2026-11-03T20:36:57.206188+00:00\nhttps://upgrademkrtosky.skyeco.com/ · получено 2026-11-03T20:36:57.789524+00:00\nhttps://developers.skyeco.com/quick-start/protocol-navigator/?module=smart%20burn%20engine · получено 2026-11-03T20:36:57.145497+00:00\nhttps://developers.skyeco.com/guides/sky/token-governance-upgrade/overview/ · получено 2026-11-03T20:36:57.057687+00:00\nhttps://developers.skyeco.com/security/bug-bounty-program/ · получено 2026-11-03T20:36:57.305076+00:00\nhttps://sky.money/blog/what-is-stusds · получено 2026-11-03T20:36:58.289020+00:00\nhttps://vote.sky.money/executive/template-executive-vote-delayed-upgrade-penalty-launch-agent-2-allocator-adjustment-lsev2-sky-a-liquidation-ratio-increase-first-monthly-settlement-cycle-ad-compensation-for-september-2025-atlas-core-development-usds-and-sky-payments-spark-proxy-spell-september-18-2025 · получено 2026-11-03T20:36:58.643969+00:00\nhttps://developers.skyeco.com/security/security-measures/overview/ · получено 2026-11-03T20:36:58.188204+00:00\nhttps://raw.githubusercontent.com/sherlock-protocol/sherlock-reports/cb557d36f6314e1fa8a4a21f5be0a4d7cc5672ef/audits/2024.08.05%20-%20Final%20-%20MakerDAO%20Endgame%20Audit%20Report.pdf · получено 2026-11-03T20:36:59.614530+00:00\nhttps://sky.money/blog/what-is-sky-money · получено 2026-11-03T20:36:59.193141+00:00\nhttps://raw.githubusercontent.com/sky-ecosystem/dss-vest/6193976194b2340c46890f3ab8432d8a1405a123/audits/ABDK_DSSVest_Audit5a.pdf · получено 2026-11-03T20:36:59.792819+00:00\nhttps://raw.githubusercontent.com/sky-ecosystem/mcd-security/ab5bb59adecfad062afe8fce2f658c4d872234e8/Audit%20Reports/Liquidations_2.0/ChainSecurity_MakerDAO_Liquidations2.0_Final.pdf · получено 2026-11-03T20:36:59.694370+00:00\nhttps://cdn.cantina.xyz/reports/cantina_sky_oft_crosschain_gov_payloads_may2026.pdf · получено 2026-11-03T20:36:59.689820+00:00\nhttps://raw.githubusercontent.com/sky-ecosystem/mcd-security/2875d8cb8191ebcf1a587b1205ee7959740bd09f/Audit%20Reports/TOB_MakerDAO_Final_Report.pdf · получено 2026-11-03T20:37:00.056468+00:00\nНе удалось прочитать: https://app.sky.money/?network=ethereum&widget=stake · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://docs.sky.money/cdn-cgi/l/email-protection · Источник недоступен: HTTP 404.\nНе удалось прочитать: https://developers.sky.money/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\nНе удалось прочитать: https://developers.skyeco.com/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\nНе удалось прочитать: https://sky.money/features · Источник недоступен: HTTP 404.\nНе удалось прочитать: https://app.sky.money/?network=ethereum&widget=upgrade · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 14 пробелам: найдено документов 24, ссылок в индексах 58.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Source: https://github.com/sherlock-audit/2024-06-makerdao-endgame-judging/i\nssues/64\nThe protocol has acknowledged this issue.\nssues/64\nThe protocol has acknowledged this issue.\nThe protocol has acknowledged this issue.\nBy brute-forcing two such urns, the attacker can transfer all MKR used in LSE and\nVDs to their own VD, allowing them to elect any new hat and potentially take full\ncontrol of the Maker protocol.».",
+      "source": "https://raw.githubusercontent.com/sherlock-protocol/sherlock-reports/cb557d36f6314e1fa8a4a21f5be0a4d7cc5672ef/audits/2024.08.05%20-%20Final%20-%20MakerDAO%20Endgame%20Audit%20Report.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Описана решаемая проблема» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Decentralized oracle price feeds provide the real-time collateral valuations the system runs on.\nUSDC and USDT are designed for payments and moving value.».",
+      "source": "https://sky.money/blog/what-is-usds",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Ecosystem Rewards | Deposit USDS, Earn Sky Agent Tokens\nEcosystem Rewards | Deposit USDS, Earn Sky Agent Tokens\nSupply USDS, receive Sky Ecosystem Rewards\nEcosystem Rewards | Deposit USDS, Earn Sky Agent Tokens\nSupply USDS, receive Sky Ecosystem Rewards\nSupply USDS and receive governance tokens and points distributed by Sky ecosystem Agents and partners.\nSupply USDS, receive Sky Ecosystem Rewards».",
+      "source": "https://sky.money/sky-ecosystem-rewards",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «You are solely responsible for your use of the Services, including all transactions you make on the Sky Protocol.\nYou covenant that all activity and conduct in connection with your use of the Services will be in compliance with all applicable law, rules, regulations, requirements, guidelines and policies of any governmental or quasi-governmental body or regulatory agency, any self-regulatory organization and that you will not use the Services for any illegal or unlawful purpose.\nYou acknowledge ».",
+      "source": "https://docs.sky.money/legal/skybase-international/terms-of-use?_gl=1*101p8jx*_ga*MjA2OTE4NTI3LjE3NzI2NDg5NTM.*_ga_C8YNFB15QL*czE3NzM0NDgxNzIkbzMkZzAkdDE3NzM0NDgxNzYkajU2JGwwJGgw",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Earn Yield on Stablecoins with sUSDS\nKey takeaways\nSky.money is the non-custodial web interface for accessing Sky Protocol, the onchain infrastructure that has fueled the stablecoin economy for 7+ years without a single core protocol exploit.\nKey takeaways\nSky.money is the non-custodial web interface for accessing Sky Protocol, the onchain infrastructure that has fueled the stablecoin economy for 7+ years without a single core protocol exploit.\nSky.money is the non-custodial web interface for ac».",
+      "source": "https://sky.money/blog/what-is-sky-money",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Stablecoins; дата 2026-11-03; все денежные значения в USD. USDS: капитализация=9617874314, FDV=9617870740.275595, база=total supply. Tether: капитализация=178960018122, FDV источника=184422218219, обновление=2026-11-03T20:35:47.000Z. USDC: капитализация=70701010218, FDV источника=70816059887, обновление=2026-11-03T20:35:47.000Z. Ethena USDe: капитализация=4517341674, FDV источника=4609499665, обновление=2026-11-03T20:35:47.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Why USDS is a credible foundation\nWhy USDS is a credible foundation\nUSDS is the third-largest stablecoin in the world, with its supply growing 74% in 2025.\nThe team behind Sky Protocol has been operating the same core infrastructural approach for nearly a decade since MakerDAO and DAI.\nThere is no quarterly audit to wait for (even though the Sky Frontier Foundation does publish those as well), and no centralized custodian to trust.».",
+      "source": "https://sky.money/blog/what-is-usds",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Выполнение roadmap проверено» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Next StepsSection titled “Next Steps”\nVisit the Upgrade MKR to SKY portal for details on upgrading MKR to SKY.\nVisit the Upgrade MKR to SKY portal for details on upgrading MKR to SKY.\nAdditional background is available in the SKY Token and Governance Upgrade guide.\nResourcesSection titled “Resources”\nUpgrade MKR to SKY».",
+      "source": "https://developers.skyeco.com/guides/upgrades/migrate-old-mkr-to-mkr/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив USDS.",
+      "source": "https://www.coingecko.com/en/coins/usds",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Sky Ecosystem Rewards\nReceive Sky Ecosystem Rewards\nSupply USDS to receive governance tokens and points from Agents and partners, independent protocols building on Sky.». Сведения источника требуют проверки.",
+      "source": "https://sky.money/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Through Sky.money, you can access SKY, stake it to accrue rewards for governance participation, and borrow USDS against your staked SKY for more liquidity.». Сведения источника требуют проверки.",
+      "source": "https://sky.money/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Through Sky.money, you can access SKY, stake it to accrue rewards for governance participation, and borrow USDS against your staked SKY for more liquidity.». Сведения источника требуют проверки.",
+      "source": "https://sky.money/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=9618948062.45859; total_supply=9618948062.45859; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/usds",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Smart Burn Engine | Sky Protocol DocsSkip to content\nSmart Burn Engine | Sky Protocol DocsSkip to content\nSmart Burn Engine\nSmart Burn Engine | Sky Protocol DocsSkip to content\nSmart Burn Engine\nDeploymentsSection titled “Deployments”\nSmart Burn Engine\nDeploymentsSection titled “Deployments”».",
+      "source": "https://developers.skyeco.com/protocol/governance/smart-burn-engine/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Skybase International does not control or guarantee the availability, distribution, or allocation of Chronicle Points or any other Chronicle assets.\nAllocation operates within published parameters and allocation caps are subject to a timelock.\nYou acknowledge that the Sky Protocol is governed by decentralized governance mechanisms and that protocol parameters, including but not limited to interest rates, collateral requirements, fee structures, and reward allocations, may be changed at any time ».",
+      "source": "https://docs.sky.money/legal/skybase-international/terms-of-use?_gl=1*101p8jx*_ga*MjA2OTE4NTI3LjE3NzI2NDg5NTM.*_ga_C8YNFB15QL*czE3NzM0NDgxNzIkbzMkZzAkdDE3NzM0NDgxNzYkajU2JGwwJGgw",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «График разблокировок известен» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «What Staking SKY Unlocks: Rewards, Governance, and USDS Borrowing\nWhat Staking SKY Unlocks: Rewards, Governance, and USDS Borrowing\nKey takeaways\nWhat Staking SKY Unlocks: Rewards, Governance, and USDS Borrowing\nKey takeaways\nStaking SKY is not a single-purpose reward action.».",
+      "source": "https://sky.money/blog/what-staking-sky-unlocks",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Blockscout, снимок получен 2026-11-03T20:36:52.585741+00:00: рассмотрено 50 крупных адресов USDS. 0xa3931d71877C0E7a3148CB7Eb4463524FEc27fbD — Sky: sUSDS Token (контракт): 69.5195%; 0x173e314C7635B45322cd8Cb14f44b312e079F3af — USDS to SPK Farm (StakingRewards) (контракт): 8.4483%; 0xC02aB1A5eaA8d1B114EF786D9bde108cD4364359 — InitializableImmutableAdminUpgradeabilityProxy (контракт): 6.5384%; 0x99CD4Ec3f88A45940936F469E4bB72A2A701EEB9 — Sky: stUSDS Token (контракт): 2.7518%; 0x4E41488C19cD35EB4de3083Fc3e204854c75c86a — StakingRewards (контракт): 2.2997%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0xdc035d45d973e3ec169d2276ddab16f1e407384f/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase USDS-USD, время 2026-11-03T20:36:29.621948335Z: bid=0.9999 USD, ask=1 USD; спред=0.0100%; глубина ±2% от средней цены: bids=124,302.19 USD, asks=10,261.29 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/USDS-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Stablecoins; дата 2026-11-03; все денежные значения в USD. USDS: капитализация=9617874314, FDV=9617870740.275595, база=total supply. Tether: капитализация=178960018122, FDV источника=184422218219, обновление=2026-11-03T20:35:47.000Z. USDC: капитализация=70701010218, FDV источника=70816059887, обновление=2026-11-03T20:35:47.000Z. Ethena USDe: капитализация=4517341674, FDV источника=4609499665, обновление=2026-11-03T20:35:47.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Код доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «The assessment was performed on the source code files inside the Liquidations 2.0\nrepository based on the documentation files.\nThe assessment was performed on the source code files inside the Liquidations 2.0\nrepository based on the documentation files.\nThe documentation describing the changes for Liquidation 2.0 can be found at:\nhttps://github.com/makerdao/mips/blob/master/MIP45/mip45.md».",
+      "source": "https://raw.githubusercontent.com/sky-ecosystem/mcd-security/ab5bb59adecfad062afe8fce2f658c4d872234e8/Audit%20Reports/Liquidations_2.0/ChainSecurity_MakerDAO_Liquidations2.0_Final.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «ChainSecurity: MakerDAO Allocator Audit (2024-09-09)\nChainSecurity: MakerDAO Allocator Deployment Scripts Audit (2024-09-09)\nFPS: dss-allocator Assessment Final (2023-08-30)\nChainSecurity: MakerDAO Allocator Deployment Scripts Audit (2024-09-09)\nFPS: dss-allocator Assessment Final (2023-08-30)\nChainSecurity: MakerDAO Allocator Deployment Scripts Audit (2024-09-09)\nFPS: dss-allocator Assessment Final (2023-08-30)\nCantina: MakerDAO DSS Allocator Audit (2023-11-24)\nFPS: dss-allocator Assessment Fin».",
+      "source": "https://developers.skyeco.com/security/security-measures/overview/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «This upgrade marks a key milestone in Sky’s evolution from its MakerDAO roots and empowers SKY holders with full protocol control.\nOverview | Sky Protocol DocsSkip to content\nOverview\nSky Ecosystem’s governance is transitioning from MKR token to the native SKY token.\nOverview\nSky Ecosystem’s governance is transitioning from MKR token to the native SKY token.\nSky Ecosystem’s governance is transitioning from MKR token to the native SKY token.».",
+      "source": "https://developers.skyeco.com/guides/sky/token-governance-upgrade/overview/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (37). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «MCD   Core   Smart   Contracts\nSecurity   Assessment\nMCD   Core   Smart   Contracts\nSecurity   Assessment\nAugust   30,   2019\nSecurity   Assessment\nAugust   30,   2019\nSecurity   Assessment\nAugust   30,   2019\nPrepared   For:».",
+      "source": "https://raw.githubusercontent.com/sky-ecosystem/mcd-security/2875d8cb8191ebcf1a587b1205ee7959740bd09f/Audit%20Reports/TOB_MakerDAO_Final_Report.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Blockscout: точный контракт 0xdc035d45d973e3ec169d2276ddab16f1e407384f в сети ethereum, тип ERC-20 и тикер usds совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://eth.blockscout.com/api/v2/tokens/0xdc035d45d973e3ec169d2276ddab16f1e407384f",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:36:51.270424+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/usds",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:35:47+00:00.",
+      "source": "https://www.coingecko.com/en/coins/usds",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "USDS",
+  "network": "ethereum, base, arbitrum-one, solana",
+  "contract": "ethereum: 0xdc035d45d973e3ec169d2276ddab16f1e407384f; base: 0x820c137fa70c8691f0e44dc420a5e53c168921dc; arbitrum-one: 0x6491c05a82219b8d1479057361ff1654749b876b; solana: USDSwr9ApdHk5bvJKMjzff41FfuX8bSxdKcR81vTwcA",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 0.999888,
+    "circulating_supply": 9618948062.45859,
+    "total_supply": 9618948062.45859,
+    "max_supply": null,
+    "market_cap_usd": 9617874314,
+    "fdv_usd": null,
+    "volume_24h_usd": 185894862,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/usds; last_updated=2026-11-03T20:35:47+00:00"
+  }
+}

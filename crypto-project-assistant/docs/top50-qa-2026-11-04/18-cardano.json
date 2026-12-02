@@ -1,0 +1,207 @@
+{
+  "name": "Cardano",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/cardano\nРыночное обновление: 2026-11-03T20:40:54+00:00\nОфициальный сайт по данным агрегатора: https://cardano.org/\n\nОписание источника (требует проверки):\nCardano is a blockchain platform built on academic research that enables smart contracts and decentralized applications while using significantly less energy than traditional cryptocurrencies like Bitcoin. \n\nWhat sets Cardano apart is its methodical, research-driven approach — every major feature is peer-reviewed by scientists and cryptographers before being added to the network. This careful process aims to create a more secure and stable foundation compared to platforms that prioritize speed over thorough testing. The platform's native cryptocurrency, ADA, is used to send money, pay transaction fees, and participate in network governance.\n\nCardano uses a proof-of-stake system to process transactions, which works differently from Bitcoin's mining approach. Instead of competing to solve complex puzzles, users can \"stake\" their ADA — essentially locking it up temporarily — to become validators who verify transactions. The system selects validators based on how much ADA they've staked and for how long, then rewards them with additional ADA for their participation. This approach uses far less energy than traditional mining while keeping the network secure. The platform also features a two-layer design that separates basic payment transactions from smart contract operations, allowing each function to be optimized independently for better performance. \n\nADA holders can earn staking rewards by locking up their tokens to help secure the network, vote on proposed changes to the platform, and use ADA for international money transfers with lower fees than traditional services.\n\nCardano was founded in 2017 by Charles Hoskinson, who previously helped create Ethereum. Hoskinson leads Input Output Global (IOG), the technology company that builds and maintains Cardano's core software. The ecosystem operates through three organizations: IOG handles technical development, the Cardano Foundation promotes adoption and standardization, and Emurgo helps businesses integrate blockchain technology into their operations. This structure distributes responsibilities across multiple groups rather than concentrating control in a single entity. \n\nIn February 2025, major asset manager Grayscale Investments filed to create an exchange-traded fund (ETF) for Cardano with the U.S. Securities and Exchange Commission, which would allow traditional investors to buy ADA through their regular brokerage accounts without needing to set up cryptocurrency wallets.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 48; локальных выписок с проверенными цитатами: 2.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.github.com/repos/input-output-hk/cardano-sl · получено 2026-11-03T20:41:58.089389+00:00\nhttps://github.com/input-output-hk/cardano-sl/blob/develop/README.md · получено 2026-11-03T20:41:58.737267+00:00\nhttps://github.com/input-output-hk/cardano-sl/releases/tag/3.2.0 · получено 2026-11-03T20:41:59.388456+00:00\nhttps://api.github.com/repos/input-output-hk/cardano-sl/git/trees/develop?recursive=1 · получено 2026-11-03T20:42:00.466333+00:00\nhttps://api.exchange.coinbase.com/products/ADA-USD/book?level=2 · получено 2026-11-03T20:41:58.569339+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:41:57.515053+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:41:57.964528+00:00\nhttps://www.coincarp.com/currencies/cardano/richlist/ · получено 2026-11-03T20:41:59.809668+00:00\nhttps://tokenomist.ai/cardano · получено 2026-11-03T20:41:59.124962+00:00\nhttps://cardano.org/ · получено 2026-11-03T20:41:58.022354+00:00\nhttps://cardano.org/news/2026-10-12-cardano-token2049/ · получено 2026-11-03T20:41:59.731250+00:00\nhttps://cardano.org/news/2026-10-09-intersect-weekly-update/ · получено 2026-11-03T20:41:59.583384+00:00\nhttps://cardano.org/news/2026-10-14-community-digest/ · получено 2026-11-03T20:41:59.319923+00:00\nhttps://cardano.org/apps/minswap/ · получено 2026-11-03T20:41:59.548718+00:00\nhttps://cardano.org/news/2026-09-19-intersect-weekly-update/ · получено 2026-11-03T20:42:00.509339+00:00\nhttps://cardano.org/news/2026-09-30-community-digest/ · получено 2026-11-03T20:42:00.467067+00:00\nhttps://cardano.org/news/tags/governance/ · получено 2026-11-03T20:42:00.637718+00:00\nhttps://cardano.org/news/2026-08-07-weekly-development-report/ · получено 2026-11-03T20:42:00.583415+00:00\nhttps://cardano.org/news/2026-10-09-weekly-development-report/ · получено 2026-11-03T20:42:01.608237+00:00\nhttps://cardano.org/docs/use-cases/payments/ · получено 2026-11-03T20:42:02.834346+00:00\nhttps://cardano.org/insights/transactions/ · получено 2026-11-03T20:42:02.637810+00:00\nhttps://cardano.org/glossary/babel-fees/ · получено 2026-11-03T20:42:03.072624+00:00\nhttps://cardano.org/news/cardano-foundation-expands-executive-team/ · получено 2026-11-03T20:42:02.792993+00:00\nhttps://cardano.org/docs/get-involved/design-tokens/ · получено 2026-11-03T20:42:02.784603+00:00\nhttps://cardano.org/glossary/staking/ · получено 2026-11-03T20:42:02.709354+00:00\nhttps://cardano.org/news/2026-04-17-media-drep-votin-power-concentration/ · получено 2026-11-03T20:42:03.415813+00:00\nhttps://cardano.org/docs/get-involved/components/governance-story/ · получено 2026-11-03T20:42:03.428884+00:00\nhttps://cardano.org/news/2025-12-04-november-2025-incident/ · получено 2026-11-03T20:42:03.535308+00:00\nhttps://cardano.org/glossary/native-token/ · получено 2026-11-03T20:42:03.605792+00:00\nhttps://cardano.org/what-is-ada/ · получено 2026-11-03T20:42:04.368538+00:00\nhttps://cardano.org/glossary/mary/ · получено 2026-11-03T20:42:04.708046+00:00\nhttps://cardano.org/fees-and-transactions/ · получено 2026-11-03T20:42:04.597682+00:00\nhttps://docs.cardano.org/about-cardano/introduction · получено 2026-11-03T20:42:04.566109+00:00\nhttps://cardano.org/glossary/?category=consensus · получено 2026-11-03T20:42:04.953506+00:00\nhttps://cardano.org/governance/ · получено 2026-11-03T20:42:04.966396+00:00\nhttps://cardano.org/news/2025-11-23-cardano-mainnet-incident/ · получено 2026-11-03T20:42:05.314317+00:00\nhttps://cardano.org/glossary/policy-id/ · получено 2026-11-03T20:42:05.279808+00:00\nhttps://cardano.org/glossary/did/ · получено 2026-11-03T20:42:06.437191+00:00\nhttps://cardano.org/glossary/ambassador/ · получено 2026-11-03T20:42:06.336511+00:00\nhttps://cardano.org/glossary/ada/ · получено 2026-11-03T20:42:06.463943+00:00\nhttps://cardano.org/glossary/ama/ · получено 2026-11-03T20:42:06.247559+00:00\nhttps://cardano.org/glossary/ispo/ · получено 2026-11-03T20:42:06.361268+00:00\nhttps://cardano.org/glossary/stake-bleeding-attack/ · получено 2026-11-03T20:42:06.343685+00:00\nhttps://cardano.org/glossary/epoch/ · получено 2026-11-03T20:42:06.913595+00:00\nhttps://cardano.org/glossary/van-rossem/ · получено 2026-11-03T20:42:06.960541+00:00\nhttps://cardano.org/glossary/ouroboros/ · получено 2026-11-03T20:42:07.196183+00:00\nhttps://cardano.org/glossary/goguen/ · получено 2026-11-03T20:42:06.971966+00:00\nhttps://cardano.org/glossary/cbdc/ · получено 2026-11-03T20:42:08.194439+00:00\nНе удалось прочитать: https://docs.cardano.org/introduction · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://cardanoscan.io/ · Источник недоступен: HTTP 403.\nНе удалось прочитать: https://developers.cardano.org/docs/native-tokens/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nCoinGecko Treasuries: Источник недоступен: HTTP 404.\nDatawallet Treasuries: Источник недоступен: HTTP 404.\nЦелевой поиск по 12 пробелам: найдено документов 29, ссылок в индексах 1327.\nЛокальная Qwen: принято 2 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Cardano; TVL=53,219,740.77 USD. Идентификатор gecko_id=cardano. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «How Blockchain Solves This​\nCardano enables fast, low-cost payments that settle in minutes rather than days:». Сведения источника требуют проверки.",
+      "source": "https://cardano.org/docs/use-cases/payments/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Watch the community highlights video on YouTube\nExplore historical trends in Cardano transactions including transaction counts, fees collected, and block production.\nExplore historical trends in Cardano transactions including transaction counts, fees collected, and block production.\nSelect an epoch range to analyze how network activity evolved over time.».",
+      "source": "https://cardano.org/insights/transactions/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Cardano; TVL=53,219,740.77 USD. Идентификатор gecko_id=cardano. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Babel Fees | Cardano Glossary | Cardano\nBabel Fees | Cardano Glossary | Cardano\nSkip to main content\nBabel Fees | Cardano Glossary | Cardano\nSkip to main content\nCardano turned 9.\nCopy link\nDefinition\nA proposed mechanism that would let users pay transaction fees using native tokens instead of ada (not yet live on mainnet).».",
+      "source": "https://cardano.org/glossary/babel-fees/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Cardano: капитализация=7146184132, FDV=8557605000.0, база=max supply. Bitcoin: капитализация=1564306054615, FDV источника=1564306054615, обновление=2026-11-03T20:40:54.000Z. Ethereum: капитализация=279532486860, FDV источника=279532486860, обновление=2026-11-03T20:40:54.000Z. BNB: капитализация=91916541917, FDV источника=91916541917, обновление=2026-11-03T20:40:54.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Cardano Foundation Expands Executive Team With New COO And CLO | Cardano\nCardano Foundation Expands Executive Team With New COO And CLO | Cardano\nSkip to main content\nCardano Foundation Expands Executive Team With New COO And CLO | Cardano\nSkip to main content\nCardano turned 9.\nWatch the community highlights video on YouTube\nThe Cardano Foundation has announced today the appointment of Andreas Pletscher as its Chief Operating Officer (COO) and Nicolas Jacquemart as its Chief Legal Officer (CLO).».",
+      "source": "https://cardano.org/news/cardano-foundation-expands-executive-team/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "В репозитории опубликован релиз 3.2.0 от 2019-12-03T14:51:29Z. Это подтверждение поставки ПО, а не всего roadmap; архивированность репозитория: True.",
+      "source": "https://github.com/input-output-hk/cardano-sl/releases/tag/3.2.0",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив ADA.",
+      "source": "https://www.coingecko.com/en/coins/cardano",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «On mainnet it is currently 0.05.Consensus & Staking\nadaBeginnerThe native cryptocurrency of the Cardano blockchain, used to pay transaction fees, stake to a pool, and represent voting power in governance.Tokens & Assets». Сведения источника требуют проверки.",
+      "source": "https://cardano.org/glossary/?category=consensus",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «On mainnet it is currently 0.05.Consensus & Staking\nadaBeginnerThe native cryptocurrency of the Cardano blockchain, used to pay transaction fees, stake to a pool, and represent voting power in governance.Tokens & Assets». Сведения источника требуют проверки.",
+      "source": "https://cardano.org/glossary/?category=consensus",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Ada holders take part by delegating their voting power to a representative or by registering as one themselves.». Сведения источника требуют проверки.",
+      "source": "https://cardano.org/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=37577688968.56947; total_supply=45000000000.0; max_supply=45000000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/cardano",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Technically the policy ID is the hash of the minting policy script, which defines who can mint or burn tokens of that policy and under what conditions.».",
+      "source": "https://cardano.org/glossary/policy-id/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T19:22:00+00:00. Распределение: «The Cardano allocation includes Public Sale at 57.62%, Staking and Treasury Funding Reserve at 30.86%, IOHK at 5.50%, EMURGO at 4.60% and Cardano Foundation at 1.42%.». Описание vesting: «Cardano followed a vesting schedule with allocations to the Public Sale, Staking and Treasury Funding Reserve, IOHK, EMURGO and Cardano Foundation. Most allocations were released through a cliff mechanism. The unlock schedule ended in 2017.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/cardano",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T19:22:00+00:00. Статус планового vesting, цитата: «Cardano is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/cardano",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Концентрация владения разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «DRep Voting Power Concentration: The Path Forward | Cardano\nDRep Voting Power Concentration: The Path Forward | Cardano\nSkip to main content\nDRep Voting Power Concentration: The Path Forward | Cardano\nSkip to main content\nCardano turned 9.\nWatch the community highlights video on YouTube\nThis session explores how wallet design influences delegation and voting power concentration in Cardano.».",
+      "source": "https://cardano.org/news/2026-04-17-media-drep-votin-power-concentration/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase ADA-USD, время 2026-11-03T20:41:57.550714478Z: bid=0.19019 USD, ask=0.19022 USD; спред=0.0158%; глубина ±2% от средней цены: bids=541,905.89 USD, asks=172,517.59 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/ADA-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Cardano: капитализация=7146184132, FDV=8557605000.0, база=max supply. Bitcoin: капитализация=1564306054615, FDV источника=1564306054615, обновление=2026-11-03T20:40:54.000Z. Ethereum: капитализация=279532486860, FDV источника=279532486860, обновление=2026-11-03T20:40:54.000Z. BNB: капитализация=91916541917, FDV источника=91916541917, обновление=2026-11-03T20:40:54.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Проверен публичный репозиторий input-output-hk/cardano-sl; лицензия: Apache-2.0; архивирован: True. Соответствие кода развёрнутой версии не установлено.",
+      "source": "https://api.github.com/repos/input-output-hk/cardano-sl",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (48). Для критерия «Аудит доступен для изучения» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/cardano",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": true,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «The Conway-era hard fork on July 18, 2026 (protocol version 11) that added new Plutus builtins and was the first Cardano upgrade ratified entirely through on-chain governance.». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://cardano.org/glossary/van-rossem/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": true,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «November 2025 Incident: Cardano Shows Its Resilience | Cardano». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://cardano.org/news/2025-12-04-november-2025-incident/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Explore next\neUTXOCardano's extension of the UTXO accounting model; each output can carry datum and script logic, so smart contracts express rules without the shared mutable state used by account-based chains.View term\nNative TokenA token created and managed directly on the Cardano blockchain using its built-in token functionality, without requiring smart contracts.View term». Сведения источника требуют проверки.",
+      "source": "https://cardano.org/glossary/babel-fees/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:41:57.408276+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/cardano",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:40:54+00:00.",
+      "source": "https://www.coingecko.com/en/coins/cardano",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "ADA",
+  "network": "Cardano",
+  "contract": "Нативный актив; адрес контракта не применяется",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 0.190169,
+    "circulating_supply": 37577688968.56947,
+    "total_supply": 45000000000,
+    "max_supply": 45000000000,
+    "market_cap_usd": 7146184132,
+    "fdv_usd": null,
+    "volume_24h_usd": 155593559,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/cardano; last_updated=2026-11-03T20:40:54+00:00; vesting: https://tokenomist.ai/cardano"
+  }
+}

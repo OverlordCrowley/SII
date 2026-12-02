@@ -1,0 +1,207 @@
+{
+  "name": "Litecoin",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/litecoin\nРыночное обновление: 2026-11-03T20:50:53+00:00\nОфициальный сайт по данным агрегатора: http://litecoin.org\n\nОписание источника (требует проверки):\nLitecoin is a decentralized, peer-to-peer digital currency designed to enable instant, near-zero cost payments to individuals and merchants worldwide. As an open-source global payment network that functions independently of central banks or intermediaries, its main value proposition lies in providing a scarce digital asset with a fixed maximum supply of 84 million tokens.\n\nThe network operates using a Proof of Work mechanism where computers solve complex puzzles to confirm transactions and secure the blockchain. It is distinguished by a block generation time of 2.5 minutes, which allows for faster transaction confirmations and a higher total throughput than earlier protocols. Key technical features include the Scrypt hashing algorithm, which promotes wider network participation, and MimbleWimble Extension Blocks, which improve user privacy by allowing transaction details to be hidden.\n\nThe LTC token is used for settling global payments, executing microtransactions through smaller units called litoshis, and diversifying digital portfolios with a highly liquid asset. New tokens are issued to miners as rewards for verifying blocks, though these rewards undergo a halving event approximately every four years to strictly control inflation. This process ensures the ledger maintains immutability, meaning records cannot be changed once they are saved to the global network.\n\nCreated by former Google engineer Charlie Lee, the project is supported by the Litecoin Foundation, a non-profit organization dedicated to ecosystem adoption. Unlike many venture-backed projects, it is maintained by a decentralized community of independent developers and a global network of miners. The project has seen recent institutional adoption, with entities like Lite Strategy and Luxxfolio Holdings adding significant amounts of LTC to their corporate treasuries as of late 2025.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 19; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://github.com/litecoin-project/litecoin · получено 2026-11-03T20:51:50.645340+00:00\nhttps://github.com/litecoin-project/litecoin/releases/tag/v0.21.5.8 · получено 2026-11-03T20:51:52.251932+00:00\nhttps://api.exchange.coinbase.com/products/LTC-USD/book?level=2 · получено 2026-11-03T20:51:50.729994+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:51:49.123535+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=privacy&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:51:49.579177+00:00\nhttps://www.coincarp.com/currencies/litecoin/richlist/ · получено 2026-11-03T20:51:50.758621+00:00\nhttps://api.coingecko.com/api/v3/companies/public_treasury/litecoin · получено 2026-11-03T20:51:51.204559+00:00\nhttps://tokenomist.ai/litecoin · получено 2026-11-03T20:51:50.707741+00:00\nhttps://crypto-risk-metrics.com/wp-content/uploads/2025-04-22-White-paper-Litecoin-FFG-D74JZ1VRD.pdf · получено 2026-11-03T20:51:50.290105+00:00\nhttps://github.com/litecoin-project/litecoin/activity · получено 2026-11-03T20:51:59.710632+00:00\nhttps://crypto-risk-metrics.com/en/crypto-risk-metrics-and-dti-foundation-partner-to-enhance-esg-data-for-crypto-assets/ · получено 2026-11-03T20:51:58.563873+00:00\nhttps://crypto-risk-metrics.com/en/white-paper-morpho-token-ffg-ch7nxrxr1/ · получено 2026-11-03T20:51:58.434461+00:00\nhttps://github.com/litecoin-project/litecoin/security · получено 2026-11-03T20:51:58.800754+00:00\nhttps://crypto-risk-metrics.com/en/ · получено 2026-11-03T20:52:00.555078+00:00\nhttps://crypto-risk-metrics.com/en/customers/ · получено 2026-11-03T20:52:00.466553+00:00\nhttps://raw.githubusercontent.com/litecoin-project/litecoin/master/SECURITY.md · получено 2026-11-03T20:52:00.340599+00:00\nhttps://crypto-risk-metrics.com/en/products/ · получено 2026-11-03T20:52:00.423507+00:00\nhttps://crypto-risk-metrics.com/en/white-paper-lido-dao-token-ffg-ch7nxrxr1-8w8glgl65/ · получено 2026-11-03T20:52:01.231193+00:00\nhttps://crypto-risk-metrics.com/wp-content/uploads/2025-12-04-White-paper-Lido-DAO-Token-FFG-8W8GLGL65.pdf · получено 2026-11-03T20:52:02.359911+00:00\nНе удалось прочитать: http://litecoin.org/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nНе удалось прочитать: https://blockchair.com/litecoin · Источник недоступен: HTTP 401.\nНе удалось прочитать: http://litecoin.org/sitemap.xml · Карта сайта: Источник недоступен: HTTP 404.\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nGitHub API недоступен: доступность кода проверена через публичную страницу репозитория.\nЦелевой поиск по 10 пробелам: найдено документов 10, ссылок в индексах 385.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Litecoin; TVL=915,793.66 USD. Идентификатор gecko_id=litecoin. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Litecoin is an experimental digital currency that enables instant payments to». Сведения источника требуют проверки.",
+      "source": "https://github.com/litecoin-project/litecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (19). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Activity · litecoin-project/litecoin · GitHub\nActivity · litecoin-project/litecoin · GitHub\nSkip to content\nActivity · litecoin-project/litecoin · GitHub\nSkip to content\nYou signed in with another tab or window.».",
+      "source": "https://github.com/litecoin-project/litecoin/activity",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Litecoin; TVL=915,793.66 USD. Идентификатор gecko_id=litecoin. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (19). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «H.3 Technology used ..................................................................................................................... 34\nH.4 Consensus mechanism ......................................................................................................... 35\nH.5 Incentive mechanisms and applicable fees ..................................................................... 36\nH.4 Consensus mechanism ....................................................................................».",
+      "source": "https://crypto-risk-metrics.com/wp-content/uploads/2025-04-22-White-paper-Litecoin-FFG-D74JZ1VRD.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Privacy; дата 2026-11-03; все денежные значения в USD. Litecoin: капитализация=4234747510, FDV=4572960000.0, база=max supply. Zcash: капитализация=20847565564, FDV источника=20848311913, обновление=2026-11-03T20:50:53.000Z. Monero: капитализация=11885701277, FDV источника=11885701277, обновление=2026-11-03T20:50:53.000Z. Chainlink: капитализация=8489197021, FDV источника=11070218880, обновление=2026-11-03T20:50:53.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=privacy&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (19). Для критерия «Команда и её история разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «CEO\nGlobal Legal Entity Identifier Foundation (GLEIF)\n“Knowing the team behind Crypto Risk Metrics since more than a decade by now, I have always been pleased with their precision and understanding of how to combine novel tech with regulatory compliance.\nGlobal Legal Entity Identifier Foundation (GLEIF)\n“Knowing the team behind Crypto Risk Metrics since more than a decade by now, I have always been pleased with their precision and understanding of how to combine novel tech with regulatory compli».",
+      "source": "https://crypto-risk-metrics.com/en/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "Публичная страница GitHub подтверждает опубликованный релиз v0.21.5.8 от 2026-09-12T12:06:49Z. Это датированная поставка ПО, не выполнение всего roadmap и не доказательство текущей работы всех функций или соответствия развёрнутой версии.",
+      "source": "https://github.com/litecoin-project/litecoin/releases/tag/v0.21.5.8",
+      "date": "2026-09-12",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив LTC.",
+      "source": "https://www.coingecko.com/en/coins/litecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (19). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Information about the quality and quantity of goods or services to which the utility\ntokens give access and restrictions on the transferability ....................................................... 14\nInformation about the quality and quantity of goods or services to which the utility\ntokens give access and restrictions on the transferability ....................................................... 14\n10.\nD.5 Details of all natural or legal persons involved in the implementation of the crypto-\n».",
+      "source": "https://crypto-risk-metrics.com/wp-content/uploads/2025-12-04-White-paper-Lido-DAO-Token-FFG-8W8GLGL65.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (19). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Information about the quality and quantity of goods or services to which the utility\nInformation about the quality and quantity of goods or services to which the utility\ntokens give access and restrictions on the transferability ....................................................... 14\nInformation about the quality and quantity of goods or services to which the utility\ntokens give access and restrictions on the transferability ....................................................... 14\n10.\nD.5 D».",
+      "source": "https://crypto-risk-metrics.com/wp-content/uploads/2025-12-04-White-paper-Lido-DAO-Token-FFG-8W8GLGL65.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (19). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «LDO functions as the\ngovernance mechanism of the Lido DAO, enabling holders to participate in decentralized\nLDO functions as the\ngovernance mechanism of the Lido DAO, enabling holders to participate in decentralized\ndecision-making processes that determine the parameters, upgrades, and operational\ngovernance mechanism of the Lido DAO, enabling holders to participate in decentralized\ngovernance mechanism of the Lido DAO, enabling holders to participate in decentralized\ndecision-making processes t».",
+      "source": "https://crypto-risk-metrics.com/wp-content/uploads/2025-12-04-White-paper-Lido-DAO-Token-FFG-8W8GLGL65.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=77788248.66465281; total_supply=77790867.42115042; max_supply=84000000.0. Отсутствующий максимум не подставляется. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/litecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «fixed maximum supply of 84 million LTC, enforced through a halving mechanism\napproximately every 840,000 blocks (~four years), reducing block rewards to control\nissuance.». Сведения источника требуют проверки.",
+      "source": "https://crypto-risk-metrics.com/wp-content/uploads/2025-04-22-White-paper-Litecoin-FFG-D74JZ1VRD.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:45:00+00:00. Распределение: «The Litecoin allocation includes Mining rewards at 100.00%.». Описание vesting: «Litecoin follows a vesting schedule with allocations to the Mining rewards. Most allocations are released through a  mechanism. The full unlock schedule extends into 2050.». Это данные агрегатора; первичные договоры отдельно не проверены.",
+      "source": "https://tokenomist.ai/litecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": true,
+      "evidence": "Tokenomist, обновление 2026-11-03T20:45:00+00:00. Статус планового vesting, цитата: «Litecoin is fully unlocked.». В рамках опубликованного графика агрегатор не указывает следующего vesting-unlock. Это не прекращение эмиссии, не отсутствие заблокированного стейка и не прогноз выходов валидаторов. Частные договоры и все блокировки on-chain этим не проверены.",
+      "source": "https://tokenomist.ai/litecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "CoinGecko Public Treasuries, получено 2026-11-03T20:51:51.204559+00:00: 10 именованных корпоративных держателей Litecoin. Lite Strategy: 929548.0 LTC (1.195% в поле percentage_of_total_supply источника); Luxxfolio Holdings: 24439.464 LTC (0.031% в поле percentage_of_total_supply источника); Consensus Mining & Seigniorage: 12730.0 LTC (0.016% в поле percentage_of_total_supply источника); DeFi Technologies: 6233.43 LTC (0.008% в поле percentage_of_total_supply источника); Datacentrex (formerly Thumzup Media): 3395.0 LTC (0.004% в поле percentage_of_total_supply источника). Разобран только раскрытый корпоративный сегмент, не все крупные владельцы. Данные основаны на отчётности и заявлениях; адреса компаний API не раскрыл, поэтому им не приписываются адреса из rich list. Даты индивидуальной отчётности и единая высота цепи не указаны; получение сегодня не доказывает свежесть каждого остатка. Доли использованы в определении агрегатора; это не полная доля китов, анонимных адресов, стейкинга или бирж. Дополнительно прочитана таблица крупных адресов; её анонимные адреса не сопоставлены с компаниями.",
+      "source": "https://api.coingecko.com/api/v3/companies/public_treasury/litecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase LTC-USD, время 2026-11-03T20:51:49.956766821Z: bid=54.419 USD, ask=54.472 USD; спред=0.0973%; глубина ±2% от средней цены: bids=557,512.79 USD, asks=238,219.13 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/LTC-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Privacy; дата 2026-11-03; все денежные значения в USD. Litecoin: капитализация=4234747510, FDV=4572960000.0, база=max supply. Zcash: капитализация=20847565564, FDV источника=20848311913, обновление=2026-11-03T20:50:53.000Z. Monero: капитализация=11885701277, FDV источника=11885701277, обновление=2026-11-03T20:50:53.000Z. Chainlink: капитализация=8489197021, FDV источника=11070218880, обновление=2026-11-03T20:50:53.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=privacy&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Без авторизации прочитана публичная страница репозитория litecoin-project/litecoin со ссылками на исходники, например https://github.com/litecoin-project/litecoin/tree/master/src. GitHub API недоступен; лицензия, даты релизов и соответствие кода развёрнутой версии этой проверкой не установлены.",
+      "source": "https://github.com/litecoin-project/litecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (19). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Crypto Risk Metrics infrastructure provides a process with collaboration functionalities, risk-scores for the different dimensions of the crypto-asset in questions as well as proper documentation for regulators/auditors.\nBy providing daily reports and a complete audit trail including corresponding statistics, the risk management system can be presented quickly and comprehensively in the event of audits as well.\nThis situation requires an assessment in accordance with a suitable valuation model p».",
+      "source": "https://crypto-risk-metrics.com/en/products/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (19). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Governance relies on Litecoin\nImprovement Proposals (LIPs) and network consensus among full nodes and miners,\naiming to support upgrades while preserving decentralization and security.\nLitecoin has a\nfixed maximum supply of 84 million LTC, enforced through a halving mechanism\napproximately every 840,000 blocks (~four years), reducing block rewards to control\nfixed maximum supply of 84 million LTC, enforced through a halving mechanism\napproximately every 840,000 blocks (~four years), reducing blo».",
+      "source": "https://crypto-risk-metrics.com/wp-content/uploads/2025-04-22-White-paper-Litecoin-FFG-D74JZ1VRD.pdf",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (19). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «SECURITY.md\nSecurity Policy\nReporting a Vulnerability\nSecurity Policy\nReporting a Vulnerability\nSecurity Policy\nReporting a Vulnerability\nTo report security issues send an email to contact@litecoin.org (not for support).\nReporting a Vulnerability\nTo report security issues send an email to contact@litecoin.org (not for support).».",
+      "source": "https://github.com/litecoin-project/litecoin/security",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (19). Для критерия «Сеть и актив однозначно определены» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «We address this challege with our services for exchanges & intermediaries.\nContact us\nRisk management for native digital asset investments\nContact us\nRisk management for native digital asset investments\nIn accordance with MaRisk and BAIT, regulated financial institutions must maintain adequate risk management systems for all the assets they manage, whereby common standards must be taken into account.\nRisk management for native digital asset investments».",
+      "source": "https://crypto-risk-metrics.com/en/products/",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:51:49.019916+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/litecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:50:53+00:00.",
+      "source": "https://www.coingecko.com/en/coins/litecoin",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "LTC",
+  "network": "Litecoin",
+  "contract": "Нативный актив; адрес контракта не применяется",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "max",
+    "price_usd": 54.44,
+    "circulating_supply": 77788248.66465281,
+    "total_supply": 77790867.42115042,
+    "max_supply": 84000000,
+    "market_cap_usd": 4234747510,
+    "fdv_usd": null,
+    "volume_24h_usd": 159074382,
+    "next_unlock_tokens": 0,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/litecoin; last_updated=2026-11-03T20:50:53+00:00; vesting: https://tokenomist.ai/litecoin"
+  }
+}

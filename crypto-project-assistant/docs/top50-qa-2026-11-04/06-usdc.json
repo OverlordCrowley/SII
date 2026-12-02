@@ -1,0 +1,207 @@
+{
+  "name": "USDC",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/usd-coin\nРыночное обновление: 2026-11-03T20:14:48+00:00\nОфициальный сайт по данным агрегатора: https://www.circle.com/en/usdc\n\nОписание источника (требует проверки):\nUSDC is a fully collateralized US dollar stablecoin. USDC is the bridge between dollars and trading on cryptocurrency exchanges. The technology behind CENTRE makes it possible to exchange value between people, businesses and financial institutions just like email between mail services and texts between SMS providers. We believe by removing artificial economic borders, we can create a more inclusive global economy.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 12; локальных выписок с проверенными цитатами: 0.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.github.com/repos/circlefin/stablecoin-evm · получено 2026-11-03T20:17:00.677929+00:00\nhttps://github.com/circlefin/stablecoin-evm/blob/master/README.md · получено 2026-11-03T20:17:01.336804+00:00\nhttps://github.com/circlefin/stablecoin-evm/releases/tag/release-2026-08-12T202509 · получено 2026-11-03T20:17:01.893603+00:00\nhttps://api.github.com/repos/circlefin/stablecoin-evm/git/trees/master?recursive=1 · получено 2026-11-03T20:17:02.702096+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:17:00.082198+00:00\nhttps://explorer.plume.org/api/v2/tokens/0x222365ef19f7947e5484218551b56bb3965aa7af/holders · получено 2026-11-03T20:17:06.762910+00:00\nhttps://explorer.plume.org/api/v2/tokens/0x222365ef19f7947e5484218551b56bb3965aa7af · получено 2026-11-03T20:17:06.762910+00:00\nhttps://etherscan.io/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48 · получено 2026-11-03T20:17:00.059011+00:00\nhttps://raw.githubusercontent.com/circlefin/stablecoin-evm/master/README.md · получено 2026-11-03T20:17:15.275569+00:00\nhttps://raw.githubusercontent.com/circlefin/stablecoin-evm/master/doc/upgrade.md · получено 2026-11-03T20:17:15.230537+00:00\nhttps://raw.githubusercontent.com/circlefin/stablecoin-evm/master/SECURITY.md · получено 2026-11-03T20:17:15.220981+00:00\nhttps://raw.githubusercontent.com/circlefin/stablecoin-evm/master/doc/v2.2_upgrade.md · получено 2026-11-03T20:17:15.820744+00:00\nНе удалось прочитать: https://www.circle.com/en/usdc · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://www.circle.com/legal/mica-usdc-whitepaper · Не удалось прочитать публичный источник по HTTP(S).\nНе удалось прочитать: https://www.circle.com/sitemap.xml · Карта сайта: Не удалось прочитать публичный источник по HTTP(S).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nНе найден подтверждённый CoinGecko рынок Coinbase/USD или OKX/USD, USDT, USDC.\nВ открытом каталоге DefiLlama не найдено точного совпадения CoinGecko ID.\nBlockscout: Не удалось прочитать публичный источник по HTTP(S).\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nhedgey_unlocks: Vestream: токен или сеть страницы не совпали.\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 16 пробелам: найдено документов 4, ссылок в индексах 0.\nЛокальная Qwen: принято 0 выписок с дословными цитатами.",
+  "type": "crypto_project",
+  "facts": {
+    "product_exists": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Есть работающий продукт» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «- [Additional Documentations](#additional-documentations)\nSimulate a deployment by running the following command\n```sh\nyarn forge:simulate scripts/deploy/deploy-fiat-token.s.sol --rpc-url <testnet OR mainnet>\n```sh\nyarn forge:simulate scripts/deploy/deploy-fiat-token.s.sol --rpc-url <testnet OR mainnet>\n```sh\nyarn forge:simulate scripts/deploy/deploy-fiat-token.s.sol --rpc-url <testnet OR mainnet>\n```».",
+      "source": "https://raw.githubusercontent.com/circlefin/stablecoin-evm/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Описана решаемая проблема» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «### Linting and Formatting\nTo check code for problems:\n### Linting and Formatting\nTo check code for problems:\n```sh\nTo check code for problems:\n```sh\nTo check code for problems:\n```sh\n$ yarn static-check   # Runs a static check on the repo.».",
+      "source": "https://github.com/circlefin/stablecoin-evm/blob/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «FiatTokenProxy\nimplementation contracts\n/Users/aloysius.chan/Repositories/circlefin/stablecoin-evm-private-eurc-mainnet-eth/contracts/v2/FiatTokenV2_2.sol\nimplementation contracts\n/Users/aloysius.chan/Repositories/circlefin/stablecoin-evm-private-eurc-mainnet-eth/contracts/v2/FiatTokenV2_2.sol\nimplementation contracts\n/Users/aloysius.chan/Repositories/circlefin/stablecoin-evm-private-eurc-mainnet-eth/contracts/v2/FiatTokenV2_2.sol\n@openzeppelin/contracts/utils/Address.sol\n/Users/aloysius.chan/Re».",
+      "source": "https://etherscan.io/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Спрос подтверждён метриками» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Validate that all transactions to be broadcasted are filled in with the\nValidate that all transactions to be broadcasted are filled in with the\ncorrect values\nValidate that all transactions to be broadcasted are filled in with the\ncorrect values\n5.».",
+      "source": "https://github.com/circlefin/stablecoin-evm/blob/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/usd-coin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Stablecoins; дата 2026-11-03; все денежные значения в USD. USDC: капитализация=70782415896, FDV=70782387742.58319, база=total supply. Tether: капитализация=178964684407, FDV источника=184427026929, обновление=2026-11-03T20:15:53.000Z. USDS: капитализация=9616231384, FDV источника=9616231384, обновление=2026-11-03T20:15:53.000Z. Dai: капитализация=4518195660, FDV источника=4518195660, обновление=2026-11-03T20:15:53.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Команда и её история разобраны» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/usd-coin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "В репозитории опубликован релиз release-2026-08-12T202509 от 2026-08-12T20:25:12Z. Это подтверждение поставки ПО, а не всего roadmap; архивированность репозитория: False.",
+      "source": "https://github.com/circlefin/stablecoin-evm/releases/tag/release-2026-08-12T202509",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив USDC.",
+      "source": "https://www.coingecko.com/en/coins/usd-coin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Роль токена описана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Simulate a deployment by running the following command\n```sh\nyarn forge:simulate scripts/deploy/deploy-fiat-token.s.sol --rpc-url <testnet OR mainnet>\n```sh\nyarn forge:simulate scripts/deploy/deploy-fiat-token.s.sol --rpc-url <testnet OR mainnet>\n```sh\nyarn forge:simulate scripts/deploy/deploy-fiat-token.s.sol --rpc-url <testnet OR mainnet>\n```\nyarn forge:simulate scripts/deploy/deploy-fiat-token.s.sol --rpc-url <testnet OR mainnet>».",
+      "source": "https://github.com/circlefin/stablecoin-evm/blob/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Fill in\nappropriate values in the `.env` file.\nappropriate values in the `.env` file.\nValidate that all transactions to be broadcasted are filled in with the\ncorrect values\nValidate that all transactions to be broadcasted are filled in with the\ncorrect values\n5.».",
+      "source": "https://github.com/circlefin/stablecoin-evm/blob/master/README.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Stake\n200% Bonus, Instant Withdrawals, 100K Daily Giveaways, BEST VIP Club Claim Bonus!\nMax Total Supply\n46,872,247,299.164292 USDC\nHolders\n46,872,247,299.164292 USDC\nHolders\n46,872,247,299.164292 USDC\nHolders\n9,174,159  ( -0.059%)».",
+      "source": "https://etherscan.io/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=70810641188.41737; total_supply=70810641188.41737; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/usd-coin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Эмиссия и сжигание разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Update Token Info\nUpdate Name Tag or Label\nSubmit Burn Details\nUpdate Name Tag or Label\nSubmit Burn Details\nUpdate Name Tag or Label\nSubmit Burn Details\nReport/Flag Address\nSubmit Burn Details\nReport/Flag Address».",
+      "source": "https://etherscan.io/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/usd-coin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «График разблокировок известен» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/usd-coin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": true,
+      "evidence": "Сеть plume-network, chain_id=98866; Blockscout, снимок получен 2026-11-03T20:17:06.762910+00:00: рассмотрено 50 крупных адресов USDC. 0x6eAec40EF51323042B619C64a9a03A8ceC86896a — Без публичной метки (адрес): 21.4115%; 0x8EC0170B28dcDd6e76977C47b1414865208EbFa3 — Без публичной метки (адрес): 18.6465%; 0xA57FCEE8db30A62b1FE8Fab0431Ac2d2A6aBbAfB — Без публичной метки (адрес): 17.7364%; 0x1597E4B7cF6D2877A1d690b6088668afDb045763 — Без публичной метки (адрес): 14.8559%; 0xdddD73F5Df1F0DC31373357beAC77545dC5A6f3F — BoringVault (контракт): 10.7896%. Доли вычислены по балансу и предложению одного источника. Это распределение адресов, не конечных владельцев. Биржи хранят активы клиентов, мосты и wrapped-контракты — обеспечение. Beacon Deposit Contract отражает накопленные депозиты, не долю одного владельца или текущую долю стейкинга. Метки третьей стороны не доказывают принадлежность; неразмеченные адреса не атрибутированы. API не гарантирует один общий блок всех балансов; дата получения не является датой измерения.",
+      "source": "https://explorer.plume.org/api/v2/tokens/0x222365ef19f7947e5484218551b56bb3965aa7af/holders",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Ликвидность исследована» недостаточно подтверждений.",
+      "source": "https://www.coingecko.com/en/coins/usd-coin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Stablecoins; дата 2026-11-03; все денежные значения в USD. USDC: капитализация=70782415896, FDV=70782387742.58319, база=total supply. Tether: капитализация=178964684407, FDV источника=184427026929, обновление=2026-11-03T20:15:53.000Z. USDS: капитализация=9616231384, FDV источника=9616231384, обновление=2026-11-03T20:15:53.000Z. Dai: капитализация=4518195660, FDV источника=4518195660, обновление=2026-11-03T20:15:53.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Проверен публичный репозиторий circlefin/stablecoin-evm; лицензия: Apache-2.0; архивирован: False. Соответствие кода развёрнутой версии не установлено.",
+      "source": "https://api.github.com/repos/circlefin/stablecoin-evm",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Аудит доступен для изучения» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «More Options\nSol2Uml\nSubmit Audit\nSubmit Audit\nCompare\nBlockscan IDE\nSource\n🤖 Code Reader\nContract Source Code (Solidity)Audit Report\n🤖 Code Reader\nContract Source Code (Solidity)Audit Report».",
+      "source": "https://etherscan.io/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Proxy Admin Key (\"Admin Key\")\n3.\nUsing the Admin Key, transfer the proxy admin role to the `V2_2Upgrader`\nUsing the Admin Key, transfer the proxy admin role to the `V2_2Upgrader`\ncontract address by calling `changeAdmin(address)` method on the\nUsing the Admin Key, transfer the proxy admin role to the `V2_2Upgrader`\ncontract address by calling `changeAdmin(address)` method on the\n`FiatTokenProxy` contract.».",
+      "source": "https://raw.githubusercontent.com/circlefin/stablecoin-evm/master/doc/v2.2_upgrade.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (12). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «## Reporting a Vulnerability\nPlease do not file public issues on Github for security vulnerabilities.\nPlease do not file public issues on Github for security vulnerabilities.\nAll\nsecurity vulnerabilities should be reported to Circle privately, through\nAll\nsecurity vulnerabilities should be reported to Circle privately, through\nCircle's [Bug Bounty Program](https://hackerone.com/circle-bbp).».",
+      "source": "https://raw.githubusercontent.com/circlefin/stablecoin-evm/master/SECURITY.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Сеть plume-network, chain_id=98866; Blockscout: точный контракт 0x222365ef19f7947e5484218551b56bb3965aa7af в сети plume-network, тип ERC-20 и тикер usdc совпали с данными CoinGecko. Это идентификация контракта, не аудит его безопасности; другие сети и мосты этим не проверены.",
+      "source": "https://explorer.plume.org/api/v2/tokens/0x222365ef19f7947e5484218551b56bb3965aa7af",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:16:59.541760+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/usd-coin",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:14:48+00:00.",
+      "source": "https://www.coingecko.com/en/coins/usd-coin",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "USDC",
+  "network": "ethereum, monad, sui, xrp, sonic, arc, hedera-hashgraph, ink, unichain, xdc-network, hyperevm, plume-network, sei-v2, near-protocol, base, pharos, polkadot, celo, cronos, world-chain, polygon-pos, arbitrum-one, solana, starknet, optimistic-ethereum,",
+  "contract": "ethereum: 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48; monad: 0x754704bc059f8c67012fed69bc8a327a5aafb603; sui: 0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC; xrp: 5553444300000000000000000000000000000000.rGm7WCVp9gb4jZ",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 0.999601,
+    "circulating_supply": 70810641188.41737,
+    "total_supply": 70810641188.41737,
+    "max_supply": null,
+    "market_cap_usd": 70782415896,
+    "fdv_usd": null,
+    "volume_24h_usd": 11099717120,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/usd-coin; last_updated=2026-11-03T20:14:48+00:00"
+  }
+}

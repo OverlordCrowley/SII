@@ -1,0 +1,207 @@
+{
+  "name": "Stellar",
+  "description": "Автоматический профиль CoinGecko: https://www.coingecko.com/en/coins/stellar\nРыночное обновление: 2026-11-03T20:41:56+00:00\nОфициальный сайт по данным агрегатора: https://www.stellar.org/\n\nОписание источника (требует проверки):\nStellar is an open-source, decentralized network co-founded in 2014 by Jed McCaleb and Joyce Kim to facilitate the fast and low-cost transfer of value across different currencies and assets globally. Managed by the non-profit Stellar Development Foundation, the project serves as a global infrastructure that connects banks, payment systems, and individuals to expand financial access to underserved populations. Its main value proposition lies in providing a bridge between traditional money and digital networks through the use of Anchors, which are trusted entities that hold deposits and issue credits on the ledger.\n\nThe network operates using the Stellar Consensus Protocol and a Federated Byzantine Agreement, where nodes choose trusted sets of other nodes to agree on the state of the ledger. This system ensures high throughput and fast finality, where transactions are considered permanent and irreversible within seconds. Key features include a built-in distributed exchange for trading assets without intermediaries and the Soroban platform for developing smart contracts. Users can also utilize the network for tokenizing real-world assets or accessing decentralized finance services like peer-to-peer lending.\n\nStellar's native token, XLM, is essential for maintaining network integrity by acting as an intermediary to find efficient exchange paths and preventing spam through small transaction fees and minimum account balance requirements. Unlike many other digital assets, the network has no inflation because the community voted to disable the automatic creation of new tokens. While the project received early funding from the payments company Stripe, it is now sustained by a global community of validators and developers rather than traditional venture capital.\n\n\nИсследование без API-ключей: рассмотрены все 26 критериев.\nПрочитано источников: 46; локальных выписок с проверенными цитатами: 2.\nДата получения страницы не означает, что все сведения на ней актуальны. Машинная выписка требует смысловой проверки.\nhttps://api.github.com/repos/stellar/stellar-core · получено 2026-11-03T20:43:10.243950+00:00\nhttps://github.com/stellar/stellar-core/blob/master/README.md · получено 2026-11-03T20:43:10.914428+00:00\nhttps://github.com/stellar/stellar-core/releases/tag/v30.0.0 · получено 2026-11-03T20:43:11.403041+00:00\nhttps://api.github.com/repos/stellar/stellar-core/git/trees/master?recursive=1 · получено 2026-11-03T20:43:12.548576+00:00\nhttps://api.exchange.coinbase.com/products/XLM-USD/book?level=2 · получено 2026-11-03T20:43:11.126945+00:00\nhttps://api.llama.fi/v2/chains · получено 2026-11-03T20:43:09.744595+00:00\nhttps://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false · получено 2026-11-03T20:43:10.333296+00:00\nhttps://stellar.org/ · получено 2026-11-03T20:43:11.459595+00:00\nhttps://8130068.fs1.hubspotusercontent-na1.net/hubfs/8130068/stellar-consensus-protocol.pdf · получено 2026-11-03T20:43:10.820569+00:00\nhttps://developers.stellar.org/docs · получено 2026-11-03T20:43:12.267930+00:00\nhttps://stellar.org/foundation/roadmap · получено 2026-11-03T20:43:12.633822+00:00\nhttps://stellar.org/ecosystem · получено 2026-11-03T20:43:12.521348+00:00\nhttps://stellar.org/solutions/cross-border-payments · получено 2026-11-03T20:43:11.984550+00:00\nhttps://stellar.org/ecosystem?partner=aida&category=applications · получено 2026-11-03T20:43:13.077045+00:00\nhttps://stellar.org/ecosystem?partner=almanax&category=developer-tools · получено 2026-11-03T20:43:13.796421+00:00\nhttps://stellar.org/ecosystem?partner=airgap&category=applications · получено 2026-11-03T20:43:13.826077+00:00\nhttps://developers.stellar.org/docs/validators/index.md · получено 2026-11-03T20:43:18.222069+00:00\nhttps://stellar.org/case-studies/dtcc · получено 2026-11-03T20:43:18.502898+00:00\nhttps://developers.stellar.org/docs/build/guides/fees · получено 2026-11-03T20:43:18.489674+00:00\nhttps://developers.stellar.org/meetings/2025/01/16.md · получено 2026-11-03T20:43:18.928888+00:00\nhttps://developers.stellar.org/docs/learn/fundamentals/index.md · получено 2026-11-03T20:43:18.593533+00:00\nhttps://developers.stellar.org/docs/learn/fundamentals/lumens.md · получено 2026-11-03T20:43:18.583086+00:00\nhttps://developers.stellar.org/meetings/2025/05/01.md · получено 2026-11-03T20:43:19.056732+00:00\nhttps://stellar.org/blog/ecosystem/stablecoin-issuance-on-brale · получено 2026-11-03T20:43:19.201097+00:00\nhttps://developers.stellar.org/docs/platforms/stellar-disbursement-platform/api-reference/distribution-wallets · получено 2026-11-03T20:43:19.164776+00:00\nhttps://stellar.org/press/stellar-joins-the-mastercard-crypto-credential-ecosystem-to-unlock-verified-interactions-across-public-blockchain-networks · получено 2026-11-03T20:43:19.263669+00:00\nhttps://developers.stellar.org/docs/platforms/stellar-disbursement-platform/api-reference/get-distribution-wallet · получено 2026-11-03T20:43:19.248762+00:00\nhttps://developers.stellar.org/docs/networks/audits/index.md · получено 2026-11-03T20:43:19.718015+00:00\nhttps://stellar.org/blog/developers/from-passive-upgrades-to-active-governance-on-stellar · получено 2026-11-03T20:43:19.834862+00:00\nhttps://developers.stellar.org/docs/build/security-docs · получено 2026-11-03T20:43:21.438013+00:00\nhttps://stellar.org/press/soroban-smart-contracts-platform-native-to-the-stellar-network-is-live-on-futurenet · получено 2026-11-03T20:43:19.860407+00:00\nhttps://developers.stellar.org/docs/build · получено 2026-11-03T20:43:22.884694+00:00\nhttps://stellar.org/case-studies/getpaid-case-study · получено 2026-11-03T20:43:23.164774+00:00\nhttps://developers.stellar.org/docs/networks/resource-limits-fees · получено 2026-11-03T20:43:22.899147+00:00\nhttps://developers.stellar.org/meetings/2025/01/23.md · получено 2026-11-03T20:43:23.234525+00:00\nhttps://developers.stellar.org/docs/networks/resource-limits-fees.md · получено 2026-11-03T20:43:22.862750+00:00\nhttps://developers.stellar.org/docs/build/guides/fees/analyzing-smart-contract-cost · получено 2026-11-03T20:43:23.443319+00:00\nhttps://stellar.org/blog/ecosystem/the-hidden-risks-of-proof-of-stake · получено 2026-11-03T20:43:23.610273+00:00\nhttps://stellar.org/blog/foundation-news/our-proposal-to-disable-inflation · получено 2026-11-03T20:43:23.552171+00:00\nhttps://developers.stellar.org/docs/platforms/stellar-disbursement-platform/api-reference/list-distribution-wallets · получено 2026-11-03T20:43:24.146873+00:00\nhttps://developers.stellar.org/docs/platforms/stellar-disbursement-platform/api-reference/create-distribution-wallet · получено 2026-11-03T20:43:24.294094+00:00\nhttps://developers.stellar.org/docs/networks/audits/stellar-rpc.md · получено 2026-11-03T20:43:23.854027+00:00\nhttps://developers.stellar.org/docs/validators/admin-guide/index.md · получено 2026-11-03T20:43:24.240981+00:00\nhttps://developers.stellar.org/docs/networks/audits/soroban-sdk.md · получено 2026-11-03T20:43:24.332536+00:00\nhttps://stellar.org/blog/developers/the-stellar-network-s-phased-rollout-of-smart-contracts-the-road-to-mainnet · получено 2026-11-03T20:43:24.318800+00:00\nhttps://developers.stellar.org/docs/build/agentic-payments · получено 2026-11-03T20:43:26.035173+00:00\nНе удалось прочитать: https://medium.com/stellar-community · Источник недоступен: HTTP 403.\nНе удалось прочитать: https://dashboard.stellar.org/ · Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\n\nДанные загружены автоматически. Агрегатор не заменяет независимую проверку проекта.\nБиржевой объём не подтверждает реальных пользователей, глубину рынка, аудит или безопасность.\nFDV рассчитывается по max supply, когда оно известно, иначе по total supply. Unlock не подставляется без датированного источника.\nCoinCarp: CoinCarp: не найден точный контракт исследуемого токена.\nCoinGecko Treasuries: Источник недоступен: HTTP 404.\nDatawallet Treasuries: Источник недоступен: HTTP 404.\ntokenomist_unlocks: Страница не содержит достаточно открытого текста (возможно, нужен JavaScript).\nllama_unlocks: Источник недоступен: HTTP 403.\nЦелевой поиск по 15 пробелам: найдено документов 30, ссылок в индексах 5035.\nЛокальная Qwen: принято 2 выписок с дословными цитатами.",
+  "type": "layer1",
+  "facts": {
+    "product_exists": {
+      "value": true,
+      "evidence": "Агрегатор отслеживает положительный TVL работающей сети/версии протокола. DefiLlama: Stellar; TVL=223,882,260.33 USD. Идентификатор gecko_id=stellar. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал. Это наблюдение агрегатора, не независимый аудит работы всех функций.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "problem_defined": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Stellar is a peer-to-peer network made up of nodes, which are computers that keep a common distributed [ledger](https://developers.stellar.org/docs/learn/fundamentals/stellar-data-structures/ledgers.md), and that communicate to validate and add [transactions](https://developers.stellar.org/docs/learn/fundamentals/transactions/operations-and-transactions.md) to it.». Сведения источника требуют проверки.",
+      "source": "https://developers.stellar.org/docs/validators/index.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "users_active": {
+      "value": null,
+      "evidence": "Проверены открытые источники (46). Для критерия «Есть реальные пользователи» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «A simple user experience on top of the Stellar network\nAll user activity on GetPaid happens real-time on the Stellar network, leveraging Stellar anchor services through best practices outlined in open-source Stellar Ecosystem Proposals – specifically, SEP-6, SEP-9, SEP-10, and SEP-12.\nAll user activity on GetPaid happens real-time on the Stellar network, leveraging Stellar anchor services through best practices outlined in open-source Stellar Ecosystem Proposals – specifically, SEP-6, SEP-9, SEP».",
+      "source": "https://stellar.org/case-studies/getpaid-case-study",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "usage_evidence": {
+      "value": true,
+      "evidence": "DefiLlama: Stellar; TVL=223,882,260.33 USD. Идентификатор gecko_id=stellar. Это стоимость заблокированных активов, не выручка, не число людей и не биржевая капитализация. Дата получения — дата проверки; время измерения API не указал.",
+      "source": "https://api.llama.fi/v2/chains",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "revenue_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (46). Для критерия «Экономика продукта раскрыта» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Fees & Metering - Stellar Developer Docs\nFees & Metering - Stellar Developer Docs\nDocumentation Index\nFees & Metering - Stellar Developer Docs\nDocumentation Index\nFetch the complete documentation index at: /llms.txt».",
+      "source": "https://developers.stellar.org/docs/build/guides/fees",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "competition_analyzed": {
+      "value": true,
+      "evidence": "Проведено количественное сравнение проектов одной функциональной категории по капитализации и раскрытому FDV на одну дату. Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Stellar: капитализация=5734602787, FDV=8119740162.738073, база=total supply. Bitcoin: капитализация=1564130504965, FDV источника=1564130504965, обновление=2026-11-03T20:42:56.000Z. Ethereum: капитализация=279613967274, FDV источника=279613967274, обновление=2026-11-03T20:42:56.000Z. BNB: капитализация=91937803591, FDV источника=91937803591, обновление=2026-11-03T20:42:56.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply. Это экономическое сравнение; технологическое превосходство и одинаковый риск проектов этим не установлены.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "team_identified": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Pavel Matveev, Co-Founder of Wirex said: \"Joining Mastercard’s Crypto Credential on the Stellar network represents a significant evolution for Wirex.». Сведения источника требуют проверки.",
+      "source": "https://stellar.org/press/stellar-joins-the-mastercard-crypto-credential-ecosystem-to-unlock-verified-interactions-across-public-blockchain-networks",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "roadmap_delivery": {
+      "value": true,
+      "evidence": "В репозитории опубликован релиз v30.0.0 от 2026-10-16T21:09:15Z. Это подтверждение поставки ПО, а не всего roadmap; архивированность репозитория: False.",
+      "source": "https://github.com/stellar/stellar-core/releases/tag/v30.0.0",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "has_token": {
+      "value": true,
+      "evidence": "Источник идентифицирует собственный торгуемый актив XLM.",
+      "source": "https://www.coingecko.com/en/coins/stellar",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_role_defined": {
+      "value": true,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «They are used to pay all transaction [fees](#transaction-fees), fund [rent](https://developers.stellar.org/docs/learn/fundamentals/fees-resource-limits-metering.md#resource-fee), and to cover [minimum balance requirements](https://developers.stellar.org/docs/learn/fundamentals/stellar-data-structures/accounts.md#base-reserves-and-subentries) on the network.». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://developers.stellar.org/docs/learn/fundamentals/lumens.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "token_value_link": {
+      "value": null,
+      "evidence": "Проверены открытые источники (46). Для критерия «Связь продукта с ценностью токена разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «This can lead to higher gas costs (transaction fees) and slower execution times.\n#[contractimpl]\nimpl ExampleContract {\n// Function to update values in storage inefficiently\nimpl ExampleContract {\n// Function to update values in storage inefficiently\nimpl ExampleContract {\n// Function to update values in storage inefficiently\npub fn update_values(env: Env, values: Vec<u32>) {».",
+      "source": "https://developers.stellar.org/docs/build/guides/fees/analyzing-smart-contract-cost",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "holder_rights_clear": {
+      "value": null,
+      "evidence": "Проверены открытые источники (46). Для критерия «Права держателя описаны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «In Part 1 of this series, we examined decentralization myths in Proof-of-Stake (PoS) systems and showed how control tends to concentrate around large capital holders.\nVoting weight and leader selection scale with stake, so the largest stakers get more votes and more turns as leader.\nStellar | The Hidden Risks of Proof-of-Stake\nStellar | The Hidden Risks of Proof-of-Stake\nIssue assets».",
+      "source": "https://stellar.org/blog/ecosystem/the-hidden-risks-of-proof-of-stake",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "supply_disclosed": {
+      "value": true,
+      "evidence": "Предложение по агрегатору: circulating_supply=35316064736.6374; total_supply=50001786837.39707; max_supply=None. Источник явно сообщает max_supply_infinite=true: фиксированного максимума нет. Потерянные монеты отдельно не определены.",
+      "source": "https://www.coingecko.com/en/coins/stellar",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "emission_disclosed": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «**inflationLumens** For the first five or so years of Stellar’s existence, the supply of lumens increased by 1% annually.». Сведения источника требуют проверки.",
+      "source": "https://developers.stellar.org/docs/learn/fundamentals/lumens.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "vesting_disclosed": {
+      "value": null,
+      "evidence": "Проверены открытые источники (46). Для критерия «Распределение и vesting раскрыты» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Distribution Wallets - Stellar Developer Docs\nDistribution Wallets - Stellar Developer Docs\nDocumentation Index\nDistribution Wallets - Stellar Developer Docs\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\nEndpoints related to distribution accounts (the Stellar accounts a tenant sends funds from).».",
+      "source": "https://developers.stellar.org/docs/platforms/stellar-disbursement-platform/api-reference/distribution-wallets",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "unlock_schedule_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (46). Для критерия «График разблокировок известен» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Stellar | Stellar joins the Mastercard Crypto Credential ecosystem to unlock verified interactions across public blockchain networks\nStellar | Stellar joins the Mastercard Crypto Credential ecosystem to unlock verified interactions across public blockchain networks\nIssue assets\nStellar | Stellar joins the Mastercard Crypto Credential ecosystem to unlock verified interactions across public blockchain networks\nIssue assets\nReal-world assets\nFollow us:\nPress Release\nStellar joins the Mastercard cry».",
+      "source": "https://stellar.org/press/stellar-joins-the-mastercard-crypto-credential-ecosystem-to-unlock-verified-interactions-across-public-blockchain-networks",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "concentration_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (46). Для критерия «Концентрация владения разобрана» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Get Distribution Account - Stellar Developer Docs\nGet Distribution Account - Stellar Developer Docs\nDocumentation Index\nGet Distribution Account - Stellar Developer Docs\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\nGet Distribution Account\ncURL\ncurl --request GET \\».",
+      "source": "https://developers.stellar.org/docs/platforms/stellar-disbursement-platform/api-reference/get-distribution-wallet",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "liquidity_known": {
+      "value": true,
+      "evidence": "Coinbase XLM-USD, время 2026-11-03T20:43:10.420271978Z: bid=0.162225 USD, ask=0.162228 USD; спред=0.0018%; глубина ±2% от средней цены: bids=771,127.42 USD, asks=338,175.55 USD. Проверена одна площадка; это изменяемые лимитные заявки, не гарантия исполнения или доступности для конкретного пользователя.",
+      "source": "https://api.exchange.coinbase.com/products/XLM-USD/book?level=2",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "valuation_comparable": {
+      "value": true,
+      "evidence": "Группа сравнения: Layer 1 (L1); дата 2026-11-03; все денежные значения в USD. Stellar: капитализация=5734602787, FDV=8119740162.738073, база=total supply. Bitcoin: капитализация=1564130504965, FDV источника=1564130504965, обновление=2026-11-03T20:42:56.000Z. Ethereum: капитализация=279613967274, FDV источника=279613967274, обновление=2026-11-03T20:42:56.000Z. BNB: капитализация=91937803591, FDV источника=91937803591, обновление=2026-11-03T20:42:56.000Z. Сопоставлены размеры в одной категории; технологии и бизнес-модели могут различаться. Это не оценка справедливой цены. База FDV источника может отличаться от max supply.",
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=layer-1&order=market_cap_desc&per_page=5&page=1&sparkline=false",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "code_public": {
+      "value": true,
+      "evidence": "Проверен публичный репозиторий stellar/stellar-core; лицензия: NOASSERTION; архивирован: False. Соответствие кода развёрнутой версии не установлено.",
+      "source": "https://api.github.com/repos/stellar/stellar-core",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "audit_available": {
+      "value": true,
+      "evidence": "Автовыписка локальной Qwen. Цитата: «| Version | Auditor | Audit |\n| - | - | - |\n| `v22.1.0` | OtterSec | [Soroban RPC Security Assessment](https://developers.stellar.org/assets/audits/2024-12-20-ottersec-stellar-rpc-commit-a60044e.pdf)». Смысл вывода проверьте по первоисточнику.",
+      "source": "https://developers.stellar.org/docs/networks/audits/stellar-rpc.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "admin_controls_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (46). Для критерия «Права администраторов разобраны» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Stellar | From Passive Upgrades to Active Governance on Stellar\nStellar | From Passive Upgrades to Active Governance on Stellar\nIssue assets\nStellar | From Passive Upgrades to Active Governance on Stellar\nIssue assets\nReal-world assets\nFollow us:\nDevelopers\nFrom Passive Upgrades to Active Governance on Stellar».",
+      "source": "https://stellar.org/blog/developers/from-passive-upgrades-to-active-governance-on-stellar",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "incident_history_known": {
+      "value": null,
+      "evidence": "Проверены открытые источники (46). Для критерия «История инцидентов проверена» недостаточно подтверждений. Связанный фрагмент, который ещё не доказывает ответ: «Security Best Practices - Stellar Developer Docs\nSecurity Best Practices - Stellar Developer Docs\nDocumentation Index\nSecurity Best Practices - Stellar Developer Docs\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\n2 items\nSecuring Web-Based Projects\nAny application managing cryptocurrency is a frequent target of malicious actors and needs to follow security best practices.».",
+      "source": "https://developers.stellar.org/docs/build/security-docs",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "chain_asset_verified": {
+      "value": true,
+      "evidence": "Явное описание в документе проекта. Цитата: «Lumens (XLM) are the native currency of the Stellar network.». Сведения источника требуют проверки.",
+      "source": "https://developers.stellar.org/docs/learn/fundamentals/lumens.md",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "sources_current": {
+      "value": true,
+      "evidence": "Дата получения: 2026-11-03T20:43:09.610444+00:00. Свежесть рыночного снимка проверена отдельно от даты получения.",
+      "source": "https://www.coingecko.com/en/coins/stellar",
+      "date": "2026-11-03",
+      "origin": "input"
+    },
+    "metrics_dated": {
+      "value": true,
+      "evidence": "Рыночный снимок источника: 2026-11-03T20:41:56+00:00.",
+      "source": "https://www.coingecko.com/en/coins/stellar",
+      "date": "2026-11-03",
+      "origin": "input"
+    }
+  },
+  "symbol": "XLM",
+  "network": "stellar",
+  "contract": "stellar: CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+  "market": {
+    "quote_currency": "USD",
+    "fdv_basis": "total",
+    "price_usd": 0.162389,
+    "circulating_supply": 35316064736.6374,
+    "total_supply": 50001786837.39707,
+    "max_supply": null,
+    "market_cap_usd": 5734602787,
+    "fdv_usd": null,
+    "volume_24h_usd": 103851147,
+    "next_unlock_tokens": null,
+    "as_of": "2026-11-03",
+    "unlock_date": "",
+    "source": "https://www.coingecko.com/en/coins/stellar; last_updated=2026-11-03T20:41:56+00:00"
+  }
+}
